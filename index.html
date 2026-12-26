@@ -1124,6 +1124,82 @@ nav{background:rgba(14,10,5,.74)}nav.sm{background:rgba(14,10,5,.9)}.nav-links>l
 .sv ul{list-style:none;display:grid;grid-template-columns:repeat(2,max-content);gap:8px 30px;margin:20px 0 26px;font-size:17px}.sv li::before{content:'✓';color:#ffdf94;font-weight:700;margin-right:9px}
 .sv .hx-a span{font-size:16px}
 @media(max-width:768px){.sv{margin:0 8px;border-radius:20px;padding-top:300px}.sv::after{width:100%;height:440px;bottom:auto;background-position:52% 0;-webkit-mask-image:none;mask-image:none}.sv::before{background:linear-gradient(transparent 170px,#6d1206 400px)}.sv-c{padding:0 18px 28px}.sv ul{grid-template-columns:1fr 1fr;gap:8px 14px;font-size:15px}}
+/* ═══ PRIX EN COULEUR : une ambiance par service ═══ */
+.band-l .pricing-section{padding-top:clamp(56px,6vw,96px)}
+.band-l .sec-l{display:none}
+.band-l .pricing-tabs{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-bottom:22px}
+.band-l .ptab{display:flex;align-items:center;gap:11px;padding:7px 16px 7px 7px;border-radius:99px;border:1px solid rgba(60,40,0,.16);background:#fffaf0;color:#2b2115;font-weight:600;text-align:left;line-height:1.15}
+.band-l .ptab::before{content:'';flex:0 0 40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--c2),var(--c1)) center/cover}
+.band-l .ptab:hover{border-color:var(--c2)}
+.band-l .ptab.on{background:var(--c1);border-color:var(--c1);color:#fff}
+.band-l .price-cat{position:relative;border-radius:30px;overflow:hidden;padding:clamp(26px,3.4vw,54px);background:radial-gradient(80% 90% at 88% 0,var(--c2),transparent 75%),var(--c1);color:#fff;isolation:isolate}
+.band-l .price-cat::before{content:'';position:absolute;z-index:-1;top:0;right:0;width:min(58%,760px);height:clamp(330px,34vw,500px);background-size:cover;background-repeat:no-repeat;-webkit-mask-image:linear-gradient(90deg,transparent,#000 55%),linear-gradient(#000 45%,transparent);mask-image:linear-gradient(90deg,transparent,#000 55%),linear-gradient(#000 45%,transparent);-webkit-mask-composite:source-in;mask-composite:intersect}
+.band-l .price-cat-title{color:#fff;font-size:clamp(50px,6.2vw,96px);line-height:.9;letter-spacing:0;max-width:7em;margin-bottom:12px}
+.band-l .price-cat-sub{color:#ffe2a1;font-family:'Kaushan Script',cursive;font-size:clamp(20px,1.9vw,28px);line-height:1.25;max-width:19em;margin-bottom:clamp(30px,5.6vw,92px)}
+.band-l .pricing-grid{align-items:stretch;gap:18px;margin-bottom:26px}
+.band-l .price-card{display:flex;flex-direction:column;background:#fffaf0;border:0;border-radius:24px;padding:clamp(24px,2.2vw,36px);--gold:var(--c1)}
+.band-l .price-card .price-features{flex:1}
+.band-l .price-card .amount{font-size:74px;letter-spacing:-.01em}.band-l .price-card .currency{font-size:26px;align-self:flex-start;margin-top:6px}
+.band-l .price-card .price-tier{color:var(--c2);font-weight:700}
+.band-l .price-card .price-name{font-size:32px;margin-bottom:10px}
+.band-l .price-card .price-features li::before{content:'✓';color:var(--c2);font-size:14px;font-weight:800;top:1px}.band-l .price-card .price-features li{padding-left:24px}
+.band-l .price-card .price-btn{border:1.5px solid var(--c1);color:var(--c1)}.band-l .price-card .price-btn:hover{background:var(--c1);color:#fff}
+.band-l .price-card .price-badge{align-self:flex-start;background:var(--c1);color:#fff;border:0}
+.band-l .price-card.featured{background:linear-gradient(160deg,#ffe9ae,#e6bd58 45%,#c08d2a);color:#1c1204;--light:#1c1204;--l3:#3d2b0c;--l4:#5b4315;--gold:#1c1204;--line:rgba(40,25,0,.2);box-shadow:0 26px 60px rgba(0,0,0,.35);transform:none}
+.band-l .price-card.featured .price-tier,.band-l .price-card.featured .price-features li::before{color:#1c1204}
+.band-l .price-card.featured .price-badge{background:#1c1204;color:#ffe2a1}
+.band-l .price-card.featured .price-btn{background:#1c1204;color:#ffe2a1;border-color:#1c1204}.band-l .price-card.featured .price-btn:hover{background:var(--c1);color:#fff}
+@media(min-width:961px){.band-l .price-card.featured{margin-top:-22px}.band-l .price-card.featured:hover{transform:translateY(-6px)}}
+.band-l .combo-card{background:#fffaf0;border:0;border-radius:24px;display:flex;flex-direction:column;--gold:var(--c1)}.band-l .combo-card .combo-items{flex:1}.band-l .combo-badge{align-self:flex-start;background:var(--c1)!important;color:#fff!important;border:0!important}.band-l .combo-cta{border:1.5px solid var(--c1);color:var(--c1)}.band-l .combo-cta:hover{background:var(--c1);color:#fff}
+.band-l .compare-wrap{background:#fffaf0;border:0;color:#1a130a;--gold:var(--c1);margin:0 0 24px}
+.band-l .all-b{color:#fff;border-color:#ffe2a1}
+.band-l details.price-extras{border-radius:20px;background:#fffaf0;border:1px solid rgba(60,40,0,.12);margin-top:18px}
+@media(max-width:1180px){.band-l .pricing-tabs{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:768px){
+ .band-l .pricing-section{padding-left:12px;padding-right:12px}.band-l .sec-hd,.band-l .wb-intro{padding:0 8px}
+ .band-l .pricing-tabs{display:flex;margin:0 -12px 14px;padding:0 12px 6px}.band-l .ptab{flex:0 0 auto}
+ .band-l .price-cat{border-radius:24px;padding:210px 18px 24px}.band-l .price-cat::before{width:100%;height:330px;-webkit-mask-image:linear-gradient(#000 45%,transparent);mask-image:linear-gradient(#000 45%,transparent);-webkit-mask-composite:initial;mask-composite:initial}
+ .band-l .price-cat-title{font-size:52px}.band-l .price-cat-sub{margin-bottom:22px}
+ .band-l .pricing-grid,.band-l .combos-grid{margin-inline:-18px;padding-inline:18px;scroll-padding:18px}
+ .band-l .price-card,.band-l .combo-card{flex:0 0 86%}
+}
+@media(min-width:769px) and (max-width:1000px){.band-l .pricing-grid{grid-template-columns:repeat(2,1fr)}}
+#pcat-wedding-photo,.ptab[onclick*="wedding-photo"]{--c1:#4a0f1c;--c2:#8a2436}
+#pcat-wedding-photo::before{background-image:url(images/home/prix/wedding-photo.webp);background-position:50% 16%}
+#pcat-wedding-video,.ptab[onclick*="wedding-video"]{--c1:#3b1430;--c2:#7a2f5f}
+#pcat-wedding-video::before{background-image:url(images/home/prix/wedding-video.webp);background-position:50% 30%}
+#pcat-engagement,.ptab[onclick*="engagement"]{--c1:#43210f;--c2:#8f4a22}
+#pcat-engagement::before{background-image:url(images/home/prix/engagement.webp);background-position:60% 20%}
+#pcat-portrait,.ptab[onclick*="portrait"]{--c1:#3c2a05;--c2:#8a6410}
+#pcat-portrait::before{background-image:url(images/home/prix/portrait.webp);background-position:50% 14%}
+#pcat-studio,.ptab[onclick*="studio"]{--c1:#2c0a10;--c2:#7b1626}
+#pcat-studio::before{background-image:url(images/home/prix/studio.webp);background-position:50% 24%}
+#pcat-event,.ptab[onclick*="event"]{--c1:#47130f;--c2:#93301f}
+#pcat-event::before{background-image:url(images/home/prix/event.webp);background-position:40% 20%}
+#pcat-branding,.ptab[onclick*="branding"]{--c1:#0d2430;--c2:#1f5268}
+#pcat-branding::before{background-image:url(images/home/prix/branding.webp);background-position:50% 40%}
+#pcat-graphic,.ptab[onclick*="graphic"]{--c1:#241003;--c2:#7a4306}
+#pcat-graphic::before{background-image:url(images/home/prix/graphic.webp);background-position:50% 28%}
+#pcat-printing,.ptab[onclick*="printing"]{--c1:#0c1f38;--c2:#24508a}
+#pcat-printing::before{background-image:url(images/home/prix/printing.webp);background-position:50% 60%}
+#pcat-drone,.ptab[onclick*="drone"]{--c1:#08293a;--c2:#17678a}
+#pcat-social,.ptab[onclick*="social"]{--c1:#101a3a;--c2:#2f4a96}
+#pcat-social::before{background-image:url(images/home/prix/social.webp);background-position:40% 30%}
+#pcat-combos,.ptab[onclick*="combos"]{--c1:#082e2b;--c2:#157067}
+#pcat-combos::before{background-image:url(images/home/prix/combos.webp);background-position:50% 20%}
+.ptab[onclick*="wedding-photo"]::before{background-image:url(images/home/prix/wedding-photo-p.webp)!important}
+.ptab[onclick*="wedding-video"]::before{background-image:url(images/home/prix/wedding-video-p.webp)!important}
+.ptab[onclick*="engagement"]::before{background-image:url(images/home/prix/engagement-p.webp)!important}
+.ptab[onclick*="portrait"]::before{background-image:url(images/home/prix/portrait-p.webp)!important}
+.ptab[onclick*="studio"]::before{background-image:url(images/home/prix/studio-p.webp)!important}
+.ptab[onclick*="event"]::before{background-image:url(images/home/prix/event-p.webp)!important}
+.ptab[onclick*="branding"]::before{background-image:url(images/home/prix/branding-p.webp)!important}
+.ptab[onclick*="graphic"]::before{background-image:url(images/home/prix/graphic-p.webp)!important}
+.ptab[onclick*="printing"]::before{background-image:url(images/home/prix/printing-p.webp)!important}
+.ptab[onclick*="social"]::before{background-image:url(images/home/prix/social-p.webp)!important}
+.ptab[onclick*="combos"]::before{background-image:url(images/home/prix/combos-p.webp)!important}
+.band-l .price-card,.band-l .combo-card{color:#1a130a}.band-l .price-card.featured{color:#1c1204}
+#pcat-combos::before{background-position:50% 42%}.band-l .combos-grid{margin-top:0;margin-bottom:26px}
 </style>
 <link rel="preload" as="font" type="font/woff2" href="fonts/bebas-neue.woff2" crossorigin>
 </head>
@@ -1733,7 +1809,7 @@ nav{background:rgba(14,10,5,.74)}nav.sm{background:rgba(14,10,5,.9)}.nav-links>l
         <div class="price-amount"><span class="currency">$</span><span class="amount">110</span><span class="period">USD</span></div>
         <div class="price-meta">
           <div class="price-meta-row"><span>Duration</span><span>1 hour</span></div>
-          <div class="price-meta-row"><span>Delivery</span><span>3–5 days</span></div>
+          <div class="price-meta-row"><span>Delivery</span><span>48h</span></div>
         </div>
         <ul class="price-features">
           <li>10 premium retouched photos</li>
@@ -1753,7 +1829,7 @@ nav{background:rgba(14,10,5,.74)}nav.sm{background:rgba(14,10,5,.9)}.nav-links>l
         <div class="price-amount"><span class="currency">$</span><span class="amount">200</span><span class="period">USD</span></div>
         <div class="price-meta">
           <div class="price-meta-row"><span>Duration</span><span>2 hours</span></div>
-          <div class="price-meta-row"><span>Delivery</span><span>2–3 days</span></div>
+          <div class="price-meta-row"><span>Delivery</span><span>48h</span></div>
         </div>
         <ul class="price-features">
           <li>20 premium retouched photos</li>
@@ -1773,7 +1849,7 @@ nav{background:rgba(14,10,5,.74)}nav.sm{background:rgba(14,10,5,.9)}.nav-links>l
         <div class="price-amount"><span class="currency">$</span><span class="amount">320</span><span class="period">USD</span></div>
         <div class="price-meta">
           <div class="price-meta-row"><span>Duration</span><span>3h+</span></div>
-          <div class="price-meta-row"><span>Delivery</span><span>2–3 days</span></div>
+          <div class="price-meta-row"><span>Delivery</span><span>48h</span></div>
         </div>
         <ul class="price-features">
           <li>35 premium retouched photos</li>
