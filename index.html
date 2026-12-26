@@ -1090,6 +1090,12 @@ body.light nav{--light:#fff;--l3:#d8ccb6;color:#fff}
 @media(max-width:1000px){.cv{grid-template-columns:1fr 1fr}.cv-x{grid-column:1/-1}}
 @media(max-width:768px){.cv{grid-template-columns:1fr;gap:10px;padding:0 12px}.cv-x ol{grid-template-columns:1fr;gap:0}.cv-x li{border-top:0;border-left:2px solid rgba(232,201,107,.4);padding:0 0 20px 20px}.cv-x li:last-child{padding-bottom:0}.cv-x li::before{top:4px;left:-7px}.ab-sym{inset:0 -4%}}
 @media(max-width:768px){.ab-f{display:grid;grid-template-columns:.8fr 1.1fr 1.1fr;gap:14px;font-size:14px;line-height:1.3}.ab-f b{font-size:38px}.ab-i{margin-top:26px}}
+.cv{grid-template-columns:2.35fr 1fr .85fr}.cv-x ol{grid-template-columns:repeat(4,1fr);gap:18px}
+.cv-x span{font-size:14px;line-height:1.35}
+.cv-g .cv-b{margin-bottom:2px;font-size:54px}.cv-g .cv-b2 small{display:block;font-family:'Outfit',sans-serif;font-size:14px;line-height:1.3;margin:2px 0 12px}
+@media(max-width:1180px){.cv{grid-template-columns:1fr 1fr}.cv-x{grid-column:1/-1}}
+@media(max-width:768px){.cv{grid-template-columns:1fr}.cv-x ol{grid-template-columns:1fr;gap:0}}
+.cv-g .cv-b2{font-size:34px;line-height:1.05}
 </style>
 <link rel="preload" as="font" type="font/woff2" href="fonts/bebas-neue.woff2" crossorigin>
 </head>
@@ -2282,10 +2288,11 @@ body.light nav{--light:#fff;--l3:#d8ccb6;color:#fff}
 <div class="cv">
   <div class="cv-c cv-x"><h3 data-i="expLabel"></h3><ol>
     <li><b data-i="cvY1"></b><strong data-i="cv1"></strong><span>Rooby Design</span></li>
-    <li><b data-i="cvY2"></b><strong data-i="professorRole"></strong><span data-i="professorOrg"></span></li>
-    <li><b>2020–2026</b><strong data-i="mmRole"></strong><span data-i="mmOrg"></span></li></ol></div>
+    <li><b data-i="cvY2"></b><strong data-i="professorRole"></strong><span>CFPH – Canado Technique<br>CETINFO</span></li>
+    <li><b>2020–2026</b><strong data-i="mmRole"></strong><span data-i="mmOrg"></span></li>
+    <li><b data-i="cvY4"></b><strong data-i="cv4"></strong><span>CCMD, Centre Communautaire des Métiers Digitaux</span></li></ol></div>
   <div class="cv-c"><h3 data-i="cvS"></h3><ul class="cv-t"><li data-i="k1"></li><li data-i="k2"></li><li data-i="k3"></li><li data-i="k4"></li><li data-i="k5"></li><li>Adobe Creative Suite</li></ul></div>
-  <div class="cv-c cv-g"><h3 data-i="certLabel"></h3><p class="cv-b">CCNA</p><p>Cisco Academy<br>Adobe Certified</p></div>
+  <div class="cv-c cv-g"><h3 data-i="certLabel"></h3><p class="cv-b">CCNA</p><p class="cv-b cv-b2">CCNP ENCOR <small data-i="cc1"></small></p><p>Cisco Academy<br>Adobe Certified</p></div>
 </div></section>
 <section class="section" id="aprann">
   <div class="sec-hd reveal"><span class="sec-n">▶</span><h2 class="sec-t" data-i="learnT">Apprendre en créole</h2><div class="sec-l"></div></div>
@@ -3989,6 +3996,9 @@ var _orm=openResModal;openResModal=function(){document.getElementById('resModal'
 Object.assign(T.en,{expLabel:'My path',certLabel:'Certifications',cvS:'What I do',cvY1:'Since 2018',cvY2:'Since 2019',cv1:'Founder and creative director',professorRole:'Teacher, graphic design and networks',professorOrg:'Technical institute',mmRole:'Multimedia manager',mmOrg:'Media organization',k1:'Photography',k2:'Video and editing',k3:'Graphic design',k4:'Social media',k5:'Cisco networks'});
 Object.assign(T.fr,{expLabel:'Mon parcours',certLabel:'Certifications',cvS:'Ce que je fais',cvY1:'Depuis 2018',cvY2:'Depuis 2019',cv1:'Fondateur et directeur créatif',professorRole:'Professeur, design graphique et réseaux',professorOrg:'Institut technique',mmRole:'Gestionnaire multimédia',mmOrg:'Organisation média',k1:'Photographie',k2:'Vidéo et montage',k3:'Design graphique',k4:'Réseaux sociaux',k5:'Réseaux Cisco'});
 Object.assign(T.ht,{expLabel:'Chemen mwen',certLabel:'Sètifika',cvS:'Sa m konn fè',cvY1:'Depi 2018',cvY2:'Depi 2019',cv1:'Fondatè ak direktè kreyatif',professorRole:'Pwofesè, desen grafik ak rezo',professorOrg:'Enstiti teknik',mmRole:'Jesyonè miltimedya',mmOrg:'Òganizasyon medya',k1:'Fotografi',k2:'Videyo ak montaj',k3:'Desen grafik',k4:'Rezo sosyal',k5:'Rezo Cisco'});
+Object.assign(T.en,{cvY4:'Today',cv4:'Co-founder',cc1:'exam passed, 2026',professorRole:'IT and networking teacher'});
+Object.assign(T.fr,{cvY4:'Aujourd\'hui',cv4:'Cofondateur',cc1:'examen réussi, 2026',professorRole:'Professeur en informatique et réseaux'});
+Object.assign(T.ht,{cvY4:'Jodi a',cv4:'Ko-fondatè',cc1:'egzamen pase, 2026',professorRole:'Pwofesè enfòmatik ak rezo'});
 document.addEventListener('DOMContentLoaded',function(){
   // Set today min date for booking
   var dateInp=document.getElementById('r-date');
