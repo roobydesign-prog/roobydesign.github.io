@@ -1128,8 +1128,8 @@ nav{background:rgba(14,10,5,.74)}nav.sm{background:rgba(14,10,5,.9)}.nav-links>l
 .band-l .pricing-section{padding-top:clamp(56px,6vw,96px)}
 .band-l .sec-l{display:none}
 .band-l .pricing-tabs{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;margin-bottom:22px}
-.band-l .ptab{display:flex;align-items:center;gap:11px;padding:7px 16px 7px 7px;border-radius:99px;border:1px solid rgba(60,40,0,.16);background:#fffaf0;color:#2b2115;font-weight:600;text-align:left;line-height:1.15}
-.band-l .ptab::before{content:'';flex:0 0 40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--c2),var(--c1)) center/cover}
+.band-l .ptab{position:relative;display:block;min-height:56px;white-space:nowrap;padding:7px 18px 7px 58px;border-radius:99px;border:1px solid rgba(60,40,0,.16);background:#fffaf0;color:#2b2115;font-weight:600;text-align:left;line-height:1.15}
+.band-l .ptab::before{content:'';position:absolute;left:7px;top:50%;margin-top:-20px;width:40px;height:40px;border-radius:50%;background:linear-gradient(135deg,var(--c2),var(--c1)) center/cover}
 .band-l .ptab:hover{border-color:var(--c2)}
 .band-l .ptab.on{background:var(--c1);border-color:var(--c1);color:#fff}
 .band-l .price-cat{position:relative;border-radius:30px;overflow:hidden;padding:clamp(26px,3.4vw,54px);background:radial-gradient(80% 90% at 88% 0,var(--c2),transparent 75%),var(--c1);color:#fff;isolation:isolate}
@@ -3780,6 +3780,8 @@ function swPcat(id){
     var onclick=b.getAttribute('onclick')||'';
     b.classList.toggle('on',onclick.indexOf("'"+id+"'")>-1||onclick.indexOf('"'+id+'"')>-1);
   });
+  var on=document.querySelector('.ptab.on'),bar=on&&on.parentNode;
+  if(bar&&bar.scrollWidth>bar.clientWidth)bar.scrollLeft=on.offsetLeft-bar.offsetLeft-(bar.clientWidth-on.offsetWidth)/2;
 }
 
 // ══════════════════════════════════════════════════════════
@@ -4118,9 +4120,9 @@ Object.assign(T.ht,{cvY4:'Jodi a',cv4:'Ko-fondatè',cc1:'egzamen pase, 2026',pro
 Object.assign(T.en,{cvY2:'Since 2020',cvY3:'Since 2023'});
 Object.assign(T.fr,{cvY2:'Depuis 2020',cvY3:'Depuis 2023'});
 Object.assign(T.ht,{cvY2:'Depi 2020',cvY3:'Depi 2023'});
-Object.assign(T.en,{cv5:'Multimedia director',mmRole:'Media manager',mmOrg:'Agape Church'});
-Object.assign(T.fr,{cv5:'Directeur multimédia',mmRole:'Gestionnaire média',mmOrg:'Église Agape'});
-Object.assign(T.ht,{cv5:'Direktè miltimedya',mmRole:'Jesyonè medya',mmOrg:'Legliz Agape'});
+Object.assign(T.en,{cv5:'Multimedia director',mmRole:'Multimedia and technical director',mmOrg:'Agape Church'});
+Object.assign(T.fr,{cv5:'Directeur multimédia',mmRole:'Directeur multimédia et technique',mmOrg:'Église Agape'});
+Object.assign(T.ht,{cv5:'Direktè miltimedya',mmRole:'Direktè miltimedya ak teknik',mmOrg:'Legliz Agape'});
 document.addEventListener('DOMContentLoaded',function(){
   // Set today min date for booking
   var dateInp=document.getElementById('r-date');
