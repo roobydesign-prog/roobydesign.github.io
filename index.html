@@ -3,15 +3,18 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Rooby Design — Jean Robenson Raymonvil | Graphic Designer & Photographer</title>
-<meta name="description" content="Rooby Design — Premium graphic design, photography & IT services by Jean Robenson Raymonvil. 8+ years of experience. Logo, branding, wedding photography, flyers and more. Based in Haiti.">
+<title>Rooby Design | Photographe, vidéo et design graphique à Pétion-Ville, Haïti</title>
+<meta name="description" content="Photographe, vidéaste et designer à Pétion-Ville, Haïti. Mariages, portraits, studio, événements, logos et flyers. Tarifs en ligne et réservation par WhatsApp.">
+<link rel="canonical" href="https://www.roobydesign.com/">
 <meta name="keywords" content="Rooby Design, Jean Robenson Raymonvil, graphic designer Haiti, photographer Haiti, logo design, wedding photography, branding, flyers, CCNA, visual identity">
 <meta name="author" content="Jean Robenson Raymonvil">
-<meta property="og:title" content="Rooby Design — Premium Creative Studio">
-<meta property="og:description" content="8+ years of expertise in graphic design, photography and IT. Let's turn your vision into Reality.">
+<meta property="og:title" content="Rooby Design | Photo, vidéo et design en Haïti">
+<meta property="og:description" content="Mariages, portraits, studio, événements et image de marque. Voyez les tarifs et réservez sur WhatsApp.">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:type" content="website">
-<meta property="og:image" content="https://roobydesign-prog.github.io/roobydesign.github.io/images/brand/Slide_01.png">
-<meta property="og:url" content="https://roobydesign-prog.github.io/roobydesign.github.io/">
+<meta property="og:image" content="https://www.roobydesign.com/images/brand/partage.jpg">
+<meta property="og:url" content="https://www.roobydesign.com/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/png" href="images/logo.png">
 <meta name="theme-color" content="#080808">
@@ -24,9 +27,9 @@
   "@type": "LocalBusiness",
   "name": "Rooby Design",
   "description": "Studio créatif premium spécialisé en design graphique, photographie et IT en Haïti.",
-  "url": "https://roobydesign-prog.github.io/roobydesign.github.io/",
-  "logo": "https://roobydesign-prog.github.io/roobydesign.github.io/images/logo.png",
-  "image": "https://roobydesign-prog.github.io/roobydesign.github.io/images/brand/Slide_01.png",
+  "url": "https://www.roobydesign.com/",
+  "logo": "https://www.roobydesign.com/images/logo.png",
+  "image": "https://www.roobydesign.com/images/brand/partage.jpg",
   "founder": {"@type":"Person","name":"Jean Robenson Raymonvil"},
   "foundingDate": "2018",
   "address": {"@type":"PostalAddress","addressLocality":"Pétion-Ville","addressRegion":"Ouest","addressCountry":"HT"},
@@ -44,12 +47,11 @@
     "@type": "OfferCatalog",
     "name": "Services Rooby Design",
     "itemListElement": [
-      {"@type":"Offer","itemOffered":{"@type":"Service","name":"Photographie de Mariage"},"price":"250","priceCurrency":"USD"},
-      {"@type":"Offer","itemOffered":{"@type":"Service","name":"Branding & Logo Design"},"price":"50","priceCurrency":"USD"},
-      {"@type":"Offer","itemOffered":{"@type":"Service","name":"Design Graphique"},"price":"20","priceCurrency":"USD"}
+      {"@type":"Offer","itemOffered":{"@type":"Service","name":"Photographie de Mariage"}},
+      {"@type":"Offer","itemOffered":{"@type":"Service","name":"Branding & Logo Design"}},
+      {"@type":"Offer","itemOffered":{"@type":"Service","name":"Design Graphique"}}
     ]
-  },
-  "aggregateRating": {"@type":"AggregateRating","ratingValue":"5","reviewCount":"120","bestRating":"5"}
+  }
 }
 </script>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@1,400;1,600&display=swap" rel="stylesheet">
@@ -102,7 +104,7 @@ button{font-family:'Outfit',sans-serif}
 /* ═══════════════════════════════════════════
    LOADER
 ═══════════════════════════════════════════ */
-#loader{position:fixed;inset:0;background:#050505;z-index:9500;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;transition:opacity .9s var(--ease),visibility .9s}
+#loader{position:fixed;inset:0;background:#050505;z-index:9500;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:24px;transition:opacity .35s var(--ease),visibility .9s}
 #loader.out{opacity:0;visibility:hidden}
 .ld-img{height:72px;object-fit:contain;animation:ldPulse 1.3s ease-in-out infinite}
 .ld-fb{font-family:'Bebas Neue',sans-serif;font-size:72px;color:var(--gold);letter-spacing:.1em;animation:ldPulse 1.3s ease-in-out infinite;display:none}
@@ -837,6 +839,24 @@ footer{padding:80px 60px 48px;background:var(--d2);border-top:1px solid rgba(201
 .ba-drag-hint.hide{opacity:0}
 @media(max-width:768px){.ba-section{padding:60px 24px}.ba-grid{grid-template-columns:1fr}.ba-slider-wrap{cursor:pointer}}
 @media(max-width:480px){.ba-section{padding:48px 16px}}
+/* Débordement et bouton WhatsApp */
+html,body{overflow-x:clip}
+.wa-float-wrap{right:22px;display:block}
+.wa-float-wrap .wa-tooltip{position:absolute;right:66px;bottom:0;width:280px}
+.g-item img{object-position:50% 22%}
+@media(max-width:768px){.wa-float-wrap{display:none}}
+/* Aprann / YouTube */
+.learn-d{max-width:620px;color:var(--l2);line-height:1.7;margin-bottom:28px}
+.learn-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-bottom:30px}
+.learn-card{display:block;color:inherit;text-decoration:none}
+.learn-img{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;border:1px solid rgba(201,168,76,.25)}
+.learn-img img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.learn-card:hover img{transform:scale(1.05)}
+.learn-play{position:absolute;inset:0;margin:auto;width:54px;height:54px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:var(--gold);color:#111;font-size:18px;padding-left:4px}
+.learn-t{display:block;margin-top:12px;font-weight:600;font-size:16px;line-height:1.4}
+.h-slide img{object-position:50% 20%}
+@media(max-width:768px){.learn-grid{grid-template-columns:1fr}.h-frame{aspect-ratio:4/5}
+  .cookie{padding:10px 16px;flex-direction:row;align-items:center;gap:10px}.cookie-t{font-size:11px;line-height:1.35}.cookie-btns button{padding:9px 12px}}
 </style>
 </head>
 <body>
@@ -934,11 +954,11 @@ footer{padding:80px 60px 48px;background:var(--d2);border-top:1px solid rgba(201
 
   <!-- Fond : slide courante floutée -->
   <div class="hero-bg" aria-hidden="true">
-    <div class="h-bg on"><img src="images/brand/Slide_01.png" alt="" aria-hidden="true" onerror="this.style.display='none'"></div>
-    <div class="h-bg"><img src="images/brand/Slide_02.jpg" alt="" aria-hidden="true" onerror="this.style.display='none'"></div>
-    <div class="h-bg"><img src="images/brand/Slide_03.jpg" alt="" aria-hidden="true" onerror="this.style.display='none'"></div>
-    <div class="h-bg"><img src="images/brand/Slide_04.jpg" alt="" aria-hidden="true" onerror="this.style.display='none'"></div>
-    <div class="h-bg"><img src="images/brand/Slide_05.jpg" alt="" aria-hidden="true" onerror="this.style.display='none'"></div>
+    <div class="h-bg on"><img src="images/brand/rooby-portrait.jpg" alt="" aria-hidden="true"></div>
+    <div class="h-bg"><img src="images/th/Wedding_(11).webp" alt="" aria-hidden="true" loading="lazy"></div>
+    <div class="h-bg"><img src="images/th/Studio_(37).webp" alt="" aria-hidden="true" loading="lazy"></div>
+    <div class="h-bg"><img src="images/th/Studio_(60).webp" alt="" aria-hidden="true" loading="lazy"></div>
+    <div class="h-bg"><img src="images/brand/Slide_03.jpg" alt="" aria-hidden="true" loading="lazy"></div>
     <div class="hero-bg-overlay"></div>
   </div>
 
@@ -947,9 +967,9 @@ footer{padding:80px 60px 48px;background:var(--d2);border-top:1px solid rgba(201
   <div class="hero-content">
     <div class="hero-tag" data-i="portfolio">Portfolio 2026</div>
     <h1 class="hero-name">Rooby<br><span class="g">Design</span></h1>
-    <p class="hero-sub" data-i="heroSub">Shaping brands that leave a mark — through <b>design</b>, <b>photography</b> &amp; <b>visual storytelling</b>. Based in Haiti, working worldwide.</p>
+    <p class="hero-sub" data-i="heroSub"><b>Photo, vidéo et design</b> à Pétion-Ville. Votre mariage, votre portrait, votre événement, et l'image de votre entreprise.</p>
     <div class="hero-btns">
-      <div class="scarcity-badge" id="scarcityBadge"><span class="sc-dot"></span><span id="scarcityText">⚡ 1 slot available this month</span></div>
+      <div class="scarcity-badge" id="scarcityBadge"><span class="sc-dot"></span><span data-i="trust24">Réponse sur WhatsApp en 24 heures</span></div>
       <div class="hero-btns-row">
         <button class="btn-g" onclick="openResModal()" data-i="bookNow">Book Now &#8594;</button>
         <a href="#pricing" class="btn-o" data-i="seePrices">See Prices</a>
@@ -966,17 +986,17 @@ footer{padding:80px 60px 48px;background:var(--d2);border-top:1px solid rgba(201
   <div class="hero-visual">
     <div class="h-frame" id="hFrame" aria-roledescription="carousel">
       <div class="h-slides">
-      <div class="h-slide on" data-title="slide1" data-cat="Branding"><img src="images/brand/Slide_01.png" alt="Visual Identity" onerror="this.parentNode.classList.add('ph')"><div class="h-ph"><span class="h-ph-n">01</span></div></div>
-      <div class="h-slide" data-title="slide2" data-cat="Branding"><img src="images/brand/Slide_02.jpg" alt="Logo Design" loading="lazy" onerror="this.parentNode.classList.add('ph')"><div class="h-ph"><span class="h-ph-n">02</span></div></div>
-      <div class="h-slide" data-title="slide3" data-cat="Identity"><img src="images/brand/Slide_03.jpg" alt="Brand Colors" loading="lazy" onerror="this.parentNode.classList.add('ph')"><div class="h-ph"><span class="h-ph-n">03</span></div></div>
-      <div class="h-slide" data-title="slide4" data-cat="Identity"><img src="images/brand/Slide_04.jpg" alt="Typography" loading="lazy" onerror="this.parentNode.classList.add('ph')"><div class="h-ph"><span class="h-ph-n">04</span></div></div>
-      <div class="h-slide" data-title="slide5" data-cat="Presentation"><img src="images/brand/Slide_05.jpg" alt="Mockups" loading="lazy" onerror="this.parentNode.classList.add('ph')"><div class="h-ph"><span class="h-ph-n">05</span></div></div>
+      <div class="h-slide on" data-title="slide1" data-cat="Rooby Design"><img src="images/brand/rooby-portrait.jpg" alt="Jean Robenson Raymonvil, Rooby Design" fetchpriority="high" onerror="this.parentNode.classList.add('ph')"><div class="h-ph"><span class="h-ph-n">01</span></div></div>
+      <div class="h-slide" data-title="slide2" data-cat="Maryaj / Mariage"><img src="images/images/photo/Wedding_(11).jpg" alt="Mariage photographié par Rooby Design" loading="lazy" onerror="this.parentNode.classList.add('ph')"><div class="h-ph"><span class="h-ph-n">02</span></div></div>
+      <div class="h-slide" data-title="slide3" data-cat="Studio"><img src="images/images/photo/Studio_(37).jpg" alt="Danseurs en studio" loading="lazy" onerror="this.parentNode.classList.add('ph')"><div class="h-ph"><span class="h-ph-n">03</span></div></div>
+      <div class="h-slide" data-title="slide4" data-cat="Portrait"><img src="images/images/photo/Studio_(60).jpg" alt="Portrait en studio" loading="lazy" onerror="this.parentNode.classList.add('ph')"><div class="h-ph"><span class="h-ph-n">04</span></div></div>
+      <div class="h-slide" data-title="slide5" data-cat="Branding"><img src="images/brand/Slide_03.jpg" alt="Identité visuelle" loading="lazy" onerror="this.parentNode.classList.add('ph')"><div class="h-ph"><span class="h-ph-n">05</span></div></div>
       </div>
       <span class="fr-c fr-tl"></span><span class="fr-c fr-tr"></span><span class="fr-c fr-bl"></span><span class="fr-c fr-br"></span>
       <div class="s-cnt" id="sCnt"><span id="sCur">01</span><span class="s-cnt-sep">/</span><span>05</span></div>
       <div class="s-info">
-        <div class="s-cat" id="sCat">Branding</div>
-        <div class="s-title" id="sTitle" data-i="slide1">Visual Identity</div>
+        <div class="s-cat" id="sCat">Rooby Design</div>
+        <div class="s-title" id="sTitle" data-i="slide1">Rooby</div>
       </div>
       <div class="s-nav">
         <button class="s-btn" onclick="hNav(-1)" aria-label="Previous slide">&#8592;</button>
@@ -1057,7 +1077,7 @@ footer{padding:80px 60px 48px;background:var(--d2);border-top:1px solid rgba(201
   <div class="profile-grid">
     <div class="reveal">
       <div class="profile-img-wrap">
-        <img src="images/brand/Slide_02.jpg" alt="Jean Robenson Raymonvil" class="profile-img" onerror="this.src='images/brand/Slide_01.png'">
+        <img src="images/brand/jean-robenson-raymonvil.jpg" alt="Jean Robenson Raymonvil" class="profile-img" loading="lazy" onerror="this.src='images/brand/Slide_01.jpg'">
         <div class="profile-img-fr"></div>
         <div class="profile-badge">
           <div class="profile-badge-n">8+</div>
@@ -1068,7 +1088,7 @@ footer{padding:80px 60px 48px;background:var(--d2);border-top:1px solid rgba(201
     <div class="reveal-r">
       <h2 class="profile-name">Jean Robenson<br>Raymonvil</h2>
       <div class="profile-title">Creative Director · Photographer · Multimedia Strategist</div>
-      <p class="profile-bio">I don't just create visuals — I build <strong>experiences that leave a mark</strong>. With 8+ years at the intersection of design, photography and technology, I help brands communicate with precision, emotion and purpose. Every project is a conversation between aesthetics and strategy.</p>
+      <p class="profile-bio" data-i="bioLong">I don't just create visuals — I build <strong>experiences that leave a mark</strong>. With 8+ years at the intersection of design, photography and technology, I help brands communicate with precision, emotion and purpose. Every project is a conversation between aesthetics and strategy.</p>
       <div class="skills-label" data-i="skillsLabel">Core Skills</div>
       <div class="skills-grid">
         <div class="skill-item"><span class="skill-icon">🎨</span><span class="skill-name">Graphic Design</span></div>
@@ -2197,6 +2217,20 @@ footer{padding:80px 60px 48px;background:var(--d2);border-top:1px solid rgba(201
 
 <div class="divider"></div>
 
+<!-- ═══════ APRANN / YOUTUBE ═══════ -->
+<section class="section" id="aprann">
+  <div class="sec-hd reveal"><span class="sec-n">▶</span><h2 class="sec-t" data-i="learnT">Apprendre en créole</h2><div class="sec-l"></div></div>
+  <p class="learn-d reveal" data-i="learnD">Des leçons vidéo gratuites : photo, montage et métier créatif. De nouvelles vidéos chaque semaine.</p>
+  <div class="learn-grid">
+    <a class="learn-card reveal" href="https://www.youtube.com/watch?v=knX8rbHfBvw" target="_blank" rel="noopener"><span class="learn-img"><img src="https://i.ytimg.com/vi/knX8rbHfBvw/hqdefault.jpg" alt="" loading="lazy" width="480" height="270"><span class="learn-play" aria-hidden="true">▶</span></span><span class="learn-t">Enstale DaVinci Resolve GRATIS, etap pa etap</span></a>
+    <a class="learn-card reveal" href="https://www.youtube.com/watch?v=MyGzGaCPRSk" target="_blank" rel="noopener"><span class="learn-img"><img src="https://i.ytimg.com/vi/MyGzGaCPRSk/hqdefault.jpg" alt="" loading="lazy" width="480" height="270"><span class="learn-play" aria-hidden="true">▶</span></span><span class="learn-t">Ki kamera pou m achte ?</span></a>
+    <a class="learn-card reveal" href="https://www.youtube.com/watch?v=hTfgmQqvk8w" target="_blank" rel="noopener"><span class="learn-img"><img src="https://i.ytimg.com/vi/hTfgmQqvk8w/hqdefault.jpg" alt="" loading="lazy" width="480" height="270"><span class="learn-play" aria-hidden="true">▶</span></span><span class="learn-t">Kijan pou fè fon flou nan foto ?</span></a>
+  </div>
+  <a class="btn-g" href="https://www.youtube.com/@roobydesign?sub_confirmation=1" target="_blank" rel="noopener" data-i="learnB">S'abonner sur YouTube</a>
+</section>
+
+<div class="divider"></div>
+
 <!-- ═══════ TESTIMONIALS — PREMIUM ═══════ -->
 <section class="section" id="testimonials">
   <div class="sec-hd reveal"><span class="sec-n">09</span><h2 class="sec-t" data-i="testimonials">Testimonials</h2><div class="sec-l"></div></div>
@@ -2827,7 +2861,7 @@ en:{
   errSvc:'Please choose a service first',errPhone:'Please enter your WhatsApp number',errDate:'Please choose a date',
   baTitle:'Before / After',baIntro:'Drag the handle to reveal the transformation. Every project is a rethought identity, a vision made real.',baHint:'← Drag →',before:'Before',after:'After',afterRetouch:'After Retouch',
   ba1t:'Visual Identity — Full Branding',ba2t:'Photo Retouching — Post-Production',
-  heroSub:'Shaping brands that leave a mark — through <b>design</b>, <b>photography</b> &amp; <b>visual storytelling</b>. Based in Haiti, working worldwide.',heroCap:'Selected work — 2018 → 2026',slide1:'Visual Identity',slide2:'Logo Design',slide3:'Brand Colors',slide4:'Typography',slide5:'Mockups',
+  heroSub:'<b>Photo, video and design</b> in Pétion-Ville. Your wedding, your portrait, your event, and the image of your business.',heroCap:'Selected work — 2018 → 2026',slide1:'Rooby',slide2:'Weddings',slide3:'Studio',slide4:'Portraits',slide5:'Brand Identity',bioLong:'I don\'t just create visuals, I build <strong>experiences that leave a mark</strong>. With 8+ years in design, photography and technology, I help brands communicate with precision and emotion.',trust24:'We reply on WhatsApp within 24 hours',learnT:'Learn in Creole',learnD:'Free video lessons on photography, editing and creative business. New videos every week.',learnB:'Subscribe on YouTube',
   waHd:'💬 Quick message',waQ1:'📸 Wedding Photography',waQ2:'🏢 Logo & Branding',waQ3:'🎯 Graphic Design',waQ4:'💬 Other question',waSub:'Pick a topic to pre-fill your message:',trsCount:'Based on 120+ reviews',copied:'Copied!',
   rcHd:'Send Your Payment Receipt',rcSub:'After making a payment, send your receipt directly on WhatsApp for a quick confirmation.',
   rc1:'Take a screenshot or photo of your payment confirmation',rc2:'Open WhatsApp and send it directly to us',rc3:'We confirm your booking within 24 hours',rcBtn:'Send Receipt on WhatsApp',confirmWa:'Confirm via WhatsApp',
@@ -2989,7 +3023,7 @@ fr:{
   errSvc:'Veuillez d\'abord choisir un service',errPhone:'Veuillez entrer votre numéro WhatsApp',errDate:'Veuillez choisir une date',
   baTitle:'Avant / Après',baIntro:'Glissez le curseur pour voir la transformation. Chaque projet est une identité repensée, une vision réalisée.',baHint:'← Glisser →',before:'Avant',after:'Après',afterRetouch:'Après Retouche',
   ba1t:'Identité Visuelle — Branding Complet',ba2t:'Retouche Photo — Post-Production',
-  heroSub:'Des marques qui marquent — par le <b>design</b>, la <b>photographie</b> &amp; le <b>storytelling visuel</b>. Basé en Haïti, actif dans le monde entier.',heroCap:'Travaux sélectionnés — 2018 → 2026',slide1:'Identité Visuelle',slide2:'Création de Logo',slide3:'Couleurs de Marque',slide4:'Typographie',slide5:'Mockups',
+  heroSub:'<b>Photo, vidéo et design</b> à Pétion-Ville. Votre mariage, votre portrait, votre événement, et l\'image de votre entreprise.',heroCap:'Travaux sélectionnés — 2018 → 2026',slide1:'Rooby',slide2:'Mariages',slide3:'Studio',slide4:'Portraits',slide5:'Identité visuelle',bioLong:'Je ne crée pas seulement des visuels, je construis des <strong>expériences qui marquent</strong>. Avec plus de 8 ans en design, en photographie et en technologie, j\'aide les marques à communiquer avec précision et émotion.',trust24:'Réponse sur WhatsApp en 24 heures',learnT:'Apprendre en créole',learnD:'Des leçons vidéo gratuites : photo, montage et métier créatif. De nouvelles vidéos chaque semaine.',learnB:'S\'abonner sur YouTube',
   waHd:'💬 Écrire rapidement',waQ1:'📸 Photographie Mariage',waQ2:'🏢 Logo & Branding',waQ3:'🎯 Design Graphique',waQ4:'💬 Autre question',waSub:'Choisissez un sujet pour pré-remplir le message :',trsCount:'Basé sur 120+ avis',copied:'Copié !',
   rcHd:'Envoyez votre reçu de paiement',rcSub:'Après votre paiement, envoyez votre reçu directement sur WhatsApp pour une confirmation rapide.',
   rc1:'Faites une capture ou une photo de votre confirmation de paiement',rc2:'Ouvrez WhatsApp et envoyez-la nous directement',rc3:'Nous confirmons votre réservation sous 24h',rcBtn:'Envoyer le reçu sur WhatsApp',confirmWa:'Confirmer via WhatsApp',
@@ -3152,7 +3186,7 @@ ht:{
   errSvc:'Tanpri chwazi yon sèvis anvan',errPhone:'Tanpri antre nimewo WhatsApp ou',errDate:'Tanpri chwazi yon dat',
   baTitle:'Anvan / Apre',baIntro:'Glise kirsè a pou wè transfòmasyon an. Chak pwojè se yon idantite repanse, yon vizyon ki reyalize.',baHint:'← Glise →',before:'Anvan',after:'Apre',afterRetouch:'Apre Retouch',
   ba1t:'Idantite Vizyèl — Branding Konplè',ba2t:'Retouch Foto — Pòs-Pwodiksyon',
-  heroSub:'Mak ki kite tras — atravè <b>design</b>, <b>fotografi</b> &amp; <b>istwa vizyèl</b>. Baze an Ayiti, k ap travay toupatou nan mond lan.',heroCap:'Travay chwazi — 2018 → 2026',slide1:'Idantite Vizyèl',slide2:'Kreyasyon Logo',slide3:'Koulè Mak',slide4:'Tipografi',slide5:'Mockup',
+  heroSub:'<b>Foto, videyo ak design</b> nan Pétion-Ville. Maryaj ou, pòtrè w, evènman w, ak imaj biznis ou.',heroCap:'Travay chwazi — 2018 → 2026',slide1:'Rooby',slide2:'Maryaj',slide3:'Estidyo',slide4:'Pòtrè',slide5:'Idantite vizyèl',bioLong:'Mwen pa kreye vizyèl sèlman, mwen bati <strong>eksperyans ki kite tras</strong>. Ak plis pase 8 ane nan design, fotografi ak teknoloji, m ap ede mak yo kominike ak presizyon epi ak emosyon.',trust24:'Repons sou WhatsApp nan 24 è',learnT:'Aprann an kreyòl',learnD:'Leson videyo gratis : foto, montaj ak biznis kreyatif. Nouvo videyo chak semèn.',learnB:'Abòne sou YouTube',
   waHd:'💬 Ekri rapid',waQ1:'📸 Foto Maryaj',waQ2:'🏢 Logo & Branding',waQ3:'🎯 Design Grafik',waQ4:'💬 Lòt kesyon',waSub:'Chwazi yon sijè pou mesaj la prepare davans :',trsCount:'Baze sou 120+ avi',copied:'Kopye !',
   rcHd:'Voye resi peman ou',rcSub:'Apre ou fin peye, voye resi a dirèkteman sou WhatsApp pou yon konfimasyon rapid.',
   rc1:'Fè yon kapti oswa yon foto konfimasyon peman an',rc2:'Ouvri WhatsApp epi voye l ban nou dirèkteman',rc3:'Nou konfime rezèvasyon ou nan 24 èdtan',rcBtn:'Voye resi a sou WhatsApp',confirmWa:'Konfime sou WhatsApp',
@@ -3228,7 +3262,7 @@ function applyLang(l){
     var nav = (navigator.language||navigator.userLanguage||'en').toLowerCase();
     if(nav.startsWith('fr')) currentLang='fr';
     else if(nav.startsWith('ht')) currentLang='ht';
-    else currentLang='en';
+    else { var tz='';try{tz=Intl.DateTimeFormat().resolvedOptions().timeZone;}catch(e){} currentLang=(tz==='America/Port-au-Prince')?'ht':'en'; }
   } else { currentLang=saved; }
 })();
 
@@ -3663,7 +3697,7 @@ function fG(tab,cat,btn){
     div.className='g-item'+(item.tall?' tall':'');
     div.onclick=(function(i,t){return function(){openLB(i,t);};})(idx,tab);
     var img=document.createElement('img');
-    img.src=item.src; img.alt=item.title; img.loading='lazy';
+    img.src=item.src.replace(/^images\/images\/[a-z]+\/(.+)\.jpg$/,'images/th/$1.webp'); img.alt=item.title+' - Rooby Design'; img.loading='lazy';
     img.onerror=function(){
       div.style.background='var(--d4)';
       div.innerHTML='<div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;gap:6px;padding:16px;"><div style="font-size:32px;opacity:.25">🖼️</div><div style="font-size:10px;letter-spacing:.1em;color:var(--l4);text-align:center">'+item.title+'</div></div>';
@@ -3919,23 +3953,7 @@ setTimeout(function(){
 },6000);
 
 // ══════════════════════════════════════════════════════════
-// SCARCITY BADGE — Dynamic slots
-// ══════════════════════════════════════════════════════════
-(function(){
-  var d=new Date();
-  var dayOfMonth=d.getDate();
-  var slots=dayOfMonth<10?3:(dayOfMonth<20?2:1);
-  var el=document.getElementById('scarcityText');
-  if(el){
-    var lang=localStorage.getItem('rdLang')||'en';
-    var msgs={
-      en:'⚡ '+slots+' slot'+(slots>1?'s':'')+' available this month',
-      fr:'⚡ '+slots+' créneau'+(slots>1?'x':'')+' disponible'+(slots>1?'s':'')+' ce mois',
-      ht:'⚡ '+slots+' plas disponib mwa sa a'
-    };
-    el.textContent=msgs[lang]||msgs.en;
-  }
-})();
+// BADGE : délai de réponse (texte dans le dictionnaire, clé trust24)
 
 // ══════════════════════════════════════════════════════════
 // TESTIMONIALS SLIDER
@@ -4101,7 +4119,7 @@ document.addEventListener('DOMContentLoaded',function(){
   initBaSliders();
 
   // Loader dismiss
-  var loaderDelay=window.matchMedia('(prefers-reduced-motion: reduce)').matches?200:1400;
+  var loaderDelay=window.matchMedia('(prefers-reduced-motion: reduce)').matches?0:150;
   setTimeout(function(){
     var loader=document.getElementById('loader');
     if(loader) loader.classList.add('out');
