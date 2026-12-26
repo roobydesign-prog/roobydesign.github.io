@@ -1096,12 +1096,13 @@ body.light nav{--light:#fff;--l3:#d8ccb6;color:#fff}
 @media(max-width:1180px){.cv{grid-template-columns:1fr 1fr}.cv-x{grid-column:1/-1}}
 @media(max-width:768px){.cv{grid-template-columns:1fr}.cv-x ol{grid-template-columns:1fr;gap:0}}
 .cv-g .cv-b2{font-size:34px;line-height:1.05}
-.hx-sl .ev img{object-position:50% 30%}.pick .w img{object-position:50% 30%}
+.hx-sl .ev img{object-position:92% 30%}.pick .w img{object-position:50% 30%}
 nav{background:rgba(14,10,5,.74)}nav.sm{background:rgba(14,10,5,.9)}.nav-links>li>a,.nav-links>li>button:not(.nav-book-btn),.nav-lang .lb:not(.on){color:#e9dfcc}
 .cv{grid-template-columns:1.5fr 1fr}.cv-x{grid-column:1/-1}.cv-x ol{grid-template-columns:repeat(6,1fr);gap:20px}
 .cv-g{display:grid;grid-template-columns:auto auto 1fr;gap:4px 34px;align-items:end;align-content:start}.cv-g h3{grid-column:1/-1;margin-bottom:10px}.cv-g .cv-b2 small{margin-bottom:0}
 @media(max-width:1180px){.cv{grid-template-columns:1fr 1fr}.cv-x ol{grid-template-columns:repeat(3,1fr);row-gap:28px}.cv-g{display:block}.cv-g .cv-b2 small{margin-bottom:12px}}
 @media(max-width:768px){.cv{grid-template-columns:1fr}.cv-x ol{grid-template-columns:1fr;gap:0}}
+@media(max-width:768px){.hx-sl .ev img{object-position:50% 0}}
 </style>
 <link rel="preload" as="font" type="font/woff2" href="fonts/bebas-neue.woff2" crossorigin>
 </head>
@@ -2297,7 +2298,7 @@ nav{background:rgba(14,10,5,.74)}nav.sm{background:rgba(14,10,5,.9)}.nav-links>l
     <li><b data-i="cvY2"></b><strong data-i="professorRole"></strong><span>CETINFO</span></li>
     <li><b>2020–2026</b><strong data-i="mmRole"></strong><span data-i="mmOrg"></span></li>
     <li><b data-i="cvY3"></b><strong data-i="professorRole"></strong><span>CFPH – Canado Technique</span></li>
-    <li><b>2023–2025</b><strong>WELJ</strong><span>Express Services</span></li>
+    <li><b>2023–2025</b><strong data-i="cv5"></strong><span>WELJ Express Services</span></li>
     <li><b data-i="cvY4"></b><strong data-i="cv4"></strong><span>CCMD, Centre Communautaire des Métiers Digitaux</span></li></ol></div>
   <div class="cv-c"><h3 data-i="cvS"></h3><ul class="cv-t"><li data-i="k1"></li><li data-i="k2"></li><li data-i="k3"></li><li data-i="k4"></li><li data-i="k5"></li><li>Adobe Creative Suite</li></ul></div>
   <div class="cv-c cv-g"><h3 data-i="certLabel"></h3><p class="cv-b">CCNA</p><p class="cv-b cv-b2">CCNP ENCOR <small data-i="cc1"></small></p><p>Cisco Academy<br>Adobe Certified</p></div>
@@ -4011,6 +4012,9 @@ Object.assign(T.ht,{cvY4:'Jodi a',cv4:'Ko-fondatè',cc1:'egzamen pase, 2026',pro
 Object.assign(T.en,{cvY2:'Since 2020',cvY3:'Since 2023'});
 Object.assign(T.fr,{cvY2:'Depuis 2020',cvY3:'Depuis 2023'});
 Object.assign(T.ht,{cvY2:'Depi 2020',cvY3:'Depi 2023'});
+Object.assign(T.en,{cv5:'Multimedia director',mmRole:'Media manager',mmOrg:'Agape Church'});
+Object.assign(T.fr,{cv5:'Directeur multimédia',mmRole:'Gestionnaire média',mmOrg:'Église Agape'});
+Object.assign(T.ht,{cv5:'Direktè miltimedya',mmRole:'Jesyonè medya',mmOrg:'Legliz Agape'});
 document.addEventListener('DOMContentLoaded',function(){
   // Set today min date for booking
   var dateInp=document.getElementById('r-date');
