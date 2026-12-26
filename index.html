@@ -1278,10 +1278,10 @@ nav{background:rgba(14,10,5,.74)}nav.sm{background:rgba(14,10,5,.9)}.nav-links>l
       <div class="ba-slider-wrap" id="baSlider1" onmousedown="baStart(event,'baSlider1')" ontouchstart="baTStart(event,'baSlider1')">
         <div class="ba-drag-hint" id="baHint1" data-i="baHint">← Glisser →</div>
         <div class="ba-before" id="baBefore1">
-          <img src="images/ba/brand-before.jpg" alt="Avant Branding" onerror="this.parentNode.innerHTML='<div style=width:100%;height:100%;background:var(--d4);display:flex;align-items:center;justify-content:center;color:var(--l4);font-size:12px;letter-spacing:.2em>AVANT</div>'">
+          <img loading="lazy" src="images/ba/brand-before.jpg" alt="Avant Branding" onerror="this.parentNode.innerHTML='<div style=width:100%;height:100%;background:var(--d4);display:flex;align-items:center;justify-content:center;color:var(--l4);font-size:12px;letter-spacing:.2em>AVANT</div>'">
         </div>
         <div class="ba-after" id="baAfter1">
-          <img src="images/ba/brand-after.jpg" alt="Après Branding" onerror="this.parentNode.innerHTML='<div style=width:100%;height:100%;background:var(--d3);display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:12px;letter-spacing:.2em>APRÈS</div>'">
+          <img loading="lazy" src="images/ba/brand-after.jpg" alt="Après Branding" onerror="this.parentNode.innerHTML='<div style=width:100%;height:100%;background:var(--d3);display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:12px;letter-spacing:.2em>APRÈS</div>'">
         </div>
         <div class="ba-divider-line" id="baDivider1"></div>
         <div class="ba-handle" id="baHandle1"></div>
@@ -1301,10 +1301,10 @@ nav{background:rgba(14,10,5,.74)}nav.sm{background:rgba(14,10,5,.9)}.nav-links>l
       <div class="ba-slider-wrap" id="baSlider2" onmousedown="baStart(event,'baSlider2')" ontouchstart="baTStart(event,'baSlider2')">
         <div class="ba-drag-hint" id="baHint2" data-i="baHint">← Glisser →</div>
         <div class="ba-before" id="baBefore2">
-          <img src="images/ba/photo-before.jpg" alt="Avant Retouche" onerror="this.parentNode.innerHTML='<div style=width:100%;height:100%;background:var(--d4);display:flex;align-items:center;justify-content:center;color:var(--l4);font-size:12px;letter-spacing:.2em>AVANT</div>'">
+          <img loading="lazy" src="images/ba/photo-before.jpg" alt="Avant Retouche" onerror="this.parentNode.innerHTML='<div style=width:100%;height:100%;background:var(--d4);display:flex;align-items:center;justify-content:center;color:var(--l4);font-size:12px;letter-spacing:.2em>AVANT</div>'">
         </div>
         <div class="ba-after" id="baAfter2">
-          <img src="images/ba/photo-after.jpg" alt="Après Retouche" onerror="this.parentNode.innerHTML='<div style=width:100%;height:100%;background:var(--d3);display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:12px;letter-spacing:.2em>APRÈS</div>'">
+          <img loading="lazy" src="images/ba/photo-after.jpg" alt="Après Retouche" onerror="this.parentNode.innerHTML='<div style=width:100%;height:100%;background:var(--d3);display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:12px;letter-spacing:.2em>APRÈS</div>'">
         </div>
         <div class="ba-divider-line" id="baDivider2"></div>
         <div class="ba-handle" id="baHandle2"></div>
@@ -3612,7 +3612,7 @@ function fG(tab,cat,btn){
     div.className='g-item'+(item.tall?' tall':'');
     div.onclick=(function(i,t){return function(){openLB(i,t);};})(idx,tab);
     var img=document.createElement('img');
-    img.src=item.src.replace(/^images\/images\/[a-z]+\/(.+)\.jpg$/,'images/th/$1.webp'); img.alt=item.title+' - Rooby Design'; img.loading='lazy';
+    img.loading='lazy'; img.src=item.src.replace(/^images\/images\/[a-z]+\/(.+)\.jpg$/,'images/th/$1.webp'); img.alt=item.title+' - Rooby Design'; img.loading='lazy';
     img.onerror=function(){
       div.style.background='var(--d4)';
       div.innerHTML='<div style="display:flex;flex-direction:column;align-items:center;justify-content:center;height:100%;gap:6px;padding:16px;"><div style="font-size:32px;opacity:.25">🖼️</div><div style="font-size:10px;letter-spacing:.1em;color:var(--l4);text-align:center">'+item.title+'</div></div>';
@@ -3975,7 +3975,7 @@ var PICK=[['photo/Wedding_(11)','b'],['photo/Studio_(69)','t'],['photo/Couple_(2
 lbSets.pick=PICK.map(function(p){return {src:'images/images/'+p[0]+'.jpg',title:'Rooby Design'};});
 (function(){var g=document.getElementById('pick');PICK.forEach(function(p,i){var b=document.createElement('button');b.className=p[1];b.setAttribute('aria-label','Photo '+(i+1));b.onclick=function(){openLB(i,'pick');};
   var m=document.createElement('img');m.loading='lazy';m.alt='Rooby Design';m.src=p[1]==='b'?'images/home/galerie-1.webp':'images/th/'+p[0].split('/')[1]+'.webp';b.appendChild(m);g.appendChild(b);});})();
-var _sw=swTab;swTab=function(id,s){document.getElementById('fullGal').classList.add('on');_sw(id,s);};
+var _sw=swTab;swTab=function(id,s){document.getElementById('fullGal').classList.add('on');if(!document.getElementById('gg-'+id).childElementCount)fG(id,'all',document.querySelector('#tc-'+id+' .cat.on'));_sw(id,s);};
 // forfaits : trois visibles, le reste sur demande
 document.querySelectorAll('.price-cat').forEach(function(c){
   var k=[].slice.call(c.querySelectorAll('.price-card,.combo-card')),h=c.id==='pcat-wedding-photo'?[1,4]:k.map(function(_,i){return i;}).slice(3);
@@ -4021,8 +4021,6 @@ document.addEventListener('DOMContentLoaded',function(){
   if(dateInp) dateInp.min=new Date().toISOString().split('T')[0];
 
   // Initialize gallery grids
-  fG('graphic','all',document.querySelector('#tc-graphic .cat.on'));
-  fG('photo','all',document.querySelector('#tc-photo .cat.on'));
 
   // Build marquee
   buildMarquee();
