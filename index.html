@@ -2542,12 +2542,12 @@ nav{background:rgba(14,10,5,.74)}nav.sm{background:rgba(14,10,5,.9)}.nav-links>l
           <button class="res-dur-btn" onclick="selectDur(this,8,200)">Full Day (+$200)</button>
         </div>
         <div class="res-opt-grid">
-          <label class="res-opt" onclick="toggleOpt(this,60)"><input type="checkbox" class="res-opt-cb"> <span class="res-opt-label" data-i="extraDrone">Drone</span><span class="res-opt-price">+$60</span></label>
-          <label class="res-opt" onclick="toggleOpt(this,80)"><input type="checkbox" class="res-opt-cb"> <span class="res-opt-label" data-i="extraVideo">Video Edit</span><span class="res-opt-price">+$80</span></label>
+          <label class="res-opt" onclick="toggleOpt(this,100)"><input type="checkbox" class="res-opt-cb"> <span class="res-opt-label" data-i="extraDrone">Drone</span><span class="res-opt-price">+$100</span></label>
+          <label class="res-opt" onclick="toggleOpt(this,100)"><input type="checkbox" class="res-opt-cb"> <span class="res-opt-label" data-i="extraVideo">Video Edit</span><span class="res-opt-price">+$100</span></label>
           <label class="res-opt" onclick="toggleOpt(this,35)"><input type="checkbox" class="res-opt-cb"> <span class="res-opt-label" data-i="extraInvite">Invitation Card</span><span class="res-opt-price">+$35</span></label>
-          <label class="res-opt" onclick="toggleOpt(this,50)"><input type="checkbox" class="res-opt-cb"> <span class="res-opt-label" data-i="extraAlbum">Premium Album</span><span class="res-opt-price">+$50</span></label>
+          <label class="res-opt" onclick="toggleOpt(this,70)"><input type="checkbox" class="res-opt-cb"> <span class="res-opt-label" data-i="extraAlbum">Premium Album</span><span class="res-opt-price">+$70</span></label>
           <label class="res-opt" onclick="toggleOpt(this,40)"><input type="checkbox" class="res-opt-cb"> <span class="res-opt-label" data-i="extraExpress">Express Delivery</span><span class="res-opt-price">+$40</span></label>
-          <label class="res-opt" onclick="toggleOpt(this,40)"><input type="checkbox" class="res-opt-cb"> <span class="res-opt-label" data-i="extraGuestbook">Guestbook</span><span class="res-opt-price">+$40</span></label>
+          <label class="res-opt" onclick="toggleOpt(this,60)"><input type="checkbox" class="res-opt-cb"> <span class="res-opt-label" data-i="extraGuestbook">Guestbook</span><span class="res-opt-price">+$60</span></label>
         </div>
         <div class="book-row">
           <div class="f-grp"><label class="f-label" for="r-name" data-i="fullName">Full Name *</label><div class="f-wrap"><span class="f-ico">👤</span><input type="text" class="f-in" id="r-name" autocomplete="name" placeholder="First and Last Name"></div></div>
@@ -3705,10 +3705,14 @@ function selectDur(btn,h,extra){
   btn.classList.add('on');
   resState.dur=h; resState.durExtra=extra;
 }
-function toggleOpt(label,price){
-  var cb=label.querySelector('input');
-  if(cb.checked){resState.optsTotal+=price;resState.opts.push(label.querySelector('.res-opt-label').textContent);}
-  else{resState.optsTotal-=price;var n=label.querySelector('.res-opt-label').textContent;resState.opts=resState.opts.filter(function(o){return o!==n;});}
+function toggleOpt(){
+  // recalcul complet : un clic sur l'étiquette déclenche deux événements
+  resState.optsTotal=0;resState.opts=[];
+  document.querySelectorAll('.res-opt').forEach(function(l){
+    if(!l.querySelector('input').checked) return;
+    resState.optsTotal+=+l.getAttribute('onclick').match(/(\d+)\)/)[1];
+    resState.opts.push(l.querySelector('.res-opt-label').textContent);
+  });
 }
 function resNext(step){
   var d=T[currentLang]||T['en'];
