@@ -19,8 +19,6 @@
 <link rel="icon" type="image/png" href="images/logo.png">
 <meta name="theme-color" content="#080808">
 <meta property="og:locale" content="fr_HT">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -54,7 +52,6 @@
   }
 }
 </script>
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@1,400;1,600&display=swap" rel="stylesheet">
 <style>
 /* ═══════════════════════════════════════════
    ROOT & RESET
@@ -858,7 +855,256 @@ html,body{overflow-x:clip}
 .h-slide img{object-position:50% 20%}
 @media(max-width:768px){.learn-grid{grid-template-columns:1fr}.h-frame{aspect-ratio:4/5}
   .cookie{padding:10px 16px;flex-direction:row;align-items:center;gap:10px}.cookie-t{font-size:11px;line-height:1.35}.cookie-btns button{padding:9px 12px}}
+/* ═══ REFONTE 2027 — accueil, portes, galerie, bandes ═══ */
+@font-face{font-family:'Bebas Neue';src:url(fonts/bebas-neue.woff2) format('woff2');font-display:swap}
+@font-face{font-family:'Outfit';src:url(fonts/outfit.woff2) format('woff2');font-weight:100 900;font-display:swap}
+:root{--l3:#c2b8a6;--l4:#978d7d;--pad:clamp(20px,4.4vw,60px)}
+body.light{--l3:#4d4439;--l4:#6e6458}
+.sec-n,.divider{display:none}
+.sec-hd{margin-bottom:clamp(24px,3vw,44px)}
+.sec-t{font-size:clamp(42px,5.4vw,76px);letter-spacing:.01em;line-height:.95;text-wrap:balance}
+.section,.pricing-section,.process-section,.faq-section{padding:clamp(56px,7.5vw,112px) var(--pad)}
+.lede{font-size:clamp(16px,1.3vw,19px);line-height:1.6;color:var(--l3);max-width:58ch;margin:-14px 0 32px}
+/* textes plus grands */
+.btn-g,.btn-o,.price-btn,.combo-cta,.f-submit,.res-nav-btn,.wa-cta,.receipt-wa-btn,.sticky-cta-btn{font-size:14px;letter-spacing:.03em;text-transform:none;font-weight:600}
+.btn-g{padding:16px 30px}
+.nav-links>li>a,.nav-links>li>button{font-size:14px;letter-spacing:.02em;text-transform:none}
+.nav-links>li>button.nav-book-btn{font-size:14px!important;color:var(--ink);background:var(--gold);padding:10px 20px!important}
+.lb,.dd-link{font-size:13px;letter-spacing:.04em}
+.ptab,.cat,.tab{font-size:14px;letter-spacing:.01em;text-transform:none}
+.price-features li,.combo-item,.price-extra-item{font-size:15px}
+.price-meta-row,.compare-table td,.combo-tagline{font-size:14px}
+.compare-table th,.price-tier{font-size:12px;letter-spacing:.12em}
+.price-badge,.combo-badge{font-size:12px;letter-spacing:.02em;text-transform:none}
+.price-cat-sub{font-size:16px}.period,.combo-save{font-size:13px;letter-spacing:.02em;text-transform:none}
+.f-label,.c-info-k,.res-opt-price,.res-svc-price,.res-opt-label{font-size:13px;letter-spacing:.02em;text-transform:none}
+.f-in,.f-sel,.f-ta{font-size:16px}.res-svc-name,.res-dur-btn{font-size:14px;letter-spacing:0;text-transform:none}
+.faq-q{font-size:17px}.faq-a-inner{font-size:16px;line-height:1.65}.c-info-v,.learn-t{font-size:17px}
+.pay-name{font-size:18px}.pay-sub,.receipt-sub,.receipt-wa-step{font-size:14px}
+.ft-col-hd{font-size:13px;letter-spacing:.06em;text-transform:none}.ft-links a,.ft-tagline{font-size:15px}.ft-copy,.ft-made{font-size:13px;letter-spacing:0;text-transform:none}
+.ba-tag,.ba-drag-hint{font-size:12px;letter-spacing:.02em;text-transform:none}.ba-card-desc{font-size:14px}
+/* accueil */
+.hx{position:relative;min-height:min(100svh,920px);display:flex;align-items:flex-end;background:#0c0804;color:#fff;overflow:hidden;isolation:isolate}
+.hx-img{position:absolute;inset:0 0 0 auto;width:62%;z-index:-1}
+.hx-img img{width:100%;height:100%;object-fit:cover;object-position:50% 27%;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 38%);mask-image:linear-gradient(90deg,transparent 0,#000 38%)}
+.hx::before{content:'';position:absolute;inset:0;z-index:-2;background:radial-gradient(60% 90% at 52% 40%,#5a3c0c,transparent 70%)}
+.hx::after{content:'';position:absolute;inset:auto 0 0;height:42%;z-index:-1;background:linear-gradient(transparent,rgba(8,5,2,.85))}
+.hx-in{width:100%;max-width:1480px;margin:0 auto;padding:130px var(--pad) clamp(40px,7vh,84px)}
+.hx h1{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:clamp(62px,9.4vw,158px);line-height:.88;letter-spacing:-.005em;max-width:8.2em;text-wrap:balance}
+.hx h1 .g{color:var(--gold-l);display:block}
+.hx-s{font-size:clamp(17px,1.5vw,21px);line-height:1.5;color:#efe6d6;max-width:34ch;margin:22px 0 30px}
+.hx-a{display:flex;align-items:center;gap:26px;flex-wrap:wrap}
+.hx-a .btn-g{font-size:17px;padding:19px 38px}
+.hx-l{font-size:16px;border-bottom:1px solid var(--gold);padding-bottom:3px}
+.hx-t{margin-top:22px;font-size:14px;color:#d3c7b2}
+/* portes */
+.doors{display:grid;grid-template-columns:1.25fr 1fr 1fr;gap:14px;padding:14px;background:var(--dark)}
+.door{position:relative;height:clamp(420px,46vw,680px);overflow:hidden;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;padding:clamp(18px,2vw,32px);isolation:isolate}
+.door>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform .9s var(--ease)}
+.door:hover>img{transform:scale(1.04)}
+.door::before{content:'';position:absolute;inset:30% 0 0;z-index:-1;background:linear-gradient(transparent,rgba(8,5,2,.92) 78%)}
+.door h2{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:clamp(42px,4.4vw,70px);line-height:.9}
+.door p{font-size:17px;color:#f1e6cf;margin:8px 0 18px}.door p b{color:var(--gold-l);font-size:22px;font-weight:700}
+.door-a{display:flex;gap:10px;flex-wrap:wrap}
+.door-a a{font-size:15px;font-weight:600;padding:12px 18px;display:inline-flex;align-items:center;gap:8px;background:var(--gold);color:var(--ink)}
+.door-a a.w{background:rgba(255,255,255,.14);color:#fff;backdrop-filter:blur(6px)}
+.door-a svg{width:17px;height:17px;fill:#3ce07c}
+/* galerie courte */
+.pick{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:clamp(150px,17.5vw,268px);grid-auto-flow:dense;gap:8px}
+.pick button{border:0;padding:0;background:var(--d3);overflow:hidden}
+.pick img{width:100%;height:100%;object-fit:cover;transition:transform .7s var(--ease)}
+.pick button:hover img{transform:scale(1.05)}
+.pick .b{grid-column:span 2;grid-row:span 2}.pick .t{grid-row:span 2}.pick .w{grid-column:span 2}
+.more-row{display:flex;justify-content:center;margin-top:28px}
+#fullGal{display:none}#fullGal.on{display:block}
+#fullGal .section{padding-top:32px}#fullGal .sec-hd{display:none}
+.ba-section{padding-top:0}
+/* bande claire : prix */
+.band-l{--dark:#f4ecdc;--d2:#fffaf0;--d3:#ece1cb;--d4:#fffaf0;--d5:#e2d4b8;--light:#1a130a;--l2:#2b2115;--l3:#4f4434;--l4:#756852;--gold:#7d5a10;--line:rgba(60,40,0,.14);--line-2:rgba(60,40,0,.2);background:#f4ecdc;color:var(--light)}
+.band-l .price-card:hover,.band-l .combo-card:hover{box-shadow:0 18px 40px rgba(90,60,0,.16)}
+.band-l .price-card.featured{background:#17110a;--light:#fff;--l3:#d8ccb6;--l4:#a99c86;--gold:#dcb95c;--line:rgba(255,255,255,.12);color:#fff}
+.band-l .price-badge.popular,.band-l .combo-badge.most-pop,.band-l .price-card.featured .price-btn{background:#dcb95c;color:#17110a;border-color:#dcb95c}
+.band-l .price-badge.premium,.band-l .combo-badge.prem{background:#17110a;color:#dcb95c;border-color:#17110a}
+.band-l .price-btn,.band-l .combo-cta{border-color:var(--gold);padding:15px}
+.band-l .price-btn:hover,.band-l .combo-cta:hover{background:#17110a;color:#f4ecdc}
+.band-l .ptab.on{background:#17110a;color:#f4ecdc;border-color:#17110a}
+.band-l .ptab{border-color:rgba(60,40,0,.25)}
+.band-l .combo-save,.band-l .ct-yes{color:#1f6b2d}
+.price-features li.disabled{display:none}
+.price-badge{position:static;display:inline-block;margin-bottom:12px}
+.pricing-grid{align-items:start;margin-bottom:24px}
+.xtra{display:none!important}.price-cat.all .xtra{display:block!important}.price-cat.all .price-card.xtra{display:block!important}
+.all-b{display:block;margin:0 auto;background:none;border:0;border-bottom:1px solid var(--gold);color:var(--light);font-size:16px;font-weight:600;padding:8px 2px}
+.price-cat.all .all-b{display:none}
+details.price-extras>summary{font-family:'Bebas Neue',sans-serif;font-size:26px;color:var(--gold);list-style:none;display:flex;justify-content:space-between;cursor:pointer}
+details.price-extras>summary::after{content:'+'}details.price-extras[open]>summary::after{content:'–'}
+details.price-extras>summary::-webkit-details-marker{display:none}
+details.price-extras .price-extras-grid{margin-top:20px;grid-template-columns:repeat(auto-fill,minmax(260px,1fr))}
+.price-extras{padding:22px 26px;margin-top:36px}
+/* étapes */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(18px,3vw,48px);counter-reset:s;list-style:none}
+.steps li{counter-increment:s;border-top:2px solid var(--gold);padding-top:16px}
+.steps li::before{content:counter(s);font-family:'Bebas Neue',sans-serif;font-size:54px;line-height:1;color:var(--gold)}
+.steps h3{font-size:20px;font-weight:600;margin:4px 0 8px}.steps p{font-size:16px;line-height:1.55;color:var(--l3)}
+/* bande or : à propos */
+.band-g{background:radial-gradient(70% 120% at 72% 30%,#f3d98c,#d3a742 55%,#a9781f);color:#170f04;overflow:hidden}
+.ab{max-width:1480px;margin:0 auto;padding:clamp(48px,6vw,90px) var(--pad) 0;display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(20px,5vw,80px);align-items:end}
+.ab-c{padding-bottom:clamp(48px,6vw,90px)}
+.ab h2{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:clamp(54px,7.4vw,124px);line-height:.88;text-wrap:balance}
+.ab p{font-size:clamp(17px,1.45vw,20px);line-height:1.55;margin:22px 0 0;max-width:46ch}
+.ab-f{display:flex;flex-wrap:wrap;gap:12px 40px;margin:28px 0;list-style:none;font-size:16px}
+.ab-f b{display:block;font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:46px;line-height:1}
+.ab .soc-link{color:#170f04;border-color:rgba(23,15,4,.45);font-size:15px;font-weight:600}
+.ab .soc-link:hover{background:#170f04;color:#f3d98c}
+.ab-i img{width:100%;max-width:560px;margin:0 auto;filter:drop-shadow(0 20px 30px rgba(60,35,0,.35))}
+/* paiement compact */
+.pay-grid{grid-template-columns:repeat(3,1fr)}#payment{padding-top:0}
+#pkgInfo{display:none;font-size:15px;color:var(--l3);margin-bottom:18px}
+#resModal.pkg .res-dur-btns{display:none}#resModal.pkg #pkgInfo{display:block}
+@media(max-width:960px){
+ .doors{grid-template-columns:1fr;gap:8px;padding:8px}
+ .door{height:clamp(228px,62vw,380px);padding:18px}
+ .door>img{object-position:50% 22%}.door:first-child>img{object-position:50% 12%}
+ .door p{margin:4px 0 12px}.door::before{inset:0;background:linear-gradient(90deg,rgba(8,5,2,.82),rgba(8,5,2,.1) 85%),linear-gradient(transparent 40%,rgba(8,5,2,.7))}
+ .steps{grid-template-columns:1fr 1fr}
+}
+@media(max-width:768px){
+ .hx{min-height:min(94svh,800px)}
+ .hx-img{width:100%}.hx-img img{object-position:56% 0;-webkit-mask-image:none;mask-image:none;height:86%}
+ .hx::after{height:74%;background:linear-gradient(transparent,rgba(10,6,2,.9) 58%,#0c0804 82%)}
+ .hx-in{padding-bottom:96px}.hx h1{font-size:clamp(50px,16.2vw,84px)}
+ .hx-s{margin:14px 0 20px}.hx-t{margin-top:16px}.hx-a{gap:20px}.hx-a .btn-g{padding:17px 28px}
+ .pick{grid-template-columns:1fr 1fr;grid-auto-rows:31vw;gap:5px}
+ .ba-grid{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:0 -20px;padding:0 20px;scrollbar-width:none}
+ .ba-card{flex:0 0 86%;scroll-snap-align:center}.ba-section{padding:0 20px 56px}
+ .band-l .pricing-grid,.band-l .combos-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin-inline:-20px;padding-inline:20px;scrollbar-width:none;align-items:stretch}
+ .band-l .price-card,.band-l .combo-card{flex:0 0 84%;scroll-snap-align:center;padding:26px 22px}
+ .steps{gap:22px 18px}.steps h3{font-size:18px}.steps p{font-size:15px}.steps li::before{font-size:42px}
+ .ab{grid-template-columns:1fr;gap:0}.ab-c{padding-bottom:20px}.ab-i img{max-width:330px}
+ .learn-grid{display:flex!important;overflow-x:auto;gap:12px;margin:0 -20px 24px;padding:0 20px;scrollbar-width:none}.learn-card{flex:0 0 78%}
+ .pay-grid{gap:6px}.pay-card{padding:14px 8px;text-align:center}.pay-card .pay-ico{display:none}.pay-sub{display:none}.pay-name{font-size:16px}
+ .f-row{grid-template-columns:1fr}
+}
+/* ═══ EN-TÊTE V2 : diaporama plein écran + panneau en verre ═══ */
+nav{inset:14px clamp(12px,2vw,28px) auto;border-radius:18px;height:66px;padding:0 14px 0 22px;border:1px solid rgba(255,255,255,.12);background:rgba(14,10,5,.55);backdrop-filter:blur(22px) saturate(1.4)}
+nav.sm{height:58px;background:rgba(14,10,5,.86)}
+body.light nav{--light:#fff;--l3:#d8ccb6;color:#fff}
+.nav-links>li>a::after{bottom:14px}.nav-links>li>button.nav-book-btn{height:44px!important;border-radius:12px}
+.nav-lang .lang-bar{position:static;background:none;border:0}.nav-lang .lb{padding:6px 8px;border-radius:8px}
+.dd{border-radius:16px;border-top-width:1px;overflow:hidden;background:rgba(14,10,5,.96);--l3:#d8ccb6}
+.hx{min-height:min(100svh,940px);align-items:center;background:#0b0805}
+.hx::before{background:radial-gradient(55% 85% at 55% 40%,var(--g1,#6b480f),transparent 72%);transition:opacity 1s}
+.hx::after{height:34%;background:linear-gradient(transparent,rgba(8,5,2,.8))}
+.hx-sl{position:absolute;inset:0;z-index:-1}
+.hx-sl picture{position:absolute;inset:0 0 0 25%;width:62%;opacity:0;transition:opacity 1.2s ease}
+.hx-sl picture.on{opacity:1}
+.hx-sl img{width:100%;height:100%;object-fit:cover;object-position:50% 24%;transform:scale(1.07);transition:transform 8s linear;-webkit-mask-image:linear-gradient(90deg,transparent,#000 34%,#000 70%,transparent);mask-image:linear-gradient(90deg,transparent,#000 34%,#000 70%,transparent)}
+.hx-sl picture.on img{transform:scale(1)}
+.hx-in{padding:120px var(--pad) 96px;display:grid;grid-template-columns:minmax(0,1fr) clamp(320px,26vw,400px);gap:30px;align-items:center}
+.hx-c{max-width:min(46vw,660px)}
+.hx-k{display:inline-block;font-size:14px;font-weight:500;color:#f2dfae;background:rgba(232,201,107,.14);border:1px solid rgba(232,201,107,.35);border-radius:99px;padding:8px 16px;margin-bottom:20px}
+.hx h1{font-size:clamp(60px,7.3vw,124px);max-width:6.6em;text-shadow:0 2px 30px rgba(8,5,2,.55)}
+.hx-s{margin:18px 0 28px;text-shadow:0 1px 14px rgba(8,5,2,.8)}
+.hx-a{gap:14px}.hx-a .btn-g{padding:18px 32px}
+.hx-l{border:1px solid rgba(255,255,255,.4);border-radius:14px;padding:17px 28px;font-size:17px;font-weight:600;background:rgba(14,10,5,.35);backdrop-filter:blur(8px)}
+.hx-l:hover{background:#fff;color:#170f04}
+.hx-ok{display:flex;flex-wrap:wrap;gap:8px 24px;list-style:none;margin-top:26px;font-size:15px;color:#efe6d6}
+.hx-ok li::before{content:'✓';color:var(--gold-l);font-weight:700;margin-right:8px}
+.hx-p{background:rgba(20,14,7,.46);border:1px solid rgba(255,255,255,.16);border-radius:26px;padding:20px;backdrop-filter:blur(26px) saturate(1.35);box-shadow:0 30px 70px rgba(0,0,0,.45)}
+.hx-p h2{font-size:17px;font-weight:600;margin:2px 6px 12px}
+.hx-p a.r{display:grid;grid-template-columns:58px 1fr auto;gap:14px;align-items:center;padding:9px;border-radius:16px;transition:background .25s}
+.hx-p a.r:hover{background:rgba(255,255,255,.1)}
+.hx-p a.r img{width:58px;height:58px;object-fit:cover;object-position:50% 20%;border-radius:13px}
+.hx-p a.r span{font-size:16px;font-weight:600;line-height:1.25}.hx-p a.r small{display:block;font-size:14px;font-weight:400;color:#cfc3ae;margin-top:2px}
+.hx-p a.r b{font-size:19px;color:var(--gold-l)}
+.hx-p .btn-g{width:100%;justify-content:center;margin-top:12px;font-size:16px}
+.hx-n{position:absolute;left:0;right:0;bottom:28px;display:flex;justify-content:center;align-items:center;gap:14px}
+.hx-n button{background:none;border:0;color:#fff}
+.hx-n .ar{width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:rgba(14,10,5,.4);backdrop-filter:blur(8px);font-size:19px}
+.hx-n .ar:hover{background:var(--gold);color:#170f04}
+.hx-n .dt{padding:18px 3px}.hx-n .dt i{display:block;width:26px;height:4px;border-radius:4px;background:rgba(255,255,255,.35);overflow:hidden}
+.hx-n .dt.on i{width:60px}.hx-n .dt.on i::after{content:'';display:block;height:100%;background:var(--gold-l);animation:hxb 6.5s linear both}
+@keyframes hxb{from{width:0}to{width:100%}}
+/* formes plus douces partout */
+.btn-g,.btn-o,.price-btn,.combo-cta,.f-submit,.res-nav-btn,.receipt-wa-btn,.door-a a,.soc-link{border-radius:12px}
+.ptab,.cat{border-radius:99px}.price-badge,.combo-badge{border-radius:99px}
+.price-card,.combo-card,.price-extras,.compare-wrap,.ba-card,.form,.pay-card,.receipt-section,.faq-grid,.res-modal-box{border-radius:20px}
+.door{border-radius:24px}.pick button{border-radius:14px}.learn-img{border-radius:16px;overflow:hidden}.g-item{border-radius:10px}.f-in,.f-sel,.f-ta,.res-svc-btn,.res-opt,.res-dur-btn{border-radius:10px}
+.faq-grid{overflow:hidden}
+/* corrections */
+.ab-i img{height:auto}.pick img{object-position:50% 18%}
+.ba-section{padding-top:clamp(8px,2vw,30px)}.ba-intro,.wb-intro,.learn-d{font-size:17px!important;color:var(--l3);margin:-10px 0 28px}
+@media(max-width:1180px){.hx-in{grid-template-columns:1fr}.hx-p{display:none}.hx-c{max-width:640px}.hx-sl picture{inset:0 0 0 auto;width:70%}.nav-links>li>a{display:none}}
+@media(max-width:960px){
+ .door>img{left:auto;right:0;width:64%;object-position:50% 24%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 45%);mask-image:linear-gradient(90deg,transparent,#000 45%)}
+ .door:first-child>img{object-position:50% 14%}.door{background:#1b130a;border-radius:20px}.door::before{display:none}
+ .door p b{display:inline}.door h2{max-width:5.4em;text-shadow:0 2px 16px rgba(8,5,2,.7)}
+}
+@media(max-width:768px){
+ nav{inset:8px 8px auto;padding:0 8px 0 14px;height:58px}.nav-lang .lb{padding:6px 5px}.nav-links>li>button{padding:0 8px}
+ .hx{min-height:min(96svh,820px);align-items:flex-end}.hx::after{height:72%}
+ .hx-sl picture{inset:0;width:100%;height:80%}.hx-sl img{-webkit-mask-image:linear-gradient(#000 60%,transparent);mask-image:linear-gradient(#000 60%,transparent);object-position:56% 0}
+ .hx-in{padding:0 20px 92px}.hx h1{font-size:clamp(50px,15.6vw,82px)}.hx-k{margin-bottom:12px;font-size:13px;padding:6px 13px}
+ .hx-s{margin:10px 0 18px}.hx-a .btn-g,.hx-l{padding:16px 22px;font-size:16px}.hx-ok{margin-top:16px;gap:4px 16px;font-size:14px}.hx-n{bottom:26px}.hx-n .ar{display:none}
+}
+@media(max-width:400px){.nav-logo-t{display:none}}
+@media(prefers-reduced-motion:reduce){.hx-sl img{transform:none!important}}
+@media(min-width:1181px){.hx-sl picture{left:19%}.hx h1{font-size:clamp(56px,min(7.3vw,12.6vh),124px)}.hx-in{padding:100px var(--pad) 84px}.hx-n{bottom:20px}}
+.form,.pay-card,.receipt-section,.price-extras,.price-card::before{border-top-width:1px}.form,.receipt-section,.pay-card{border-color:rgba(201,168,76,.16)}
+.price-card::before{display:none}
+@media(max-width:768px){
+ .hx-c{display:flex;flex-direction:column;align-items:flex-start}.hx-s{display:none}
+ .hx-k{order:1;background:none;border:0;padding:0;font-size:17px;font-weight:400;color:#efe6d6;margin:10px 0 18px}.hx-a{order:2}.hx-ok{order:3}
+ .nav-links>li:has(.nav-book-btn){display:none}.nav-logo-t{display:block!important}
+ .band-l .pricing-grid,.band-l .combos-grid{align-items:flex-start}
+ footer,.contact-grid,.ft-top,.ft-bot{max-width:100%}
+}
+@media(min-width:1181px){.hx-sl picture.dz,.hx-sl picture.ev{left:28%}}
+@media(min-width:1181px){.hx h1{max-width:5.3em}}
+.nav-logo img,nav.sm .nav-logo img{height:42px;width:auto}.ft-brand img{height:64px!important;width:auto;max-width:none}
+@media(max-width:768px){.nav-logo img,nav.sm .nav-logo img{height:34px}}
+/* ═══ titre plus petit + écriture manuscrite ═══ */
+@font-face{font-family:'Kaushan Script';src:url(fonts/kaushan.woff2) format('woff2');font-display:swap}
+.hx h1 .g,.hw{font-family:'Kaushan Script','Brush Script MT',cursive;letter-spacing:0;font-style:normal;text-transform:none}
+.hx h1{font-size:clamp(48px,min(5.7vw,10vh),98px)}
+.hx h1 .g{font-size:.74em;line-height:1.08;margin-top:.24em;transform:rotate(-2.5deg);transform-origin:left;white-space:nowrap}
+.hw{font-size:.86em;display:inline-block;transform:rotate(-3deg);padding:0 .08em}
+@media(min-width:1181px){.hx h1{font-size:clamp(48px,min(5.7vw,10vh),98px);max-width:none}.hx h1>span:first-child{display:block;max-width:5.2em}}
+@media(max-width:768px){.hx h1{font-size:clamp(44px,13.4vw,72px);max-width:none}.hx h1>span:first-child{display:block;max-width:5.4em}.hx h1 .g{font-size:.68em}}
+@media(min-width:1181px){.hx h1 .g{font-size:.64em}}.hx h1 .g{text-shadow:0 2px 14px rgba(8,5,2,.85),0 0 40px rgba(8,5,2,.6)}
+/* ═══ présentation ═══ */
+.band-g{padding-bottom:clamp(20px,3vw,44px)}
+.ab{align-items:center;position:relative}.ab-c{padding-bottom:0}.ab-i{position:relative;align-self:end;isolation:isolate}
+.ab-sym{position:absolute;z-index:-1;inset:-4% -16% 0;background:url(images/brand/rd-symbole.webp) center/contain no-repeat;opacity:.3}
+.cv{max-width:1480px;margin:0 auto;padding:0 var(--pad);display:grid;grid-template-columns:2fr 1.15fr .85fr;gap:14px;position:relative}
+.cv-c{background:#17110a;color:#fff;border-radius:22px;padding:clamp(20px,2vw,32px)}
+.cv h3{font-size:16px;font-weight:600;color:#e8c96b;margin-bottom:18px}
+.cv-x ol{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.cv-x li{border-top:2px solid rgba(232,201,107,.4);padding-top:14px;position:relative}
+.cv-x li::before{content:'';position:absolute;top:-7px;left:0;width:12px;height:12px;border-radius:50%;background:#e8c96b}
+.cv-x b{display:block;font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:30px;line-height:1;margin-bottom:8px}
+.cv-x strong{display:block;font-size:16px;font-weight:600;line-height:1.35}.cv-x span{display:block;font-size:15px;color:#cfc3ae;margin-top:4px}
+.cv-t{list-style:none;display:flex;flex-wrap:wrap;gap:8px}.cv-t li{font-size:15px;padding:9px 14px;border-radius:99px;background:rgba(255,255,255,.09)}
+.cv-g{background:#fff6dd;color:#17110a}.cv-g h3{color:#7d5a10}.cv-g p{font-size:16px;line-height:1.5}
+.cv-g .cv-b{font-family:'Bebas Neue',sans-serif;font-size:64px;line-height:.9;margin-bottom:10px}
+@media(max-width:1000px){.cv{grid-template-columns:1fr 1fr}.cv-x{grid-column:1/-1}}
+@media(max-width:768px){.cv{grid-template-columns:1fr;gap:10px;padding:0 12px}.cv-x ol{grid-template-columns:1fr;gap:0}.cv-x li{border-top:0;border-left:2px solid rgba(232,201,107,.4);padding:0 0 20px 20px}.cv-x li:last-child{padding-bottom:0}.cv-x li::before{top:4px;left:-7px}.ab-sym{inset:0 -4%}}
+@media(max-width:768px){.ab-f{display:grid;grid-template-columns:.8fr 1.1fr 1.1fr;gap:14px;font-size:14px;line-height:1.3}.ab-f b{font-size:38px}.ab-i{margin-top:26px}}
+.cv{grid-template-columns:2.35fr 1fr .85fr}.cv-x ol{grid-template-columns:repeat(4,1fr);gap:18px}
+.cv-x span{font-size:14px;line-height:1.35}
+.cv-g .cv-b{margin-bottom:2px;font-size:54px}.cv-g .cv-b2 small{display:block;font-family:'Outfit',sans-serif;font-size:14px;line-height:1.3;margin:2px 0 12px}
+@media(max-width:1180px){.cv{grid-template-columns:1fr 1fr}.cv-x{grid-column:1/-1}}
+@media(max-width:768px){.cv{grid-template-columns:1fr}.cv-x ol{grid-template-columns:1fr;gap:0}}
+.cv-g .cv-b2{font-size:34px;line-height:1.05}
+.hx-sl .ev img{object-position:92% 30%}.pick .w img{object-position:50% 30%}
+nav{background:rgba(14,10,5,.74)}nav.sm{background:rgba(14,10,5,.9)}.nav-links>li>a,.nav-links>li>button:not(.nav-book-btn),.nav-lang .lb:not(.on){color:#e9dfcc}
+.cv{grid-template-columns:1.5fr 1fr}.cv-x{grid-column:1/-1}.cv-x ol{grid-template-columns:repeat(6,1fr);gap:20px}
+.cv-g{display:grid;grid-template-columns:auto auto 1fr;gap:4px 34px;align-items:end;align-content:start}.cv-g h3{grid-column:1/-1;margin-bottom:10px}.cv-g .cv-b2 small{margin-bottom:0}
+@media(max-width:1180px){.cv{grid-template-columns:1fr 1fr}.cv-x ol{grid-template-columns:repeat(3,1fr);row-gap:28px}.cv-g{display:block}.cv-g .cv-b2 small{margin-bottom:12px}}
+@media(max-width:768px){.cv{grid-template-columns:1fr}.cv-x ol{grid-template-columns:1fr;gap:0}}
+@media(max-width:768px){.hx-sl .ev img{object-position:50% 0}}
 </style>
+<link rel="preload" as="font" type="font/woff2" href="fonts/bebas-neue.woff2" crossorigin>
 </head>
 <body>
 
@@ -871,16 +1117,11 @@ html,body{overflow-x:clip}
 <!-- COPY TOAST -->
 <div class="copy-toast" id="copyToast" data-i="copied">Copied!</div>
 
-<!-- LANG BAR -->
-<div class="lang-bar">
-  <button class="lb on" onclick="setL('en')" id="lb-en">EN</button>
-  <button class="lb" onclick="setL('fr')" id="lb-fr">FR</button>
-  <button class="lb" onclick="setL('ht')" id="lb-ht">HT</button>
-</div>
+
 
 <!-- LOADER -->
 <div id="loader">
-  <img src="images/logo.png" class="ld-img" alt="Rooby Design" onerror="this.style.display='none';document.getElementById('ld-fb').style.display='block'">
+  <img src="images/brand/rd-logo-nom.webp" class="ld-img" alt="Rooby Design" onerror="this.style.display='none';document.getElementById('ld-fb').style.display='block'">
   <div class="ld-fb" id="ld-fb">RD</div>
   <div class="ld-bar-w"><div class="ld-bar"></div></div>
   <div class="ld-txt" data-i="loading">Loading Portfolio 2026</div>
@@ -925,115 +1166,71 @@ html,body{overflow-x:clip}
 
 <!-- NAV -->
 <nav id="nav">
-  <a href="#hero" class="nav-logo">
-    <img src="images/logo.png" alt="Rooby Design" onerror="this.style.display='none'">
-    <span class="nav-logo-t">Rooby Design</span>
-  </a>
+  <a href="#hero" class="nav-logo"><img src="images/brand/rd-logo-nom.webp" alt="Rooby Design" width="640" height="345"></a>
   <ul class="nav-links">
     <li id="ddLi">
       <button onclick="toggleDD()" aria-haspopup="true" aria-expanded="false" id="ddBtn"><span data-i="menu">Menu</span> <span class="chev">&#9660;</span></button>
       <div class="dd">
-        <a href="#" onclick="swTab('graphic',true);cDD();return false;" class="dd-link"><span class="dd-n">01</span><span data-i="graphic">Graphic Design</span></a>
-        <a href="#" onclick="swTab('photo',true);cDD();return false;" class="dd-link"><span class="dd-n">02</span><span data-i="photo">Photography</span></a>
-        <a href="#profile" onclick="cDD();" class="dd-link"><span class="dd-n">03</span><span data-i="profileTitle">About Me</span></a>
-        <a href="#pricing" onclick="cDD();" class="dd-link"><span class="dd-n">04</span><span data-i="pricingNav">Pricing</span></a>
-        <a href="#aprann" onclick="cDD();" class="dd-link"><span class="dd-n">05</span><span data-i="learnT">Apprendre en créole</span></a>
-        <a href="#contact" onclick="cDD();" class="dd-link"><span class="dd-n">06</span><span data-i="contact">Contact</span></a>
+        <a href="#" onclick="swTab('graphic',true);cDD();return false;" class="dd-link"><span data-i="graphic">Graphic Design</span></a>
+        <a href="#" onclick="swTab('photo',true);cDD();return false;" class="dd-link"><span data-i="photo">Photography</span></a>
+        <a href="#profile" onclick="cDD();" class="dd-link"><span data-i="profileTitle">About Me</span></a>
+        <a href="#pricing" onclick="cDD();" class="dd-link"><span data-i="pricingNav">Pricing</span></a>
+        <a href="#aprann" onclick="cDD();" class="dd-link"><span data-i="learnT">Apprendre en créole</span></a>
+        <a href="#contact" onclick="cDD();" class="dd-link"><span data-i="contact">Contact</span></a>
       </div>
     </li>
-    <li><a href="#" onclick="swTab('graphic',true);return false;" data-i="graphic">Graphic</a></li>
-    <li><a href="#" onclick="swTab('photo',true);return false;" data-i="photo">Photo</a></li>
+    <li><a href="#galri" data-i="galN">Galerie</a></li>
     <li><a href="#pricing" data-i="pricingNav">Pricing</a></li>
+    <li><a href="#aprann" data-i="navLearn">Apprendre</a></li>
     <li><a href="#contact" data-i="contact">Contact</a></li>
+    <li class="nav-lang"><div class="lang-bar">
+  <button class="lb on" onclick="setL('en')" id="lb-en">EN</button>
+  <button class="lb" onclick="setL('fr')" id="lb-fr">FR</button>
+  <button class="lb" onclick="setL('ht')" id="lb-ht">HT</button>
+</div></li>
     <li><button class="btn-g nav-book-btn" style="height:auto;padding:9px 20px;font-size:9px;" onclick="openResModal()"><span class="nav-book-text" data-i="bookNow">Book Now</span><span class="nav-book-icon" aria-hidden="true" style="display:none">✦</span></button></li>
     <li><button class="th-btn" onclick="toggleTheme()" title="Theme" aria-label="Toggle light / dark theme"></button></li>
   </ul>
 </nav>
 
-<!-- ═══════ HERO ═══════ -->
-<section class="hero" id="hero">
-
-  <!-- Fond : slide courante floutée -->
-  <div class="hero-bg" aria-hidden="true">
-    <div class="h-bg on"><img src="images/brand/rooby-portrait.jpg" alt="" aria-hidden="true"></div>
-    <div class="h-bg"><img src="images/th/Wedding_(14).webp" alt="" aria-hidden="true" loading="lazy"></div>
-    <div class="h-bg"><img src="images/th/Studio_(68).webp" alt="" aria-hidden="true" loading="lazy"></div>
-    <div class="h-bg"><img src="images/th/Studio_(60).webp" alt="" aria-hidden="true" loading="lazy"></div>
-    <div class="h-bg"><img src="images/brand/Slide_03.jpg" alt="" aria-hidden="true" loading="lazy"></div>
-    <div class="hero-bg-overlay"></div>
-  </div>
-
-  <div class="hero-grid">
-  <!-- Content -->
-  <div class="hero-content">
-    <div class="hero-tag" data-i="portfolio">Portfolio 2026</div>
-    <h1 class="hero-name">Rooby<br><span class="g">Design</span></h1>
-    <p class="hero-sub" data-i="heroSub"><b>Photo, vidéo et design</b> à Pétion-Ville. Votre mariage, votre portrait, votre événement, et l'image de votre entreprise.</p>
-    <div class="hero-btns">
-      <div class="scarcity-badge" id="scarcityBadge"><span class="sc-dot"></span><span data-i="trust24">Réponse sur WhatsApp en 24 heures</span></div>
-      <div class="hero-btns-row">
-        <button class="btn-g" onclick="openResModal()" data-i="bookNow">Book Now &#8594;</button>
-        <a href="#pricing" class="btn-o" data-i="seePrices">See Prices</a>
-      </div>
+<!-- ═══════ ACCUEIL ═══════ -->
+<section class="hx" id="hero" aria-roledescription="carousel">
+  <div class="hx-sl" id="hxS"><picture class="on"><source media="(max-width:768px)" srcset="images/home/accueil-1-m.webp"><img src="images/home/accueil-1.webp" alt="Mariés photographiés par Rooby Design" fetchpriority="high" width="1400" height="2100"></picture><picture class="ev"><source media="(max-width:768px)" srcset="images/home/accueil-4-m.webp"><img src="images/home/accueil-4.webp" alt="Diplômés du Canado Technique, photo Rooby Design" loading="lazy" width="1800" height="1200"></picture><picture class="dz"><source media="(max-width:768px)" srcset="images/home/accueil-2-m.webp"><img src="images/home/accueil-2.webp" alt="Danseurs en studio, photo Rooby Design" loading="lazy" width="1400" height="2100"></picture><picture><source media="(max-width:768px)" srcset="images/home/accueil-3-m.webp"><img src="images/home/accueil-3.webp" alt="Portrait en studio, photo Rooby Design" loading="lazy" width="1400" height="2100"></picture></div>
+  <div class="hx-in">
+    <div class="hx-c">
+      <span class="hx-k" data-i="h1s"></span>
+      <h1><span data-i="h1a"></span> <span class="g" data-i="h1b"></span></h1>
+      <p class="hx-s" data-i="h1d"></p>
+      <div class="hx-a"><button class="btn-g" onclick="openResModal()" data-i="h1c"></button><a class="hx-l" href="#pricing" data-i="h1p"></a></div>
+      <ul class="hx-ok"><li data-i="ok1"></li><li data-i="ok2"></li><li data-i="ok3"></li></ul>
     </div>
-    <div class="hero-stats">
-      <div class="hs"><div class="hs-n" data-target="8">0</div><div class="hs-l" data-i="years">Years</div></div>
-      <div class="hs"><div class="hs-n" data-target="240">0</div><div class="hs-l" data-i="projects">Projects</div></div>
-    </div>
+    <aside class="hx-p"><h2 data-i="hpT"></h2>
+      <a class="r" href="#pricing" onclick="swPcat('wedding-photo')"><img src="images/th/Wedding_(17).webp" alt="" width="58" height="58"><span><em data-i="ptWeddingPhoto" style="font-style:normal"></em><small data-i="hp1"></small></span><b>$250</b></a>
+      <a class="r" href="#pricing" onclick="swPcat('wedding-video')"><img src="images/th/Wedding_(1).webp" alt="" width="58" height="58"><span><em data-i="ptWeddingVideo" style="font-style:normal"></em><small data-i="hp2"></small></span><b>$200</b></a>
+      <a class="r" href="#pricing" onclick="swPcat('event')"><img src="images/home/evenement.webp" alt="" width="58" height="58"><span><em data-i="ptEvent" style="font-style:normal"></em><small data-i="hp3"></small></span><b>$150</b></a>
+      <a class="r" href="#pricing" onclick="swPcat('portrait')"><img src="images/th/Portrait_(6).webp" alt="" width="58" height="58"><span><em data-i="ptPortrait" style="font-style:normal"></em><small data-i="hp4"></small></span><b>$90</b></a>
+      <a class="btn-g" target="_blank" rel="noopener" href="https://wa.me/50937704274?text=Bonjou%20Rooby%20Design%2C%20m%20gen%20yon%20kesyon." data-i="hpB"></a>
+    </aside>
   </div>
-
-  <!-- Slider encadré -->
-  <div class="hero-visual">
-    <div class="h-frame" id="hFrame" aria-roledescription="carousel">
-      <div class="h-slides">
-      <div class="h-slide on" data-title="slide1" data-cat="Rooby Design"><img src="images/brand/rooby-portrait.jpg" alt="Jean Robenson Raymonvil, Rooby Design" fetchpriority="high" onerror="this.parentNode.classList.add('ph')"><div class="h-ph"><span class="h-ph-n">01</span></div></div>
-      <div class="h-slide" data-title="slide2" data-cat="Maryaj / Mariage"><img src="images/images/photo/Wedding_(14).jpg" alt="Mariage photographié par Rooby Design" loading="lazy" onerror="this.parentNode.classList.add('ph')"><div class="h-ph"><span class="h-ph-n">02</span></div></div>
-      <div class="h-slide" data-title="slide3" data-cat="Studio"><img src="images/images/photo/Studio_(68).jpg" alt="Danseurs en studio" loading="lazy" onerror="this.parentNode.classList.add('ph')"><div class="h-ph"><span class="h-ph-n">03</span></div></div>
-      <div class="h-slide" data-title="slide4" data-cat="Portrait"><img src="images/images/photo/Studio_(60).jpg" alt="Portrait en studio" loading="lazy" onerror="this.parentNode.classList.add('ph')"><div class="h-ph"><span class="h-ph-n">04</span></div></div>
-      <div class="h-slide" data-title="slide5" data-cat="Branding"><img src="images/brand/Slide_03.jpg" alt="Identité visuelle" loading="lazy" onerror="this.parentNode.classList.add('ph')"><div class="h-ph"><span class="h-ph-n">05</span></div></div>
-      </div>
-      <span class="fr-c fr-tl"></span><span class="fr-c fr-tr"></span><span class="fr-c fr-bl"></span><span class="fr-c fr-br"></span>
-      <div class="s-cnt" id="sCnt"><span id="sCur">01</span><span class="s-cnt-sep">/</span><span>05</span></div>
-      <div class="s-info">
-        <div class="s-cat" id="sCat">Rooby Design</div>
-        <div class="s-title" id="sTitle" data-i="slide1">Rooby</div>
-      </div>
-      <div class="s-nav">
-        <button class="s-btn" onclick="hNav(-1)" aria-label="Previous slide">&#8592;</button>
-        <button class="s-btn" onclick="hNav(1)" aria-label="Next slide">&#8594;</button>
-      </div>
-      <div class="s-prog" id="sUI"></div>
-    </div>
-    <div class="h-caption" data-i="heroCap">Selected work — 2018 → 2026</div>
-  </div>
-  </div>
-
-  <!-- Scroll indicator -->
-  <div class="sc-ind"><div class="sc-line"></div><span class="sc-t" data-i="scroll">Scroll to explore</span></div>
-
+  <div class="hx-n"><button class="ar" onclick="hxGo(-1)" aria-label="Photo précédente">&#8592;</button><span id="hxD" style="display:flex"></span><button class="ar" onclick="hxGo(1)" aria-label="Photo suivante">&#8594;</button></div>
 </section>
-
-<!-- MARQUEE -->
-<div class="mq"><div class="mq-t" id="mqT"></div></div>
-<div class="svc-strip">
-  <div class="svc-strip-item"><span class="svc-strip-ico">✦</span><span>Branding &amp; Identity</span></div>
-  <div class="svc-strip-sep"></div>
-  <div class="svc-strip-item"><span class="svc-strip-ico">✦</span><span>Graphic Design</span></div>
-  <div class="svc-strip-sep"></div>
-  <div class="svc-strip-item"><span class="svc-strip-ico">✦</span><span>Photography</span></div>
-  <div class="svc-strip-sep"></div>
-  <div class="svc-strip-item"><span class="svc-strip-ico">✦</span><span>Videography</span></div>
-  <div class="svc-strip-sep"></div>
-  <div class="svc-strip-item"><span class="svc-strip-ico">✦</span><span>Social Media</span></div>
-  <div class="svc-strip-sep"></div>
-  <div class="svc-strip-item"><span class="svc-strip-ico">✦</span><span>Web Design</span></div>
-</div>
-<div class="divider"></div>
-
+<!-- ═══════ TROIS PORTES ═══════ -->
+<section class="doors" id="services">
+  <div class="door"><img src="images/home/porte-mariage.webp" alt="Mariés, photo Rooby Design" loading="lazy" width="800" height="1200"><h2 data-i="d1">Mariage</h2><p><span data-i="from">à partir de</span> <b>$250</b></p><div class="door-a"><a href="#pricing" onclick="swPcat('wedding-photo')" data-i="dGo">Voir les forfaits</a><a class="w" target="_blank" rel="noopener" href="https://wa.me/50937704274?text=Bonjou%20Rooby%20Design%2C%20m%20enterese%20nan%20foto%20maryaj."><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.558 4.122 1.533 5.854L.057 23.5l5.784-1.517A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.885 0-3.651-.49-5.186-1.349l-.371-.22-3.844 1.008 1.028-3.737-.242-.385A9.956 9.956 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>WhatsApp</a></div></div>
+  <div class="door"><img src="images/home/porte-portrait.webp" alt="Portrait en studio, photo Rooby Design" loading="lazy" width="800" height="1200"><h2 data-i="d2">Portrait et studio</h2><p><span data-i="from">à partir de</span> <b>$50</b></p><div class="door-a"><a href="#pricing" onclick="swPcat('studio')" data-i="dGo">Voir les forfaits</a><a class="w" target="_blank" rel="noopener" href="https://wa.me/50937704274?text=Bonjou%20Rooby%20Design%2C%20m%20vle%20yon%20seyans%20f%C3%B2to%20nan%20estidyo."><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.558 4.122 1.533 5.854L.057 23.5l5.784-1.517A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.885 0-3.651-.49-5.186-1.349l-.371-.22-3.844 1.008 1.028-3.737-.242-.385A9.956 9.956 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>WhatsApp</a></div></div>
+  <div class="door"><img src="images/home/porte-business.webp" alt="Tasse Rooby Design noire et or" loading="lazy" width="800" height="1000"><h2 data-i="d3">Votre entreprise</h2><p><span data-i="from">à partir de</span> <b>$30</b></p><div class="door-a"><a href="#pricing" onclick="swPcat('graphic')" data-i="dGo">Voir les forfaits</a><a class="w" target="_blank" rel="noopener" href="https://wa.me/50937704274?text=Bonjou%20Rooby%20Design%2C%20m%20bezwen%20yon%20travay%20pou%20biznis%20mwen."><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.558 4.122 1.533 5.854L.057 23.5l5.784-1.517A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.885 0-3.651-.49-5.186-1.349l-.371-.22-3.844 1.008 1.028-3.737-.242-.385A9.956 9.956 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>WhatsApp</a></div></div>
+</section>
+<!-- ═══════ GALERIE COURTE ═══════ -->
+<section class="section" id="galri">
+  <div class="sec-hd"><h2 class="sec-t" data-i="galT">Notre travail</h2></div>
+  <div class="pick" id="pick"></div>
+  <div class="more-row"><button class="btn-g" id="allGalB" onclick="swTab('photo',true)" data-i="galB">Voir toutes les photos et créations</button></div>
+</section>
+<div id="fullGal">
 <!-- TABS -->
 <div class="tabs" id="tabsBar">
-  <button class="tab on" onclick="swTab('graphic')" data-i="graphic">Graphic Design</button>
-  <button class="tab" onclick="swTab('photo')" data-i="photo">Photography</button>
+  <button class="tab" onclick="swTab('graphic')" data-i="graphic">Graphic Design</button>
+  <button class="tab on" onclick="swTab('photo')" data-i="photo">Photography</button>
 </div>
 
 <!-- ═══════ GRAPHIC ═══════ -->
@@ -1069,76 +1266,80 @@ html,body{overflow-x:clip}
   </div>
 </div>
 
-<div class="divider"></div>
 
-<!-- ═══════ PROFILE ═══════ -->
-<section class="section" id="profile">
-  <div class="sec-hd reveal"><span class="sec-n">03</span><h2 class="sec-t" data-i="profileTitle">About Me</h2><div class="sec-l"></div></div>
-  <div class="profile-grid">
-    <div class="reveal">
-      <div class="profile-img-wrap">
-        <img src="images/brand/jean-robenson-raymonvil.jpg" alt="Jean Robenson Raymonvil" class="profile-img" loading="lazy" onerror="this.src='images/brand/Slide_01.jpg'">
-        <div class="profile-img-fr"></div>
-        <div class="profile-badge">
-          <div class="profile-badge-n">8+</div>
-          <div class="profile-badge-l" data-i="yearsExp">Years of Experience</div>
+</div>
+<section class="ba-section" id="transformations">
+  <div class="sec-hd reveal"><span class="sec-n">08</span><h2 class="sec-t" data-i="baTitle">Avant / Après</h2><div class="sec-l"></div></div>
+  <p class="ba-intro reveal" data-i="baIntro">Glissez le curseur pour voir la transformation. Chaque projet est une identité repensée, une vision réalisée.</p>
+  <div class="ba-grid reveal">
+
+    <!-- Transformation 1: Branding -->
+    <div class="ba-card">
+      <div class="ba-slider-wrap" id="baSlider1" onmousedown="baStart(event,'baSlider1')" ontouchstart="baTStart(event,'baSlider1')">
+        <div class="ba-drag-hint" id="baHint1" data-i="baHint">← Glisser →</div>
+        <div class="ba-before" id="baBefore1">
+          <img src="images/ba/brand-before.jpg" alt="Avant Branding" onerror="this.parentNode.innerHTML='<div style=width:100%;height:100%;background:var(--d4);display:flex;align-items:center;justify-content:center;color:var(--l4);font-size:12px;letter-spacing:.2em>AVANT</div>'">
+        </div>
+        <div class="ba-after" id="baAfter1">
+          <img src="images/ba/brand-after.jpg" alt="Après Branding" onerror="this.parentNode.innerHTML='<div style=width:100%;height:100%;background:var(--d3);display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:12px;letter-spacing:.2em>APRÈS</div>'">
+        </div>
+        <div class="ba-divider-line" id="baDivider1"></div>
+        <div class="ba-handle" id="baHandle1"></div>
+        <div class="ba-label">
+          <span class="ba-tag before" data-i="before">Avant</span>
+          <span class="ba-tag after" data-i="after">Après</span>
         </div>
       </div>
-    </div>
-    <div class="reveal-r">
-      <h2 class="profile-name">Jean Robenson<br>Raymonvil</h2>
-      <div class="profile-title">Creative Director · Photographer · Multimedia Strategist</div>
-      <p class="profile-bio" data-i="bioLong">I don't just create visuals — I build <strong>experiences that leave a mark</strong>. With 8+ years at the intersection of design, photography and technology, I help brands communicate with precision, emotion and purpose. Every project is a conversation between aesthetics and strategy.</p>
-      <div class="skills-label" data-i="skillsLabel">Core Skills</div>
-      <div class="skills-grid">
-        <div class="skill-item"><span class="skill-icon">🎨</span><span class="skill-name">Graphic Design</span></div>
-        <div class="skill-item"><span class="skill-icon">📸</span><span class="skill-name">Photography</span></div>
-        <div class="skill-item"><span class="skill-icon">🌐</span><span class="skill-name">Cisco Networking</span></div>
-        <div class="skill-item"><span class="skill-icon">🎬</span><span class="skill-name">Multimedia</span></div>
-        <div class="skill-item"><span class="skill-icon">🖥️</span><span class="skill-name">Adobe Creative Suite</span></div>
-        <div class="skill-item"><span class="skill-icon">📱</span><span class="skill-name">Social Media Design</span></div>
-      </div>
-      <div class="skills-label" data-i="expLabel">Experience</div>
-      <div class="exp-grid">
-        <div class="exp-item"><div class="exp-dot"></div><div><div class="exp-role">CEO &amp; Creative Director</div><div class="exp-org">Rooby Design</div><div class="exp-yr">2018 — Present</div></div></div>
-        <div class="exp-item"><div class="exp-dot"></div><div><div class="exp-role" data-i="professorRole">Professor — Graphic Design &amp; Networks</div><div class="exp-org" data-i="professorOrg">Technical Institute</div><div class="exp-yr">2019 — Present</div></div></div>
-        <div class="exp-item"><div class="exp-dot"></div><div><div class="exp-role" data-i="mmRole">Multimedia Manager</div><div class="exp-org" data-i="mmOrg">Media Organization</div><div class="exp-yr">2020 — 2026</div></div></div>
-      </div>
-      <div class="skills-label" data-i="certLabel">Certifications</div>
-      <div class="cert-row">
-        <div class="cert-tag">CCNA</div><div class="cert-tag">Cisco Academy</div><div class="cert-tag">Adobe Certified</div><div class="cert-tag">IT Networks</div>
-      </div>
-      <div class="skills-label" data-i="langLabel">Languages</div>
-      <div class="lang-row">
-        <div class="lang-tag">Créole</div><div class="lang-tag">Français</div><div class="lang-tag">English</div>
+      <div class="ba-card-info">
+        <div class="ba-card-title" data-i="ba1t">Identité Visuelle — Branding Complet</div>
+        <div class="ba-card-desc">Logo · Palette de couleurs · Typographie · Brand Guidelines</div>
       </div>
     </div>
+
+    <!-- Transformation 2: Photography -->
+    <div class="ba-card">
+      <div class="ba-slider-wrap" id="baSlider2" onmousedown="baStart(event,'baSlider2')" ontouchstart="baTStart(event,'baSlider2')">
+        <div class="ba-drag-hint" id="baHint2" data-i="baHint">← Glisser →</div>
+        <div class="ba-before" id="baBefore2">
+          <img src="images/ba/photo-before.jpg" alt="Avant Retouche" onerror="this.parentNode.innerHTML='<div style=width:100%;height:100%;background:var(--d4);display:flex;align-items:center;justify-content:center;color:var(--l4);font-size:12px;letter-spacing:.2em>AVANT</div>'">
+        </div>
+        <div class="ba-after" id="baAfter2">
+          <img src="images/ba/photo-after.jpg" alt="Après Retouche" onerror="this.parentNode.innerHTML='<div style=width:100%;height:100%;background:var(--d3);display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:12px;letter-spacing:.2em>APRÈS</div>'">
+        </div>
+        <div class="ba-divider-line" id="baDivider2"></div>
+        <div class="ba-handle" id="baHandle2"></div>
+        <div class="ba-label">
+          <span class="ba-tag before" data-i="before">Avant</span>
+          <span class="ba-tag after" data-i="afterRetouch">Après Retouche</span>
+        </div>
+      </div>
+      <div class="ba-card-info">
+        <div class="ba-card-title" data-i="ba2t">Retouche Photo — Post-Production</div>
+        <div class="ba-card-desc">Color grading · Retouche skin · Correction lumière · Export premium</div>
+      </div>
+    </div>
+
   </div>
 </section>
-
-<div class="divider"></div>
-
-<!-- ═══════════════════════════════════════════
-   PRICING — COMPLETE REBUILD
-═══════════════════════════════════════════ -->
+<div class="band-l">
 <section class="pricing-section" id="pricing">
   <div class="sec-hd reveal"><span class="sec-n">04</span><h2 class="sec-t" data-i="pricingTitle">Our Packages</h2><div class="sec-l"></div></div>
   <p class="wb-intro reveal" data-i="pricingIntro">Transparent packages for every need. All prices are indicative — contact us for a custom quote.</p>
 
   <!-- CATEGORY TABS -->
   <div class="pricing-tabs reveal">
-    <button class="ptab on" onclick="swPcat('wedding-photo')">📸 <span data-i="ptWeddingPhoto">Wedding Photo</span></button>
-    <button class="ptab" onclick="swPcat('wedding-video')">🎬 <span data-i="ptWeddingVideo">Wedding Video</span></button>
-    <button class="ptab" onclick="swPcat('engagement')">💍 <span data-i="ptEngagement">Engagement</span></button>
-    <button class="ptab" onclick="swPcat('portrait')">🧍 <span data-i="ptPortrait">Portrait</span></button>
-    <button class="ptab" onclick="swPcat('studio')">🎞️ Studio Photo</button>
-    <button class="ptab" onclick="swPcat('event')">🎉 <span data-i="ptEvent">Event</span></button>
-    <button class="ptab" onclick="swPcat('branding')">🏢 <span data-i="ptBranding">Branding</span></button>
-    <button class="ptab" onclick="swPcat('graphic')">🎨 <span data-i="ptGraphic">Graphic Design</span></button>
-    <button class="ptab" onclick="swPcat('printing')">🖨️ <span data-i="ptPrinting">Printing</span></button>
-    <button class="ptab" onclick="swPcat('drone')">🚁 <span data-i="ptDrone">Drone</span></button>
-    <button class="ptab" onclick="swPcat('social')">📱 <span data-i="ptSocial">Social Media</span></button>
-    <button class="ptab" onclick="swPcat('combos')">⭐ <span data-i="ptCombos">Combos</span></button>
+    <button class="ptab on" onclick="swPcat('wedding-photo')"><span data-i="ptWeddingPhoto">Wedding Photo</span></button>
+    <button class="ptab" onclick="swPcat('wedding-video')"><span data-i="ptWeddingVideo">Wedding Video</span></button>
+    <button class="ptab" onclick="swPcat('engagement')"><span data-i="ptEngagement">Engagement</span></button>
+    <button class="ptab" onclick="swPcat('portrait')"><span data-i="ptPortrait">Portrait</span></button>
+    <button class="ptab" onclick="swPcat('studio')">Studio Photo</button>
+    <button class="ptab" onclick="swPcat('event')"><span data-i="ptEvent">Event</span></button>
+    <button class="ptab" onclick="swPcat('branding')"><span data-i="ptBranding">Branding</span></button>
+    <button class="ptab" onclick="swPcat('graphic')"><span data-i="ptGraphic">Graphic Design</span></button>
+    <button class="ptab" onclick="swPcat('printing')"><span data-i="ptPrinting">Printing</span></button>
+    <button class="ptab" onclick="swPcat('drone')"><span data-i="ptDrone">Drone</span></button>
+    <button class="ptab" onclick="swPcat('social')"><span data-i="ptSocial">Social Media</span></button>
+    <button class="ptab" onclick="swPcat('combos')"><span data-i="ptCombos">Combos</span></button>
   </div>
 
   <!-- WEDDING PHOTOGRAPHY -->
@@ -1399,7 +1600,7 @@ html,body{overflow-x:clip}
         <div class="price-amount"><span class="currency">$</span><span class="amount">90</span><span class="period">USD</span></div>
         <div class="price-meta">
           <div class="price-meta-row"><span data-i="duration">Duration</span><span>45 min</span></div>
-          <div class="price-meta-row"><span data-i="delivery">Delivery</span><span>48–72h</span></div>
+          <div class="price-meta-row"><span data-i="delivery">Delivery</span><span>48h</span></div>
         </div>
         <ul class="price-features">
           <li data-i="portraitMini1">5 premium retouched photos</li>
@@ -1418,7 +1619,7 @@ html,body{overflow-x:clip}
         <div class="price-amount"><span class="currency">$</span><span class="amount">160</span><span class="period">USD</span></div>
         <div class="price-meta">
           <div class="price-meta-row"><span data-i="duration">Duration</span><span>1h 30</span></div>
-          <div class="price-meta-row"><span data-i="delivery">Delivery</span><span>3–5 days</span></div>
+          <div class="price-meta-row"><span data-i="delivery">Delivery</span><span>48h</span></div>
         </div>
         <ul class="price-features">
           <li data-i="portraitStd1">15 premium retouched photos</li>
@@ -1438,7 +1639,7 @@ html,body{overflow-x:clip}
         <div class="price-amount"><span class="currency">$</span><span class="amount">260</span><span class="period">USD</span></div>
         <div class="price-meta">
           <div class="price-meta-row"><span data-i="duration">Duration</span><span>2h 30</span></div>
-          <div class="price-meta-row"><span data-i="delivery">Delivery</span><span>2–3 days</span></div>
+          <div class="price-meta-row"><span data-i="delivery">Delivery</span><span>48h</span></div>
         </div>
         <ul class="price-features">
           <li data-i="portraitPrem1">30 premium retouched photos</li>
@@ -1458,7 +1659,7 @@ html,body{overflow-x:clip}
         <div class="price-amount"><span class="currency">$</span><span class="amount">380</span><span class="period">USD</span></div>
         <div class="price-meta">
           <div class="price-meta-row"><span data-i="duration">Duration</span><span>3h+</span></div>
-          <div class="price-meta-row"><span data-i="delivery">Delivery</span><span>2–3 days</span></div>
+          <div class="price-meta-row"><span data-i="delivery">Delivery</span><span>48h</span></div>
         </div>
         <ul class="price-features">
           <li data-i="portraitLux1">50 premium retouched photos</li>
@@ -1720,7 +1921,7 @@ html,body{overflow-x:clip}
           <li>1 flyer or poster design</li>
           <li>2 revision rounds</li>
           <li>Print-ready PDF + JPEG</li>
-          <li>Delivery in 24–48h</li>
+          <li>Delivery in 48h</li>
         </ul>
         <button class="price-btn" onclick="openResModalWithPkg('Flyer Design – $30')">Book this →</button>
       </div>
@@ -1952,7 +2153,7 @@ html,body{overflow-x:clip}
           <div class="combo-price-new">$880</div>
           <div class="combo-price-old">$1,095</div>
         </div>
-        <div class="combo-save" data-i="save">Save $215 — 20% OFF</div>
+        <div class="combo-save">Save $215 — 20% OFF</div>
         <button class="combo-cta" onclick="openResModalWithPkg('Combo Love Story – $880')">Book This Combo →</button>
       </div>
       <!-- COMBO 2 -->
@@ -1971,7 +2172,7 @@ html,body{overflow-x:clip}
           <div class="combo-price-new">$320</div>
           <div class="combo-price-old">$450</div>
         </div>
-        <div class="combo-save" data-i="save">Save $130 — 29% OFF</div>
+        <div class="combo-save">Save $130 — 29% OFF</div>
         <button class="combo-cta" onclick="openResModalWithPkg('Combo Business Brand – $320')">Book This Combo →</button>
       </div>
       <!-- COMBO 3 -->
@@ -1991,7 +2192,7 @@ html,body{overflow-x:clip}
           <div class="combo-price-new">$820</div>
           <div class="combo-price-old">$1,100</div>
         </div>
-        <div class="combo-save" data-i="save">Save $280 — 25% OFF</div>
+        <div class="combo-save">Save $280 — 25% OFF</div>
         <button class="combo-cta" onclick="openResModalWithPkg('Combo Event Full Experience – $820')">Book This Combo →</button>
       </div>
       <!-- COMBO 4 -->
@@ -2010,7 +2211,7 @@ html,body{overflow-x:clip}
           <div class="combo-price-new">$260</div>
           <div class="combo-price-old">$360</div>
         </div>
-        <div class="combo-save" data-i="save">Save $100/mo — 28% OFF</div>
+        <div class="combo-save">Save $100/mo — 28% OFF</div>
         <button class="combo-cta" onclick="openResModalWithPkg('Combo Content Creator – $260/mo')">Book This Combo →</button>
       </div>
       <!-- COMBO 5 -->
@@ -2056,8 +2257,7 @@ html,body{overflow-x:clip}
   </div>
 
   <!-- EXTRAS -->
-  <div class="price-extras reveal">
-    <div class="price-extras-title" data-i="extrasTitle">Additional Services</div>
+  <details class="price-extras"><summary data-i="extrasTitle">Extras</summary>
     <div class="price-extras-grid">
       <div class="price-extra-item"><span data-i="extraInvite">Invitation card design</span><span class="price-extra-cost">+$35</span></div>
       <div class="price-extra-item"><span data-i="extraVideo">Video edit / montage</span><span class="price-extra-cost">+$100</span></div>
@@ -2070,153 +2270,39 @@ html,body{overflow-x:clip}
       <div class="price-extra-item"><span data-i="extraLivestream">Livestream setup</span><span class="price-extra-cost">+$100</span></div>
       <div class="price-extra-item"><span data-i="extraUSB">USB + physical delivery</span><span class="price-extra-cost">+$30</span></div>
     </div>
-  </div>
+  </details>
 </section>
-
-<div class="divider"></div>
-
-<!-- ═══════ PROCESS ═══════ -->
-<section class="process-section" id="process">
-  <div class="sec-hd reveal"><span class="sec-n">05</span><h2 class="sec-t" data-i="processTitle">How It Works</h2><div class="sec-l"></div></div>
-  <div class="process-steps reveal">
-    <div class="process-step">
-      <div class="process-num">01</div>
-      <div class="process-step-title" data-i="proc1t">Choose a Package</div>
-      <div class="process-step-desc" data-i="proc1d">Browse our offers and select the package that fits your event and budget.</div>
-    </div>
-    <div class="process-step">
-      <div class="process-num">02</div>
-      <div class="process-step-title" data-i="proc2t">Fill the Form</div>
-      <div class="process-step-desc" data-i="proc2d">Complete your reservation with event details, location and desired options.</div>
-    </div>
-    <div class="process-step">
-      <div class="process-num">03</div>
-      <div class="process-step-title" data-i="proc3t">WhatsApp Confirmation</div>
-      <div class="process-step-desc" data-i="proc3d">We contact you within 24h via WhatsApp to confirm and discuss details.</div>
-    </div>
-    <div class="process-step">
-      <div class="process-num">04</div>
-      <div class="process-step-title" data-i="proc4t">Deposit Payment</div>
-      <div class="process-step-desc" data-i="proc4d">A 30% deposit secures your date. Pay via MonCash, Unibank or bank transfer.</div>
-    </div>
-    <div class="process-step">
-      <div class="process-num">05</div>
-      <div class="process-step-title" data-i="proc5t">Shooting / Creation</div>
-      <div class="process-step-desc" data-i="proc5d">Our team comes on-site to capture every moment with artistic precision.</div>
-    </div>
-    <div class="process-step">
-      <div class="process-num">06</div>
-      <div class="process-step-title" data-i="proc6t">Delivery</div>
-      <div class="process-step-desc" data-i="proc6d">Your retouched photos are delivered via download link and/or physical album.</div>
-    </div>
-  </div>
-</section>
-
-<div class="divider"></div>
-
-<!-- ═══════ WHY CHOOSE ME ═══════ -->
-<section class="section" id="why">
-  <div class="sec-hd reveal"><span class="sec-n">06</span><h2 class="sec-t" data-i="why">Why Choose Me</h2><div class="sec-l"></div></div>
-  <div class="why-grid reveal">
-    <div class="why-card"><div class="why-ico">🏆</div><div class="why-n" data-target-why="8">0</div><div class="why-t" data-i="years">Years Experience</div><div class="why-d" data-i="whyD1">Proven expertise in design, photography and IT networks since 2018.</div></div>
-    <div class="why-card"><div class="why-ico">📁</div><div class="why-n" data-target-why="240">0</div><div class="why-t" data-i="projects">Projects Done</div><div class="why-d" data-i="whyD2">240+ successful projects delivered to clients across multiple industries.</div></div>
-    <div class="why-card"><div class="why-ico">⚡</div><div class="why-n">48H</div><div class="why-t" data-i="fastDel">Fast Delivery</div><div class="why-d" data-i="whyD3">Quick turnaround without compromising on quality and attention to detail.</div></div>
-    <div class="why-card"><div class="why-ico">🌐</div><div class="why-n">3</div><div class="why-t" data-i="domains">Domains</div><div class="why-d" data-i="whyD5">Unique combination of design, photography and IT networking expertise.</div></div>
-  </div>
-</section>
-
-<div class="divider"></div>
-
-<!-- ═══════ SERVICES ═══════ -->
-<section class="section" id="services">
-  <div class="sec-hd reveal"><span class="sec-n">07</span><h2 class="sec-t" data-i="services">Services &amp; Prices</h2><div class="sec-l"></div></div>
-  <div class="svc-grid reveal">
-    <div class="svc-card"><div class="svc-ico">🏢</div><div class="svc-name">Branding &amp; Logo Design</div><div class="svc-desc" data-i="svc1d">Complete brand identity system designed to make your business unforgettable.</div><ul class="svc-list"><li data-i="svc1i1">Logo design (3 concepts)</li><li data-i="svc1i2">Color palette &amp; typography</li><li data-i="svc1i3">Brand guidelines document</li><li data-i="svc1i4">All file formats (AI, PNG, SVG)</li></ul><div class="svc-price">Starting at $50</div><button class="svc-cta" onclick="bookService('Branding & Logo Design')" data-i="bookBtn">Book this service &#8594;</button></div>
-    <div class="svc-card"><div class="svc-ico">📸</div><div class="svc-name" data-i="photoSvc">Photography Sessions</div><div class="svc-desc" data-i="svc2d">Professional photo sessions that capture your most important moments.</div><ul class="svc-list"><li data-i="svc2i1">Wedding &amp; couple photography</li><li data-i="svc2i2">Portrait &amp; studio sessions</li><li data-i="svc2i3">Event coverage</li><li data-i="svc2i4">Nature &amp; landscape</li></ul><div class="svc-price">Starting at $80</div><button class="svc-cta" onclick="bookService('Photography Session')" data-i="bookBtn">Book this service &#8594;</button></div>
-    <div class="svc-card"><div class="svc-ico">🎯</div><div class="svc-name" data-i="mktSvc">Marketing Design</div><div class="svc-desc" data-i="svc3d">Eye-catching marketing materials that drive results for your business.</div><ul class="svc-list"><li data-i="svc3i1">Flyers &amp; posters</li><li data-i="svc3i2">Social media content</li><li data-i="svc3i3">Banners &amp; roll-ups</li><li data-i="svc3i4">Trifold brochures</li></ul><div class="svc-price">Starting at $20</div><button class="svc-cta" onclick="bookService('Marketing Design')" data-i="bookBtn">Book this service &#8594;</button></div>
-    <div class="svc-card"><div class="svc-ico">💌</div><div class="svc-name" data-i="cardSvc">Cards &amp; Invitations</div><div class="svc-desc" data-i="svc4d">Elegant designs for your most important occasions.</div><ul class="svc-list"><li data-i="svc4i1">Wedding invitation cards</li><li data-i="svc4i2">Professional visit cards</li><li data-i="svc4i3">Thank you cards</li><li data-i="svc4i4">Custom event invitations</li></ul><div class="svc-price">Starting at $35</div><button class="svc-cta" onclick="bookService('Cards & Invitations')" data-i="bookBtn">Book this service &#8594;</button></div>
-    <div class="svc-card"><div class="svc-ico">🎬</div><div class="svc-name" data-i="videoSvc">Video Coverage</div><div class="svc-desc" data-i="svc5d">Cinematic video production for your events, weddings and brand.</div><ul class="svc-list"><li data-i="svc5i1">Wedding film</li><li data-i="svc5i2">Corporate video</li><li data-i="svc5i3">Social media reels</li><li data-i="svc5i4">Drone footage</li></ul><div class="svc-price">Starting at $150</div><button class="svc-cta" onclick="bookService('Video Coverage')" data-i="bookBtn">Book this service &#8594;</button></div>
-    <div class="svc-card"><div class="svc-ico">🖨️</div><div class="svc-name" data-i="printSvc">Printing Services</div><div class="svc-desc" data-i="svc6d">High-quality print production for all your marketing and personal needs.</div><ul class="svc-list"><li data-i="svc6i1">Business cards printing</li><li data-i="svc6i2">Flyer &amp; poster printing</li><li data-i="svc6i3">Banner &amp; roll-up printing</li><li data-i="svc6i4">Photo albums</li></ul><div class="svc-price" data-i="contactPrice">Contact for pricing</div><button class="svc-cta" onclick="bookService('Printing Services')" data-i="bookBtn">Book this service &#8594;</button></div>
-  </div>
-</section>
-
-<div class="divider"></div>
-
-<!-- ═══════ CTA ═══════ -->
-<div class="cta-section">
-  <div class="cta-eye reveal" data-i="readyQ">Ready to start your project?</div>
-  <h2 class="cta-title reveal">Let's Turn Your<br><span data-i="visionCTA">Vision into Reality</span></h2>
-  <p class="cta-sub reveal" data-i="ctaSub">Professional design and photography services tailored to your needs</p>
-  <div class="cta-btns reveal">
-    <button class="btn-g" onclick="openResModal()" data-i="bookNow">Book Now &#8594;</button>
-    <a href="#pricing" class="btn-o" data-i="seePrices">See Prices</a>
-    <a href="https://wa.me/50937704274" target="_blank" rel="noopener" class="wa-cta">
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.558 4.122 1.533 5.854L.057 23.5l5.784-1.517A11.945 11.945 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 22c-1.885 0-3.651-.49-5.186-1.349l-.371-.22-3.844 1.008 1.028-3.737-.242-.385A9.956 9.956 0 012 12C2 6.477 6.477 2 12 2s10 4.477 10 10-4.477 10-10 10z"/></svg>
-      WhatsApp
-    </a>
-  </div>
 </div>
-
-<div class="divider"></div>
-
-<!-- ═══════ BEFORE / AFTER TRANSFORMATIONS ═══════ -->
-<section class="ba-section" id="transformations">
-  <div class="sec-hd reveal"><span class="sec-n">08</span><h2 class="sec-t" data-i="baTitle">Avant / Après</h2><div class="sec-l"></div></div>
-  <p class="ba-intro reveal" data-i="baIntro">Glissez le curseur pour voir la transformation. Chaque projet est une identité repensée, une vision réalisée.</p>
-  <div class="ba-grid reveal">
-
-    <!-- Transformation 1: Branding -->
-    <div class="ba-card">
-      <div class="ba-slider-wrap" id="baSlider1" onmousedown="baStart(event,'baSlider1')" ontouchstart="baTStart(event,'baSlider1')">
-        <div class="ba-drag-hint" id="baHint1" data-i="baHint">← Glisser →</div>
-        <div class="ba-before" id="baBefore1">
-          <img src="images/ba/brand-before.jpg" alt="Avant Branding" onerror="this.parentNode.innerHTML='<div style=width:100%;height:100%;background:var(--d4);display:flex;align-items:center;justify-content:center;color:var(--l4);font-size:12px;letter-spacing:.2em>AVANT</div>'">
-        </div>
-        <div class="ba-after" id="baAfter1">
-          <img src="images/ba/brand-after.jpg" alt="Après Branding" onerror="this.parentNode.innerHTML='<div style=width:100%;height:100%;background:var(--d3);display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:12px;letter-spacing:.2em>APRÈS</div>'">
-        </div>
-        <div class="ba-divider-line" id="baDivider1"></div>
-        <div class="ba-handle" id="baHandle1"></div>
-        <div class="ba-label">
-          <span class="ba-tag before" data-i="before">Avant</span>
-          <span class="ba-tag after" data-i="after">Après</span>
-        </div>
-      </div>
-      <div class="ba-card-info">
-        <div class="ba-card-title" data-i="ba1t">Identité Visuelle — Branding Complet</div>
-        <div class="ba-card-desc">Logo · Palette de couleurs · Typographie · Brand Guidelines</div>
-      </div>
-    </div>
-
-    <!-- Transformation 2: Photography -->
-    <div class="ba-card">
-      <div class="ba-slider-wrap" id="baSlider2" onmousedown="baStart(event,'baSlider2')" ontouchstart="baTStart(event,'baSlider2')">
-        <div class="ba-drag-hint" id="baHint2" data-i="baHint">← Glisser →</div>
-        <div class="ba-before" id="baBefore2">
-          <img src="images/ba/photo-before.jpg" alt="Avant Retouche" onerror="this.parentNode.innerHTML='<div style=width:100%;height:100%;background:var(--d4);display:flex;align-items:center;justify-content:center;color:var(--l4);font-size:12px;letter-spacing:.2em>AVANT</div>'">
-        </div>
-        <div class="ba-after" id="baAfter2">
-          <img src="images/ba/photo-after.jpg" alt="Après Retouche" onerror="this.parentNode.innerHTML='<div style=width:100%;height:100%;background:var(--d3);display:flex;align-items:center;justify-content:center;color:var(--gold);font-size:12px;letter-spacing:.2em>APRÈS</div>'">
-        </div>
-        <div class="ba-divider-line" id="baDivider2"></div>
-        <div class="ba-handle" id="baHandle2"></div>
-        <div class="ba-label">
-          <span class="ba-tag before" data-i="before">Avant</span>
-          <span class="ba-tag after" data-i="afterRetouch">Après Retouche</span>
-        </div>
-      </div>
-      <div class="ba-card-info">
-        <div class="ba-card-title" data-i="ba2t">Retouche Photo — Post-Production</div>
-        <div class="ba-card-desc">Color grading · Retouche skin · Correction lumière · Export premium</div>
-      </div>
-    </div>
-
-  </div>
+<section class="section" id="process">
+  <div class="sec-hd"><h2 class="sec-t" data-i="processTitle">Comment ça marche</h2></div>
+  <ol class="steps">
+    <li><h3 data-i="s1t">Choisissez</h3><p data-i="s1d"></p></li><li><h3 data-i="s2t"></h3><p data-i="s2d"></p></li><li><h3 data-i="s3t"></h3><p data-i="s3d"></p></li><li><h3 data-i="s4t"></h3><p data-i="s4d"></p></li>
+  </ol>
 </section>
-
-<div class="divider"></div>
-
-<!-- ═══════ APRANN / YOUTUBE ═══════ -->
+<!-- ═══════ À PROPOS (bande or) ═══════ -->
+<section class="band-g" id="profile"><div class="ab">
+  <div class="ab-c"><h2 data-i="abT">Moi, c'est Rooby.</h2><p data-i="abP"></p>
+    <ul class="ab-f"><li><b>2018</b><span data-i="abF1"></span></li><li><b>48 h</b><span data-i="abF2"></span></li><li><b>3</b><span data-i="abF3"></span></li></ul>
+    <div class="soc-links">
+        <a href="https://instagram.com/rooby.design" target="_blank" rel="noopener" class="soc-link"><svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>Instagram</a>
+        <a href="https://tiktok.com/@roobydesign" target="_blank" rel="noopener" class="soc-link"><svg viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.78 1.52V6.75a4.85 4.85 0 01-1.01-.06z"/></svg>TikTok</a>
+        <a href="https://facebook.com/roobydesign" target="_blank" rel="noopener" class="soc-link"><svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>Facebook</a>
+        <a href="https://youtube.com/@roobydesign" target="_blank" rel="noopener" class="soc-link"><svg viewBox="0 0 24 24"><path d="M23.495 6.205a3.007 3.007 0 00-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 00.527 6.205a31.247 31.247 0 00-.522 5.805 31.247 31.247 0 00.522 5.783 3.007 3.007 0 002.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 002.088-2.088 31.247 31.247 0 00.5-5.783 31.247 31.247 0 00-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/></svg>YouTube</a>
+      </div>
+  </div>
+  <div class="ab-i"><span class="ab-sym" aria-hidden="true"></span><img src="images/home/rooby.webp" alt="Jean Robenson Raymonvil, fondateur de Rooby Design" loading="lazy" width="900" height="1098"></div>
+</div>
+<div class="cv">
+  <div class="cv-c cv-x"><h3 data-i="expLabel"></h3><ol>
+    <li><b data-i="cvY1"></b><strong data-i="cv1"></strong><span>Rooby Design</span></li>
+    <li><b data-i="cvY2"></b><strong data-i="professorRole"></strong><span>CETINFO</span></li>
+    <li><b>2020–2026</b><strong data-i="mmRole"></strong><span data-i="mmOrg"></span></li>
+    <li><b data-i="cvY3"></b><strong data-i="professorRole"></strong><span>CFPH – Canado Technique</span></li>
+    <li><b>2023–2025</b><strong data-i="cv5"></strong><span>WELJ Express Services</span></li>
+    <li><b data-i="cvY4"></b><strong data-i="cv4"></strong><span>CCMD, Centre Communautaire des Métiers Digitaux</span></li></ol></div>
+  <div class="cv-c"><h3 data-i="cvS"></h3><ul class="cv-t"><li data-i="k1"></li><li data-i="k2"></li><li data-i="k3"></li><li data-i="k4"></li><li data-i="k5"></li><li>Adobe Creative Suite</li></ul></div>
+  <div class="cv-c cv-g"><h3 data-i="certLabel"></h3><p class="cv-b">CCNA</p><p class="cv-b cv-b2">CCNP ENCOR <small data-i="cc1"></small></p><p>Cisco Academy<br>Adobe Certified</p></div>
+</div></section>
 <section class="section" id="aprann">
   <div class="sec-hd reveal"><span class="sec-n">▶</span><h2 class="sec-t" data-i="learnT">Apprendre en créole</h2><div class="sec-l"></div></div>
   <p class="learn-d reveal" data-i="learnD">Des leçons vidéo gratuites : photo, montage et métier créatif. De nouvelles vidéos chaque semaine.</p>
@@ -2227,12 +2313,6 @@ html,body{overflow-x:clip}
   </div>
   <a class="btn-g" href="https://www.youtube.com/@roobydesign?sub_confirmation=1" target="_blank" rel="noopener" data-i="learnB">S'abonner sur YouTube</a>
 </section>
-
-<div class="divider"></div>
-
-<div class="divider"></div>
-
-<!-- ═══════ FAQ ═══════ -->
 <section class="faq-section" id="faq">
   <div class="sec-hd reveal"><span class="sec-n">09</span><h2 class="sec-t" data-i="faqTitle">FAQ</h2><div class="sec-l"></div></div>
   <div class="faq-grid reveal">
@@ -2242,7 +2322,7 @@ html,body{overflow-x:clip}
     </div>
     <div class="faq-item">
       <button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false"><span data-i="faq2q">How long to receive my photos?</span><span class="faq-icon">+</span></button>
-      <div class="faq-a"><div class="faq-a-inner" data-i="faq2a">Standard delivery is 7–10 business days. Silver packages offer 5–7 days and Gold 3–5 days. The express delivery option (+$25) reduces this to 24–48 hours for urgent cases.</div></div>
+      <div class="faq-a"><div class="faq-a-inner" data-i="faq2a">Standard delivery is 7–10 business days. Silver packages offer 5–7 days and Gold 3–5 days. The express delivery option (+$40) reduces this to 24–48 hours for urgent cases.</div></div>
     </div>
     <div class="faq-item">
       <button class="faq-q" onclick="toggleFaq(this)" aria-expanded="false"><span data-i="faq3q">Do you travel outside Port-au-Prince?</span><span class="faq-icon">+</span></button>
@@ -2262,38 +2342,6 @@ html,body{overflow-x:clip}
     </div>
   </div>
 </section>
-
-<div class="divider"></div>
-
-<!-- ═══════ ABOUT COMPANY ═══════ -->
-<section class="section" id="about">
-  <div class="sec-hd reveal"><span class="sec-n">10</span><h2 class="sec-t" data-i="aboutStudio">About the Studio</h2><div class="sec-l"></div></div>
-  <div class="about-grid">
-    <div class="about-txt reveal">
-      <p><strong>Rooby Design</strong> <span data-i="about1">is a creative studio founded in April 2018 by Jean Robenson Raymonvil.</span></p>
-      <p data-i="about2">Specialized in graphic design, photography and IT, we deliver impactful visuals for businesses of all sizes worldwide.</p>
-      <p data-i="about3">Every project is handled with passion, precision and professionalism — guaranteed.</p>
-      <div class="soc-links">
-        <a href="https://instagram.com/rooby.design" target="_blank" rel="noopener" class="soc-link"><svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>Instagram</a>
-        <a href="https://tiktok.com/@roobydesign" target="_blank" rel="noopener" class="soc-link"><svg viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.78 1.52V6.75a4.85 4.85 0 01-1.01-.06z"/></svg>TikTok</a>
-        <a href="https://facebook.com/roobydesign" target="_blank" rel="noopener" class="soc-link"><svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>Facebook</a>
-        <a href="https://youtube.com/@roobydesign" target="_blank" rel="noopener" class="soc-link"><svg viewBox="0 0 24 24"><path d="M23.495 6.205a3.007 3.007 0 00-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 00.527 6.205a31.247 31.247 0 00-.522 5.805 31.247 31.247 0 00.522 5.783 3.007 3.007 0 002.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 002.088-2.088 31.247 31.247 0 00.5-5.783 31.247 31.247 0 00-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/></svg>YouTube</a>
-      </div>
-    </div>
-    <div class="reveal">
-      <div class="det-row"><span class="det-k">CEO</span><span class="det-v">Jean Robenson Raymonvil</span></div>
-      <div class="det-row"><span class="det-k" data-i="founded">Founded</span><span class="det-v">April 2018</span></div>
-      <div class="det-row"><span class="det-k" data-i="specialty">Specialty</span><span class="det-v" data-i="specialtyV">Design, Photo &amp; IT</span></div>
-      <div class="det-row"><span class="det-k">Email</span><span class="det-v">infos@roobydesign.com</span></div>
-      <div class="det-row"><span class="det-k">Phone</span><span class="det-v">+509 3770 4274</span></div>
-      <div class="det-row"><span class="det-k">WhatsApp</span><span class="det-v">+509 3770 4274</span></div>
-    </div>
-  </div>
-</section>
-
-<div class="divider"></div>
-
-<!-- ═══════ CONTACT ═══════ -->
 <section class="section" id="contact">
   <div class="sec-hd reveal"><span class="sec-n">11</span><h2 class="sec-t" data-i="contact">Contact</h2><div class="sec-l"></div></div>
   <div class="contact-grid">
@@ -2359,10 +2407,6 @@ html,body{overflow-x:clip}
     </div>
   </div>
 </section>
-
-<div class="divider"></div>
-
-<!-- ═══════ PAYMENT ═══════ -->
 <section class="section" id="payment">
   <div class="sec-hd reveal"><span class="sec-n">12</span><h2 class="sec-t" data-i="paymentTitle">Payment Methods</h2><div class="sec-l"></div></div>
   <div class="pay-grid reveal">
@@ -2393,13 +2437,11 @@ html,body{overflow-x:clip}
   </div>
 </section>
 
-<div class="divider"></div>
-
 <!-- ═══════ FOOTER ═══════ -->
 <footer>
   <div class="ft-top">
     <div class="ft-brand">
-      <img src="images/logo.png" alt="Rooby Design" onerror="this.style.display='none';document.getElementById('ftFb').style.display='block'">
+      <img src="images/brand/rd-logo-nom.webp" alt="Rooby Design" onerror="this.style.display='none';document.getElementById('ftFb').style.display='block'">
       <div id="ftFb" class="ft-brand-fb">RD</div>
       <div class="ft-tagline" data-i="footerTag">Premium graphic design, photography & IT services since 2018.</div>
     </div>
@@ -2416,11 +2458,11 @@ html,body{overflow-x:clip}
     <div>
       <div class="ft-col-hd" data-i="services">Services</div>
       <ul class="ft-links">
-        <li><a href="#pricing">Wedding Photo</a></li>
-        <li><a href="#pricing">Wedding Video</a></li>
-        <li><a href="#pricing">Branding &amp; Logo</a></li>
-        <li><a href="#pricing">Graphic Design</a></li>
-        <li><a href="#pricing">Drone Coverage</a></li>
+        <li><a href="#pricing" data-i="ptWeddingPhoto">Wedding Photo</a></li>
+        <li><a href="#pricing" data-i="ptWeddingVideo">Wedding Video</a></li>
+        <li><a href="#pricing" data-i="ptBranding">Branding &amp; Logo</a></li>
+        <li><a href="#pricing" data-i="ptGraphic">Graphic Design</a></li>
+        <li><a href="#pricing" data-i="ptDrone">Drone Coverage</a></li>
       </ul>
     </div>
     <div>
@@ -2491,6 +2533,7 @@ html,body{overflow-x:clip}
       <!-- Step 2: Details -->
       <div class="res-panel" id="resStep2">
         <div class="res-panel-title" data-i="yourDetails">Your Details</div>
+        <p id="pkgInfo" data-i="pkgInfo"></p>
         <div class="res-dur-btns">
           <button class="res-dur-btn on" onclick="selectDur(this,2,0)">2h</button>
           <button class="res-dur-btn" onclick="selectDur(this,3,40)">3h (+$40)</button>
@@ -2503,7 +2546,7 @@ html,body{overflow-x:clip}
           <label class="res-opt" onclick="toggleOpt(this,80)"><input type="checkbox" class="res-opt-cb"> <span class="res-opt-label" data-i="extraVideo">Video Edit</span><span class="res-opt-price">+$80</span></label>
           <label class="res-opt" onclick="toggleOpt(this,35)"><input type="checkbox" class="res-opt-cb"> <span class="res-opt-label" data-i="extraInvite">Invitation Card</span><span class="res-opt-price">+$35</span></label>
           <label class="res-opt" onclick="toggleOpt(this,50)"><input type="checkbox" class="res-opt-cb"> <span class="res-opt-label" data-i="extraAlbum">Premium Album</span><span class="res-opt-price">+$50</span></label>
-          <label class="res-opt" onclick="toggleOpt(this,25)"><input type="checkbox" class="res-opt-cb"> <span class="res-opt-label" data-i="extraExpress">Express Delivery</span><span class="res-opt-price">+$25</span></label>
+          <label class="res-opt" onclick="toggleOpt(this,40)"><input type="checkbox" class="res-opt-cb"> <span class="res-opt-label" data-i="extraExpress">Express Delivery</span><span class="res-opt-price">+$40</span></label>
           <label class="res-opt" onclick="toggleOpt(this,40)"><input type="checkbox" class="res-opt-cb"> <span class="res-opt-label" data-i="extraGuestbook">Guestbook</span><span class="res-opt-price">+$40</span></label>
         </div>
         <div class="book-row">
@@ -2691,7 +2734,7 @@ en:{
   faq1q:'How do I book a service?',
   faq1a:'Click the "Book Now" button at the top of the page or on any service. Fill in the reservation form with your information. You will receive a confirmation via WhatsApp within 24 hours.',
   faq2q:'How long to receive my photos?',
-  faq2a:'Standard delivery is 7–10 business days. Silver packages offer 5–7 days and Gold 3–5 days. Express delivery (+$25) reduces this to 24–48 hours for urgent cases.',
+  faq2a:'Standard delivery is 7–10 business days. Silver packages offer 5–7 days and Gold 3–5 days. Express delivery (+$40) reduces this to 24–48 hours for urgent cases.',
   faq3q:'Do you travel outside Port-au-Prince?',
   faq3a:'Yes, we travel anywhere in Haiti. Travel fees are calculated based on distance. Contact us via WhatsApp for a travel quote.',
   faq4q:'What are the payment conditions?',
@@ -2853,7 +2896,7 @@ fr:{
   faq1q:'Comment réserver un service ?',
   faq1a:'Cliquez sur le bouton "Réserver" en haut de la page ou sur n\'importe quel service. Remplissez le formulaire de réservation. Vous recevrez une confirmation WhatsApp dans les 24 heures.',
   faq2q:'Combien de temps pour recevoir mes photos ?',
-  faq2a:'Livraison standard en 7–10 jours ouvrables. Silver en 5–7 jours et Gold en 3–5 jours. Livraison express (+$25) en 24–48h pour les urgences.',
+  faq2a:'Livraison standard en 7–10 jours ouvrables. Silver en 5–7 jours et Gold en 3–5 jours. Livraison express (+$40) en 24–48h pour les urgences.',
   faq3q:'Vous déplacez-vous hors de Port-au-Prince ?',
   faq3a:"Oui, nous nous déplaçons partout en Haïti. Les frais de déplacement sont calculés selon la distance. Contactez-nous via WhatsApp pour un devis.",
   faq4q:'Quelles sont les conditions de paiement ?',
@@ -3015,7 +3058,7 @@ ht:{
   faq1q:'Kijan pou rezève yon sèvis ?',
   faq1a:'Klike sou bouton "Rezève" anwo paj la oswa sou nenpòt sèvis. Ranpli fòmilè rezèvasyon an. Ou pral resevwa yon konfirmasyon WhatsApp nan 24 èdtan.',
   faq2q:'Konbyen tan pou resevwa foto mwen yo ?',
-  faq2a:'Livrezon estanda se 7–10 jou travay. Pakèj Silver ofri 5–7 jou ak Gold 3–5 jou. Livrezon ekspres (+$25) redui sa a 24–48h pou ijans.',
+  faq2a:'Livrezon estanda se 7–10 jou travay. Pakèj Silver ofri 5–7 jou ak Gold 3–5 jou. Livrezon ekspres (+$40) redui sa a 24–48h pou ijans.',
   faq3q:'Èske ou vwayaje deyò Pòtoprens ?',
   faq3a:'Wi, nou vwayaje nenpòt kote an Ayiti. Frè vwayaj kalkile selon distans. Kontakte nou via WhatsApp pou yon devis.',
   faq4q:'Ki kondisyon peman yo ?',
@@ -3400,6 +3443,7 @@ var gData={
     {src:'images/images/graphic/VisitCard_(7).jpg',cat:'visitcard',title:'Visit Card 07'}
   ],
   photo:[
+    {src:'images/images/photo/Event_(1).jpg',cat:'event',title:'Graduation Canado Technique'},
     /* ── WEDDING ── */
     {src:'images/images/photo/Wedding_(14).jpg',cat:'wedding',title:'Wedding 14'},
     {src:'images/images/photo/Wedding_(15).jpg',cat:'wedding',title:'Wedding 15'},
@@ -3692,7 +3736,7 @@ function resNext(step){
     var dt=document.getElementById('r-date').value;
     var vn=document.getElementById('r-venue').value;
     var total2=resState.svcPrice+resState.durExtra+resState.optsTotal;
-    var waUrl='https://wa.me/50937704274?text='+encodeURIComponent('✦ ROOBY DESIGN — Nouvelle Réservation\n\nNom: '+nm+'\nTél: '+ph+'\nService: '+resState.svc+'\nDurée: '+resState.dur+'h\nDate: '+dt+'\nLieu: '+vn+'\nExtras: '+(resState.opts.join(', ')||'Aucun')+'\nTOTAL: $'+total2+' USD\nAcompte (30%): $'+Math.round(total2*0.3)+' USD');
+    var waUrl='https://wa.me/50937704274?text='+encodeURIComponent('✦ ROOBY DESIGN — Nouvelle Réservation\n\nNom: '+nm+'\nTél: '+ph+'\nService: '+resState.svc+'\nDurée: '+(resState.dur?resState.dur+'h':'Selon le forfait')+'\nDate: '+dt+'\nLieu: '+vn+'\nExtras: '+(resState.opts.join(', ')||'Aucun')+'\nTOTAL: $'+total2+' USD\nAcompte (30%): $'+Math.round(total2*0.3)+' USD');
     document.getElementById('resWaBtn').href=waUrl;
     window.open(waUrl,'_blank');
   }
@@ -3887,7 +3931,90 @@ if(!localStorage.getItem('rdCk')){setTimeout(function(){var c=document.getElemen
 
 // ══════════════════════════════════════════════════════════
 // INIT
+// (voir plus bas)
 // ══════════════════════════════════════════════════════════
+// ══════════════════ REFONTE : textes, galerie courte, forfaits ══════════════════
+Object.assign(T.en,{h1a:"This moment won't come back.",h1b:"We keep it for you.",h1s:'Rooby Design: photo, video and design in Pétion-Ville.',h1c:'Book my date',h1p:'See prices',d1:'Weddings',d2:'Portrait & studio',d3:'Your business',from:'from',dGo:'See packages',galT:'Our work',galB:'See all photos and designs',galN:'Gallery',navLearn:'Learn',allP:'See the other packages',pkgInfo:'The length of the session is included in this package.',pkgD:'As in package',
+ pricingTitle:'Prices',pricingIntro:'Clear prices. If you need something else, write to us for a custom quote.',baIntro:'Slide to see the difference.',extrasTitle:'Extras',
+ s1t:'Choose',s1d:'Pick a package and fill in the form. It takes two minutes.',s2t:'We confirm',s2d:'You get a WhatsApp reply within 24 hours to agree on the details.',s3t:'Hold your date',s3d:'A 30% deposit locks it in. MonCash, Sogebank, Unibank or transfer.',s4t:'We shoot and deliver',s4d:'You receive your retouched photos by download link or in an album.',
+ abT:'I am <i class="hw">Rooby.</i>',abP:'Jean Robenson Raymonvil, photographer, videographer and designer. I founded Rooby Design to give people images they are proud to show, and I share what I know in Creole on YouTube.',abF1:'the studio opened',abF2:'for portraits, studio and flyers',abF3:'languages: Creole, French, English',
+ faq2a:'Portraits, studio sessions and flyers: 48 hours. Weddings and large events: the time shown on each package, from 48–72 hours to 14 days. Express delivery: +$40.',deliveryNote:'Portraits, studio, flyers: <strong style="color:var(--gold)">48 h</strong>. Weddings and large events: the time shown on the package.<br>✦ WhatsApp confirmation within 24h'});
+Object.assign(T.fr,{h1a:'Ce moment ne reviendra pas.',h1b:'On le garde pour vous.',h1s:'Rooby Design : photo, vidéo et design à Pétion-Ville.',h1c:'Réserver ma date',h1p:'Voir les prix',d1:'Mariage',d2:'Portrait et studio',d3:'Votre entreprise',from:'à partir de',dGo:'Voir les forfaits',galT:'Notre travail',galB:'Voir toutes les photos et créations',galN:'Galerie',navLearn:'Apprendre',allP:'Voir les autres forfaits',pkgInfo:'La durée est comprise dans ce forfait.',pkgD:'Selon le forfait',
+ bookBtn:'Réserver ce forfait',bookNow:'Réserver',pricingTitle:'Nos prix',pricingIntro:"Des prix clairs. S'il vous faut autre chose, écrivez-nous pour un devis sur mesure.",baIntro:'Glissez pour voir la différence.',extrasTitle:'Suppléments',processTitle:'Comment ça marche',
+ s1t:'Choisissez',s1d:'Prenez un forfait et remplissez le formulaire. Deux minutes suffisent.',s2t:'On confirme',s2d:'Vous recevez une réponse sur WhatsApp en 24 heures pour régler les détails.',s3t:'Bloquez votre date',s3d:'Un acompte de 30 % suffit. MonCash, Sogebank, Unibank ou virement.',s4t:'On photographie, on livre',s4d:'Vous recevez vos photos retouchées par lien ou en album.',
+ abT:'Moi, c\'est <i class="hw">Rooby.</i>',abP:"Jean Robenson Raymonvil, photographe, vidéaste et designer. J'ai fondé Rooby Design pour offrir aux gens des images qu'ils sont fiers de montrer, et je partage ce que je sais en créole sur YouTube.",abF1:'ouverture du studio',abF2:'pour portraits, studio et flyers',abF3:'langues : créole, français, anglais',
+ faq2a:"Portraits, studio et flyers : 48 heures. Mariages et grands événements : le délai indiqué sur chaque forfait, de 48 à 72 heures jusqu'à 14 jours. Livraison express : +40 $.",deliveryNote:'Portraits, studio, flyers : <strong style="color:var(--gold)">48 h</strong>. Mariages et grands événements : délai indiqué sur le forfait.<br>✦ Confirmation WhatsApp dans les 24 h'});
+Object.assign(T.ht,{h1a:'Moman sa a p ap tounen.',h1b:'N ap kenbe l pou ou.',h1s:'Rooby Design : foto, videyo ak design nan Pétion-Ville.',h1c:'Rezève dat mwen',h1p:'Wè pri yo',d1:'Maryaj',d2:'Pòtrè ak estidyo',d3:'Biznis ou',from:'apati',dGo:'Wè pake yo',galT:'Travay nou',galB:'Wè tout foto ak kreyasyon yo',galN:'Galri',navLearn:'Aprann',allP:'Wè lòt pake yo',pkgInfo:'Dire a deja nan pake sa a.',pkgD:'Selon pake a',
+ bookBtn:'Rezève pake sa a',bookNow:'Rezève',contact:'Kontak',pricingTitle:'Pri nou',pricingIntro:'Pri yo klè. Si w bezwen lòt bagay, ekri nou pou yon pri sou mezi.',baIntro:'Glise pou w wè diferans lan.',extrasTitle:'Sèvis anplis',processTitle:'Kijan sa mache',
+ s1t:'Chwazi',s1d:'Pran yon pake epi ranpli fòmilè a. Sa pran de minit.',s2t:'Nou konfime',s2d:'Ou jwenn yon repons sou WhatsApp nan 24 è pou nou regle detay yo.',s3t:'Bloke dat ou',s3d:'Yon avans 30 % ase. MonCash, Sogebank, Unibank oswa virement.',s4t:'Nou fè foto yo, nou livre',s4d:'Ou resevwa foto retouche yo ak yon lyen oswa nan yon albòm.',
+ abT:'Mwen se <i class="hw">Rooby.</i>',abP:'Jean Robenson Raymonvil, fotograf, videyograf ak designer. Mwen fonde Rooby Design pou m bay moun imaj yo fyè pou yo montre, epi m pataje sa m konnen an kreyòl sou YouTube.',abF1:'estidyo a louvri',abF2:'pou pòtrè, estidyo ak flyer',abF3:'lang : kreyòl, franse, angle',
+ weddingPhotoTitle:'Foto maryaj',weddingPhotoSub:'Tout bèl moman jou espesyal ou a, ak anpil swen.',weddingVideoTitle:'Videyo maryaj',weddingVideoSub:'Yon fim ki fè w reviv jou a chak fwa ou gade l.',engagementTitle:'Seyans fyansay',engagementSub:'Istwa damou w an foto, anvan gran jou a.',portraitTitle:'Seyans pòtrè',portraitSub:'Pòtrè pwofesyonèl ak atistik pou ou, fanmi w oswa travay ou.',eventTitle:'Foto evènman',eventSub:'Depi fèt anivèsè rive nan gwo gala.',brandingSub:'Yon idantite ki fè moun sonje biznis ou.',graphicTitle:'Desen grafik',graphicSub:'Flyer, afich ak kat ki atire je kliyan.',printingTitle:'Enpresyon',printingSub:'Nou enprime desen w yo sou bon materyèl.',droneTitle:'Drone',droneSub:'Foto ak videyo anlè pou maryaj, evènman ak kay.',socialTitle:'Kontni rezo sosyal',socialSub:'Kontni pwofesyonèl pou Instagram, TikTok ak Facebook.',combosTitle:'Konbo',combosSub:'Plizyè sèvis ansanm, pou yon pi bon pri.',ptPrinting:'Enpresyon',ptCombos:'Konbo',comboLoveSub:'Fyansay ak maryaj, tout ansanm',comboBrandSub:'Tout sa biznis ou bezwen pou l lanse',comboEventSub:'Foto, videyo ak drone pou evènman w',comboContentSub:'Nouvo kontni pwofesyonèl chak mwa',extraTravel:'Deplasman deyò vil la',extraUSB:'USB ak livrezon nan men',extraOvertime:'Èdtan anplis',extraLivestream:'Livestream',extraAlbum:'Albòm premium',
+ weddingDate:'Dat *',weddingVenue:'Kote l ap fèt',estimatedTotal:'Total estime',bookingConfirmMsg:'Nou resevwa demann ou an.<br>N ap ekri w <strong style="color:var(--gold)">sou WhatsApp nan 24 èdtan</strong> pou nou konfime tout detay yo.',failed:'✗ Mesaj la pa pati. Ekri nou nan infos@roobydesign.com',footerTag:'Foto, videyo ak design depi 2018.',builtWith:'Fèt ak pasyon epi presizyon',
+ faq1a:'Klike sou bouton « Rezève » anwo paj la oswa sou nenpòt pake. Ranpli fòmilè a. W ap resevwa yon konfimasyon sou WhatsApp nan 24 èdtan.',faq2q:'Konbyen tan m ap tann foto mwen yo ?',
+ faq2a:'Pòtrè, estidyo ak flyer : 48 è. Maryaj ak gwo evènman : dele ki ekri sou chak pake, soti 48 a 72 è rive 14 jou. Livrezon ekspres : +40 $.',faq3q:'Èske nou vwayaje deyò Pòtoprens ?',faq3a:'Wi, nou ale nenpòt kote ann Ayiti. Frè deplasman an depann de distans lan. Ekri nou sou WhatsApp pou yon pri.',faq4q:'Kijan peman an fèt ?',faq4a:'Yon avans 30 % obligatwa pou konfime rezèvasyon an. Ou peye rès la jou seyans lan oswa lè w resevwa travay la. Nou aksepte MonCash, Unibank, Sogebank ak virement.',faq5q:'Èske nou ranbouse avans lan ?',faq5a:'Wi, si w anile plis pase 14 jou anvan evènman an. Apre sa, nou ka sèvi avè l pou yon lòt dat.',faq6q:'Èske nou fè pake sou mezi ?',faq6a:'Wi. Nou prepare òf sou mezi pou maryaj ak plizyè sèvis, pou biznis ki gen bezwen regilye ak pou gwo evènman.',
+ deliveryNote:'Pòtrè, estidyo, flyer : <strong style="color:var(--gold)">48 è</strong>. Maryaj ak gwo evènman : dele ki sou pake a.<br>✦ Konfimasyon sou WhatsApp nan 24 è'});
+var TX={fr:{},ht:{}};
+"Studio Photo|Photo studio|Foto estidyo\nFirst Memories|Premiers souvenirs|Premye souvni\n1–2 hours|1 à 2 heures|1 a 2 è\n2–3 hours|2 à 3 heures|2 a 3 è\n4–6 hours|4 à 6 heures|4 a 6 è\n5 hours|5 heures|5 è\n2 hours|2 heures|2 è\n1 hour|1 heure|1 è\nFull day (8h+)|Journée entière (8 h et plus)|Tout jounen an (8 è ak plis)\nFull day (8h)|Journée entière (8 h)|Tout jounen an (8 è)\n2 days coverage|2 jours|2 jou\nExpress 48–72h|Express 48 à 72 h|Ekspres 48 a 72 è\nCeremony coverage only|Cérémonie seulement|Seremoni an sèlman\nPrivate online gallery|Galerie privée en ligne|Galri prive sou entènèt\nHD digital download|Téléchargement en HD|Telechajman HD\nPrinted photos|Photos imprimées|Foto enprime\nVideo coverage|Couverture vidéo|Videyo\nDrone shots|Photos au drone|Foto drone\nPremium album|Album premium|Albòm premium\nMost Popular|Le plus demandé|Sa yo plis mande\nBest Value|Meilleur prix|Pi bon pri\nPremium|Premium|Premium\nMakeup + ceremony coverage|Maquillage et cérémonie|Makiyaj ak seremoni\nPre-nuptial + ceremony coverage|Avant-mariage et cérémonie|Anvan maryaj la ak seremoni an\nMakeup + reception|Maquillage et réception|Makiyaj ak resepsyon\nFull day coverage (all stages)|Toute la journée, chaque étape|Tout jounen an, chak etap\nPremium physical album|Album photo premium|Albòm foto premium\nDrone aerial shots included|Prises de vue au drone incluses|Foto drone ladan l\nShort highlight video reel|Courte vidéo des temps forts|Ti videyo pi bèl moman yo\nAbsolute Luxury|Luxe absolu|Liks total\n100+ printed photos various formats|Plus de 100 photos imprimées, formats variés|Plis pase 100 foto enprime, plizyè fòma\n2 premium albums + USB drive|2 albums premium et clé USB|2 albòm premium ak kle USB\nFull wedding film (10–15 min)|Film complet du mariage (10 à 15 min)|Fim konplè maryaj la (10 a 15 min)\nDrone coverage (full flight)|Couverture au drone (vol complet)|Drone (vòl konplè)\n2 photographers on site|2 photographes sur place|2 fotograf sou plas\nPhoto booth setup included|Photobooth inclus|Photobooth ladan l\nFree invitation card design|Carte d'invitation offerte (design)|Desen kat envitasyon gratis\nFeature|Détail|Detay\nDigital Photos|Photos numériques|Foto dijital\nDuration|Durée|Dire\nFull day|Journée entière|Tout jounen an\n2 days|2 jours|2 jou\nPrinted Photos|Photos imprimées|Foto enprime\nDrone|Drone|Drone\nVideo Reel|Vidéo courte|Ti videyo\nPremium Album|Album premium|Albòm premium\nPhotographers|Photographes|Fotograf\nDelivery|Livraison|Livrezon\nPrice|Prix|Pri\nHighlight Reel|Temps forts|Pi bèl moman yo\nVideo length|Durée de la vidéo|Dire videyo a\n3–5 min highlight reel|Vidéo des temps forts, 3 à 5 min|Videyo pi bèl moman yo, 3 a 5 min\nProfessional color grading|Étalonnage professionnel|Koulè pwofesyonèl\nBackground music licensed|Musique sous licence|Mizik ak lisans\n1080p HD delivery|Livraison en HD 1080p|Livrezon an HD 1080p\nDigital download link|Lien de téléchargement|Lyen pou telechaje\nDrone footage|Images au drone|Imaj drone\nFull ceremony film|Film complet de la cérémonie|Fim konplè seremoni an\nCinematic Story|Histoire en cinéma|Istwa an fim\n8–12 min full cinematic film|Film cinématique de 8 à 12 min|Fim sinematik 8 a 12 min\n3–5 min highlight teaser|Bande-annonce de 3 à 5 min|Bann anons 3 a 5 min\n4K UHD quality|Qualité 4K UHD|Kalite 4K UHD\nLicensed emotional music|Musique émotionnelle sous licence|Mizik ki touche kè, ak lisans\nDigital + USB delivery|Livraison numérique et USB|Livrezon dijital ak USB\nFull Experience|Expérience complète|Eksperyans konplè\n15–20 min full wedding film|Film complet du mariage, 15 à 20 min|Fim konplè maryaj la, 15 a 20 min\n5 min highlight for social media|Temps forts de 5 min pour les réseaux|Pi bèl moman yo an 5 min pou rezo yo\nDrone aerial footage included|Images au drone incluses|Imaj drone ladan l\n4K cinematic grading|Étalonnage cinéma en 4K|Koulè sinema an 4K\n2 cameras on site|2 caméras sur place|2 kamera sou plas\nUSB + online streaming link|USB et lien de visionnage en ligne|USB ak lyen pou gade l sou entènèt\nRaw footage included|Images brutes incluses|Imaj brit yo ladan l\nLove Moment|Moment d'amour|Moman lanmou\n1 hour session|Séance d'une heure|Seyans 1 è\n1 outdoor location|1 lieu en extérieur|1 kote deyò\nOur Story|Notre histoire|Istwa nou\n2–3 hour session|Séance de 2 à 3 heures|Seyans 2 a 3 è\n2 locations of your choice|2 lieux de votre choix|2 kote ou chwazi\nOutfit change included|Changement de tenue inclus|Chanjman rad ladan l\nLove Story Film|Film Love Story|Fim Love Story\n4 hour session|Séance de 4 heures|Seyans 4 è\nMultiple locations|Plusieurs lieux|Plizyè kote\n2 min love story short film|Court film d'amour de 2 min|Ti fim lanmou 2 min\nDrone aerial shots|Prises de vue au drone|Foto drone\nPrinted 8×10 framed photo|Photo 8×10 imprimée et encadrée|Foto 8×10 enprime ak kad\nMultiple looks|Plusieurs tenues|Plizyè rad\nPrint files|Fichiers pour impression|Fichye pou enprime\nFamily/group|Famille ou groupe|Fanmi oswa gwoup\nStudio Photography|Photo en studio|Foto nan estidyo\nProfessional studio sessions in a controlled environment — perfect lighting, clean backgrounds, maximum impact.|Séances en studio : lumière maîtrisée, fond propre, photo qui marque.|Seyans nan estidyo : bon limyè, bèl fon, foto ki frape je.\nQuick Shot|Photo rapide|Foto rapid\n1 backdrop color|1 couleur de fond|1 koulè fon\nProfessional studio lighting|Éclairage studio professionnel|Limyè estidyo pwofesyonèl\n1 outfit|1 tenue|1 rad\nMultiple backdrops|Plusieurs fonds|Plizyè fon\nPrint-ready files|Fichiers prêts à imprimer|Fichye pare pou enprime\nStudio Session|Séance studio|Seyans estidyo\n2 backdrop colors|2 couleurs de fond|2 koulè fon\nAdvanced studio lighting setup|Éclairage studio avancé|Limyè estidyo avanse\n2 outfit changes|2 changements de tenue|2 chanjman rad\nHD + print-ready files|Fichiers HD prêts à imprimer|Fichye HD pare pou enprime\nFashion/editorial look|Style mode|Stil mòd\nCreative Studio|Studio créatif|Estidyo kreyatif\nMultiple backdrops & setups|Plusieurs fonds et décors|Plizyè fon ak dekò\nCinema color grading|Couleurs cinéma|Koulè sinema\n3 outfit changes|3 changements de tenue|3 chanjman rad\nFashion/editorial retouching|Retouche style mode|Retouch stil mòd\nHD + large print-ready files|Fichiers HD pour grands tirages|Fichye HD pou gwo enpresyon\nPrivate gallery + USB|Galerie privée et USB|Galri prive ak USB\nFull Studio Day|Journée studio complète|Jounen estidyo konplè\nUnlimited backdrops & setups|Fonds et décors illimités|Fon ak dekò san limit\nFull cinematic retouching|Retouche cinéma complète|Retouch sinema konplè\nUp to 5 people / group|Jusqu'à 5 personnes|Jiska 5 moun\nHD + print-ready files all formats|Fichiers HD, tous formats d'impression|Fichye HD, tout fòma enpresyon\n2 printed 8×10 photos|2 photos 8×10 imprimées|2 foto 8×10 enprime\nPremium gallery + USB delivery|Galerie premium et livraison USB|Galri premium ak livrezon USB\nSmall Event|Petit événement|Ti evènman\n2 hours of coverage|2 heures de couverture|2 è sou plas\nOnline gallery|Galerie en ligne|Galri sou entènèt\nCorporate Event|Événement d'entreprise|Evènman biznis\n4–6 hours of coverage|4 à 6 heures de couverture|4 a 6 è sou plas\nHighlight video reel (3 min)|Vidéo des temps forts (3 min)|Videyo pi bèl moman yo (3 min)\nSame-day preview images|Aperçu des photos le jour même|Kèk foto menm jou a\nPremium Gala|Gala premium|Gala premium\nFull day (8h) coverage|Couverture toute la journée (8 h)|Tout jounen an sou plas (8 è)\nFull event film (10–15 min)|Film complet de l'événement (10 à 15 min)|Fim konplè evènman an (10 a 15 min)\nDrone coverage included|Couverture au drone incluse|Drone ladan l\n2 photographers + 1 videographer|2 photographes et 1 vidéaste|2 fotograf ak 1 videyograf\nLivestream option available|Direct en ligne possible|Livestream posib\nBrand guidelines|Guide de marque|Gid mak\nColor system|Palette de couleurs|Palèt koulè\nFlyer / Poster|Flyer ou affiche|Flyer oswa afich\n1 flyer or poster design|1 design de flyer ou d'affiche|1 desen flyer oswa afich\n2 revision rounds|2 séries de corrections|2 seri koreksyon\nPrint-ready PDF + JPEG|PDF prêt à imprimer et JPEG|PDF pare pou enprime ak JPEG\nMarketing Pack|Pack marketing|Pak maketing\n5 flyers or posters|5 flyers ou affiches|5 flyer oswa afich\nConsistent brand design|Design cohérent avec la marque|Desen ki respekte mak la\nSocial media versions|Versions pour les réseaux sociaux|Vèsyon pou rezo sosyal\nBusiness Cards|Cartes de visite|Kat vizit\n2 business card designs|2 designs de carte de visite|2 desen kat vizit\nFront & back|Recto et verso|Devan ak dèyè\nPrint-ready 300 DPI|300 DPI, prêt à imprimer|300 DPI, pare pou enprime\nStandard & premium finishes|Finitions standard et premium|Fini estanda ak premium\nBrochure|Dépliant|Depliyan\nTrifold brochure design|Design de dépliant en 3 volets|Desen depliyan 3 pati\nBoth sides designed|Deux faces incluses|De bò yo ladan l\nContent placement guidance|Aide pour organiser le contenu|Èd pou òganize kontni a\nPrint-ready PDF|PDF prêt à imprimer|PDF pare pou enprime\n/ 50 cards|/ 50 cartes|/ 50 kat\n50 premium business cards|50 cartes de visite premium|50 kat vizit premium\nGlossy or matte finish|Finition brillante ou mate|Fini klere oswa mat\nStandard or rounded corners|Coins droits ou arrondis|Kwen dwat oswa won\nFlyer Printing|Impression de flyers|Enpresyon flyer\n/ 100 copies|/ 100 exemplaires|/ 100 kopi\n100 A5 or A4 flyers|100 flyers A5 ou A4|100 flyer A5 oswa A4\nFull color double-sided|Couleur, recto verso|An koulè, de bò\nCoated or uncoated paper|Papier couché ou non couché|Papye klere oswa senp\nBulk pricing available|Prix de gros possible|Pri an gwo posib\nRoll-up & Banners|Roll-up et bannières|Roll-up ak banyè\nper banner|par bannière|pa banyè\nRoll-up 80×200cm|Roll-up 80 × 200 cm|Roll-up 80 × 200 cm\nVinyl or fabric material|Vinyle ou tissu|Vinil oswa twal\nStand included|Support inclus|Sipò ladan l\nOutdoor UV-resistant inks|Encres résistantes au soleil|Lank ki reziste ak solèy\nPhoto Albums|Albums photo|Albòm foto\nper album|par album|pa albòm\n30×30cm hardcover album|Album rigide 30 × 30 cm|Albòm di 30 × 30 cm\n20 pages (40 sides)|20 pages (40 faces)|20 paj (40 fas)\nGlossy photo paper|Papier photo brillant|Papye foto klere\nCustom cover design|Couverture personnalisée|Kouvèti pèsonalize\nWedding or portrait style|Style mariage ou portrait|Stil maryaj oswa pòtrè\nAerial Shots|Vues aériennes|Foto anlè\n20 min flight time|20 min de vol|20 min vòl\n15 aerial photos|15 photos aériennes|15 foto anlè\n4K video clips (raw)|Clips vidéo 4K (bruts)|Klip videyo 4K (brit)\n1 location|1 lieu|1 kote\nEvent Drone|Drone événement|Drone evènman\n1 hour flight coverage|1 heure de vol|1 è vòl\n40 edited aerial photos|40 photos aériennes retouchées|40 foto anlè retouche\n3 min aerial highlight video|Vidéo aérienne de 3 min|Videyo anlè 3 min\nMultiple flight paths|Plusieurs trajectoires de vol|Plizyè wout vòl\n4K cinematic delivery|Livraison cinéma en 4K|Livrezon sinema an 4K\nFull Aerial Package|Forfait aérien complet|Pakèt anlè konplè\nHalf day drone coverage|Drone pendant une demi-journée|Drone pandan yon demi jounen\n100+ aerial photos edited|Plus de 100 photos aériennes retouchées|Plis pase 100 foto anlè retouche\nFull aerial film (5–8 min)|Film aérien complet (5 à 8 min)|Fim anlè konplè (5 a 8 min)\nVenue & landscape coverage|Lieu et paysage|Kote a ak peyizaj la\nTimelapse shots included|Timelapse inclus|Timelapse ladan l\nRaw + edited footage|Images brutes et montées|Imaj brit ak imaj monte\nContent Pack|Pack contenu|Pak kontni\n/ month|/ mois|/ mwa\n8 designed social posts|8 publications créées|8 piblikasyon\n2 story templates|2 modèles de story|2 modèl story\nBrand-consistent design|Design fidèle à la marque|Desen ki respekte mak la\nCaptions included|Textes inclus|Tèks yo ladan l\nInstagram + Facebook ready|Prêt pour Instagram et Facebook|Pare pou Instagram ak Facebook\nContent Creator|Créateur de contenu|Kreyatè kontni\n16 designed social posts|16 publications créées|16 piblikasyon\n4 Reels / Short videos|4 Reels ou vidéos courtes|4 Reels oswa ti videyo\nStory templates (10)|10 modèles de story|10 modèl story\nPhoto shooting (1 session)|1 séance photo|1 seyans foto\nAll platforms optimized|Adapté à chaque réseau|Adapte pou chak rezo\nFull Management|Gestion complète|Jesyon konplè\n30 posts per month|30 publications par mois|30 piblikasyon pa mwa\n8 Reels + short videos|8 Reels et vidéos courtes|8 Reels ak ti videyo\n2 photo/video sessions|2 séances photo ou vidéo|2 seyans foto oswa videyo\nCommunity management|Réponses à la communauté|Repons ak kominote a\nAnalytics reporting|Rapport de résultats|Rapò rezilta\nInfluencer-style editing|Montage style influenceur|Montaj stil enfliyansè\nHashtag & strategy included|Hashtags et stratégie inclus|Hashtag ak estrateji ladan l\n⭐ Best Value|Meilleur prix|Pi bon pri\nEngagement session (150 photos)|Séance fiançailles (150 photos)|Seyans fyansay (150 foto)\nFull wedding day photography (SILVER)|Photos du mariage (SILVER)|Foto maryaj la (SILVER)\nHighlight wedding video reel (5 min)|Vidéo des temps forts du mariage (5 min)|Videyo pi bèl moman maryaj la (5 min)\nPremium printed album|Album premium imprimé|Albòm premium enprime\n🔥 Most Popular|Le plus demandé|Sa yo plis mande\nComplete logo + brand identity|Logo et identité de marque|Logo ak idantite mak\nBusiness card design|Design de carte de visite|Desen kat vizit\nFlyer + Roll-up banner design|Design de flyer et de roll-up|Desen flyer ak roll-up\n10 social media templates|10 modèles pour les réseaux|10 modèl pou rezo sosyal\nBrand mockup presentation|Présentation de la marque en situation|Prezantasyon mak la an sitiyasyon\n💎 Best Experience|Expérience complète|Eksperyans konplè\nFull day event photography (400+ photos)|Photos toute la journée (plus de 400)|Foto tout jounen an (plis pase 400)\nFull event video film (10–15 min)|Film complet de l'événement (10 à 15 min)|Fim konplè evènman an (10 a 15 min)\nDrone aerial coverage (1 hour)|Drone (1 heure)|Drone (1 è)\nLivestream setup option|Direct en ligne possible|Livestream posib\nHighlight reel for social media|Vidéo courte pour les réseaux|Ti videyo pou rezo sosyal\nPrinted photo album|Album photo imprimé|Albòm foto enprime\n✨ Premium|Premium|Premium\n1 professional photo session (monthly)|1 séance photo par mois|1 seyans foto chak mwa\n4 Reels + short videos edited|4 Reels et vidéos courtes montés|4 Reels ak ti videyo monte\n12 social media posts designed|12 publications créées|12 piblikasyon\nStory templates (8)|8 modèles de story|8 modèl story\nCaptions + hashtag strategy|Textes et hashtags|Tèks ak hashtag\n💍 Wedding Special|Spécial mariage|Espesyal maryaj\nPhoto + Video + Drone — your perfect wedding day|Photo, vidéo et drone pour votre mariage|Foto, videyo ak drone pou maryaj ou\nFull day photography GOLD (350+ photos)|Photos GOLD, toute la journée (plus de 350)|Foto GOLD, tout jounen an (plis pase 350)\nCinematic wedding film (15–20 min)|Film du mariage (15 à 20 min)|Fim maryaj la (15 a 20 min)\nDrone aerial coverage|Couverture au drone|Drone\nPriority delivery (3–5 days)|Livraison prioritaire (3 à 5 jours)|Livrezon priyorite (3 a 5 jou)\n🚀 Startup Pack|Pack lancement|Pak lansman\nEverything a new business needs to launch|Tout pour lancer une entreprise|Tout sa yon nouvo biznis bezwen pou l lanse\nLogo + brand identity system|Logo et identité de marque|Logo ak idantite mak\n5 flyers / posters designed|5 flyers ou affiches|5 flyer oswa afich\nBusiness card design + printing (100)|100 cartes de visite, design et impression|100 kat vizit, desen ak enpresyon\nRoll-up banner design|Design de roll-up|Desen roll-up\n1 month social media pack (12 posts)|1 mois de réseaux sociaux (12 publications)|1 mwa rezo sosyal (12 piblikasyon)\nBy distance|Selon la distance|Selon distans\nCreative Director · Photographer · Multimedia Strategist|Directeur créatif, photographe et vidéaste|Direktè kreyatif, fotograf ak videyograf\nPhone & WhatsApp|Téléphone et WhatsApp|Telefòn ak WhatsApp\nPhone / WhatsApp|Téléphone / WhatsApp|Telefòn / WhatsApp\nBranding & Logo Design|Logo et identité de marque|Logo ak idantite mak\nPhotography — Wedding|Photo de mariage|Foto maryaj\nPhotography — Portrait|Portrait|Pòtrè\nPhotography — Studio|Photo en studio|Foto nan estidyo\nPhotography — Event|Photo d'événement|Foto evènman\nFlyers & Marketing Design|Flyers et marketing|Flyer ak maketing\nVisit Card|Carte de visite|Kat vizit\nWedding Card|Carte d'invitation|Kat envitasyon\nVideo Coverage|Vidéo|Videyo\nPrinting Services|Impression|Enpresyon\nPackaging Design|Design d'emballage|Desen anbalaj\nIT & Network Services|Informatique et réseaux|Enfòmatik ak rezo\nWedding|Mariage|Maryaj\nEngagement|Fiançailles|Fyansay\nBaptême|Baptême|Batèm\nPortrait|Portrait|Pòtrè\nEvent|Événement|Evènman\nVideo|Vidéo|Videyo\nFlyer|Flyer|Flyer\nPrint|Impression|Enpresyon\nFrom $15|Dès $15|Apati $15\nFull Day (+$200)|Journée (+$200)|Tout jounen (+$200)\nTime|Heure|Lè\nGuests|Invités|Envite\nEmail|Email|Imèl\nEmail *|Email *|Imèl *\nNone|Aucune|Okenn\nDate|Date|Dat\nOpen WhatsApp|Ouvrir WhatsApp|Louvri WhatsApp\nLogo & Identity|Logo et identité|Logo ak idantite\nTrifold|Dépliant|Depliyan\nYour first name|Votre prénom|Prenon w\nYour last name|Votre nom|Siyati w\nTell us about your project, your budget and deadline...|Parlez-nous de votre projet, de votre budget et de vos délais...|Pale nou de pwojè w, bidjè w ak dat ou...\nFirst and Last Name|Prénom et nom|Prenon ak siyati\nEvent address|Adresse de l'événement|Adrès evènman an\nApprox. 150|Environ 150|Anviwon 150\ne.g. $300–$500|ex. : $300 à $500|egz. : $300 a $500\nyour@email.com|vous@email.com|ou@email.com\nLogo · Palette de couleurs · Typographie · Brand Guidelines|Logo, couleurs, typographie, guide de marque|Logo, koulè, tipografi, gid mak\nColor grading · Retouche skin · Correction lumière · Export premium|Couleurs, peau et lumière retouchées|Koulè, po ak limyè retouche\nCOMBO WEDDING ULTIMATE|COMBO WEDDING ULTIMATE|COMBO WEDDING ULTIMATE".split('\n').forEach(function(r){r=r.split('|');TX.fr[r[0]]=r[1];TX.ht[r[0]]=r[2];});
+var TXR=[
+ [/^(\d+)([–-])(\d+) days$/,'$1 à $3 jours','$1 a $3 jou'],[/^(\d+)[–-](\d+)h$/,'$1 à $2 h','$1 a $2 è'],[/^48h$/,'48 h','48 è'],
+ [/^(\d+)\+ digital photos \(retouched\)$/,'Plus de $1 photos numériques retouchées','Plis pase $1 foto dijital retouche'],[/^(\d+) digital photos \(retouched\)$/,'$1 photos numériques retouchées','$1 foto dijital retouche'],
+ [/^(\d+)\+ edited digital photos$/,'Plus de $1 photos numériques retouchées','Plis pase $1 foto dijital retouche'],[/^(\d+) edited digital photos$/,'$1 photos numériques retouchées','$1 foto dijital retouche'],
+ [/^(\d+) premium retouched photos$/,'$1 photos avec retouche premium','$1 foto ak retouch premium'],[/^(\d+) printed (.+) photos$/,'$1 photos $2 imprimées','$1 foto $2 enprime'],
+ [/^(\d+) photos (\S+) \+ (\d+) photos (\S+)$/,'$1 photos $2 et $3 photos $4','$1 foto $2 ak $3 foto $4'],
+ [/^Delivery in (\d+)[–-](\d+) days$/,'Livraison en $1 à $2 jours','Livrezon nan $1 a $2 jou'],[/^Delivery in (\d+) days$/,'Livraison en $1 jours','Livrezon nan $1 jou'],[/^Delivery in (\d+)[–-](\d+)h$/,'Livraison en $1 à $2 h','Livrezon nan $1 a $2 è'],[/^Delivery in (\d+)h$/,'Livraison en $1 h','Livrezon nan $1 è'],
+ [/^Design service \+(\$\d+)$/,'Design en supplément : $1','Desen anplis : $1'],[/^Save (\$\d+)(\/mo)? — (\d+)% OFF$/,'Économisez $1 ($3 %)','Ekonomize $1 ($3 %)']];
+function tx(s,l){if(TX[l]&&TX[l][s])return TX[l][s];if(l==='en')return s;if(TX[l][s])return TX[l][s];for(var i=0;i<TXR.length;i++)if(TXR[i][0].test(s))return s.replace(TXR[i][0],TXR[i][l==='fr'?1:2]);return s;}
+function applyTX(l){
+  var w=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT),n;
+  while(n=w.nextNode()){var p=n.parentElement;if(!p||p.closest('script,style,[data-i]'))continue;
+    if(n._o===undefined)n._o=n.nodeValue;var k=n._o.replace(/\s+/g,' ').trim();if(!k)continue;var r=tx(k,l);if(r!==k||n.nodeValue!==n._o)n.nodeValue=n._o.replace(/\S[\s\S]*\S|\S/,function(){return r;});}
+  document.querySelectorAll('[placeholder]').forEach(function(e){if(e._p===undefined)e._p=e.placeholder;e.placeholder=tx(e._p,l);});
+}
+var _al=applyLang;applyLang=function(l){_al(l);applyTX(l);document.querySelectorAll('.combo-cta').forEach(function(b){b.textContent=(T[l]||T.en).bookBtn;});};
+var PICK=[['photo/Wedding_(11)','b'],['photo/Studio_(69)','t'],['photo/Couple_(21)','t'],['photo/Portrait_(6)',''],['graphic/Flyer_(27)',''],['photo/Wedding_(17)','t'],['photo/Event_(1)','w'],['photo/Studio_(51)','t'],['photo/Studio_(6)',''],['graphic/Logo_(27)',''],['photo/Studio_(70)',''],['photo/Wedding_(5)','']];
+lbSets.pick=PICK.map(function(p){return {src:'images/images/'+p[0]+'.jpg',title:'Rooby Design'};});
+(function(){var g=document.getElementById('pick');PICK.forEach(function(p,i){var b=document.createElement('button');b.className=p[1];b.setAttribute('aria-label','Photo '+(i+1));b.onclick=function(){openLB(i,'pick');};
+  var m=document.createElement('img');m.loading='lazy';m.alt='Rooby Design';m.src=p[1]==='b'?'images/home/galerie-1.webp':'images/th/'+p[0].split('/')[1]+'.webp';b.appendChild(m);g.appendChild(b);});})();
+var _sw=swTab;swTab=function(id,s){document.getElementById('fullGal').classList.add('on');_sw(id,s);};
+// forfaits : trois visibles, le reste sur demande
+document.querySelectorAll('.price-cat').forEach(function(c){
+  var k=[].slice.call(c.querySelectorAll('.price-card,.combo-card')),h=c.id==='pcat-wedding-photo'?[1,4]:k.map(function(_,i){return i;}).slice(3);
+  var cw=c.querySelector('.compare-wrap');h.forEach(function(i){k[i].classList.add('xtra');});if(cw)cw.classList.add('xtra');
+  if(h.length){var b=document.createElement('button');b.className='all-b';b.setAttribute('data-i','allP');b.onclick=function(){c.classList.add('all');};c.appendChild(b);}
+  k.forEach(function(card){var b=card.querySelector('.price-btn,.combo-cta');b.removeAttribute('onclick');b.onclick=function(){
+    var t=card.querySelector('.price-tier'),a=card.querySelector('.amount,.combo-price-new').textContent.replace(/[^\d]/g,'');
+    openPkg((t?c.querySelector('.price-cat-title').textContent+' '+t.textContent:card.querySelector('.combo-title').textContent)+' – $'+a,+a);};});
+});
+// un forfait choisi garde son nom et son prix dans la réservation
+function openPkg(n,p){openResModal();document.getElementById('resModal').classList.add('pkg');document.querySelectorAll('.res-svc-btn').forEach(function(b){b.classList.remove('on','active','sel');});
+  resState.svc=n;resState.svcPrice=p;resState.durExtra=0;resState.dur=0;document.getElementById('resSvcTitle').textContent=n;resGo(2);}
+var _srs=selectResSvc;selectResSvc=function(b,s,p){document.getElementById('resModal').classList.remove('pkg');if(!resState.dur)resState.dur=2;_srs(b,s,p);};
+var _rn=resNext;resNext=function(s){_rn(s);if(s===3&&document.getElementById('resModal').classList.contains('pkg'))document.getElementById('sumDur').textContent=(T[currentLang]||T.en).pkgD;};
+
+Object.assign(T.en,{h1s:'Photo, video and design in Pétion-Ville',h1d:'Weddings, portraits, events and the image of your business.',ok1:'Reply within 24 h',ok2:'Portraits in 48 h',ok3:'Anywhere in Haiti',hpT:'Our services',hpB:'Ask on WhatsApp',hp1:'from 60 photos',hp2:'3 to 20 minute film',hp3:'parties, galas, companies',hp4:'solo or family'});
+Object.assign(T.fr,{h1s:'Photo, vidéo et design à Pétion-Ville',h1d:"Mariages, portraits, événements et l'image de votre entreprise.",ok1:'Réponse en 24 h',ok2:'Portraits en 48 h',ok3:'Partout en Haïti',hpT:'Nos services',hpB:'Écrire sur WhatsApp',hp1:'dès 60 photos',hp2:'film de 3 à 20 minutes',hp3:'fêtes, galas, entreprises',hp4:'seul ou en famille'});
+Object.assign(T.ht,{h1s:'Foto, videyo ak design nan Pétion-Ville',h1d:'Maryaj, pòtrè, evènman ak imaj biznis ou.',ok1:'Repons nan 24 è',ok2:'Pòtrè nan 48 è',ok3:'Tout kote ann Ayiti',hpT:'Sèvis nou yo',hpB:'Ekri nou sou WhatsApp',hp1:'apati 60 foto',hp2:'fim 3 a 20 minit',hp3:'fèt, gala, biznis',hp4:'pou kont ou oswa an fanmi'});
+var hxI=0,hxT=null,hxG=['#6b480f','#6a4a22','#4a1016','#1c2352'];
+(function(){var d=document.getElementById('hxD');[0,1,2,3].forEach(function(i){var b=document.createElement('button');b.className='dt'+(i?'':' on');b.setAttribute('aria-label','Photo '+(i+1));b.innerHTML='<i></i>';b.onclick=function(){hxGo(i-hxI);};d.appendChild(b);});
+ var h=document.getElementById('hero'),x=null;h.addEventListener('touchstart',function(e){x=e.touches[0].clientX;},{passive:true});h.addEventListener('touchend',function(e){var v=e.changedTouches[0].clientX-x;if(Math.abs(v)>45)hxGo(v<0?1:-1);},{passive:true});hxGo(0);})();
+function hxGo(n){var p=document.querySelectorAll('#hxS picture'),d=document.querySelectorAll('#hxD .dt');hxI=(hxI+n+p.length)%p.length;
+ p.forEach(function(e,i){e.classList.toggle('on',i===hxI);});d.forEach(function(e,i){e.classList.toggle('on',i===hxI);});document.getElementById('hero').style.setProperty('--g1',hxG[hxI]);
+ clearTimeout(hxT);if(!matchMedia('(prefers-reduced-motion: reduce)').matches)hxT=setTimeout(function(){hxGo(1);},6500);}
+TX.en={'Logo · Palette de couleurs · Typographie · Brand Guidelines':'Logo, colors, typography, brand guide','Color grading · Retouche skin · Correction lumière · Export premium':'Color, skin and light retouching'};
+var _orm=openResModal;openResModal=function(){document.getElementById('resModal').classList.remove('pkg');if(!resState.dur){resState.dur=2;resState.svc='';resState.svcPrice=0;}document.getElementById('resSvcTitle').textContent='';if(resState.step>1)resGo(1);_orm();};
+
+Object.assign(T.en,{expLabel:'My path',certLabel:'Certifications',cvS:'What I do',cvY1:'Since 2018',cvY2:'Since 2019',cv1:'Founder and creative director',professorRole:'Teacher, graphic design and networks',professorOrg:'Technical institute',mmRole:'Multimedia manager',mmOrg:'Media organization',k1:'Photography',k2:'Video and editing',k3:'Graphic design',k4:'Social media',k5:'Cisco networks'});
+Object.assign(T.fr,{expLabel:'Mon parcours',certLabel:'Certifications',cvS:'Ce que je fais',cvY1:'Depuis 2018',cvY2:'Depuis 2019',cv1:'Fondateur et directeur créatif',professorRole:'Professeur, design graphique et réseaux',professorOrg:'Institut technique',mmRole:'Gestionnaire multimédia',mmOrg:'Organisation média',k1:'Photographie',k2:'Vidéo et montage',k3:'Design graphique',k4:'Réseaux sociaux',k5:'Réseaux Cisco'});
+Object.assign(T.ht,{expLabel:'Chemen mwen',certLabel:'Sètifika',cvS:'Sa m konn fè',cvY1:'Depi 2018',cvY2:'Depi 2019',cv1:'Fondatè ak direktè kreyatif',professorRole:'Pwofesè, desen grafik ak rezo',professorOrg:'Enstiti teknik',mmRole:'Jesyonè miltimedya',mmOrg:'Òganizasyon medya',k1:'Fotografi',k2:'Videyo ak montaj',k3:'Desen grafik',k4:'Rezo sosyal',k5:'Rezo Cisco'});
+Object.assign(T.en,{cvY4:'Today',cv4:'Co-founder',cc1:'exam passed, 2026',professorRole:'IT and networking teacher'});
+Object.assign(T.fr,{cvY4:'Aujourd\'hui',cv4:'Cofondateur',cc1:'examen réussi, 2026',professorRole:'Professeur en informatique et réseaux'});
+Object.assign(T.ht,{cvY4:'Jodi a',cv4:'Ko-fondatè',cc1:'egzamen pase, 2026',professorRole:'Pwofesè enfòmatik ak rezo'});
+Object.assign(T.en,{cvY2:'Since 2020',cvY3:'Since 2023'});
+Object.assign(T.fr,{cvY2:'Depuis 2020',cvY3:'Depuis 2023'});
+Object.assign(T.ht,{cvY2:'Depi 2020',cvY3:'Depi 2023'});
+Object.assign(T.en,{cv5:'Multimedia director',mmRole:'Media manager',mmOrg:'Agape Church'});
+Object.assign(T.fr,{cv5:'Directeur multimédia',mmRole:'Gestionnaire média',mmOrg:'Église Agape'});
+Object.assign(T.ht,{cv5:'Direktè miltimedya',mmRole:'Jesyonè medya',mmOrg:'Legliz Agape'});
 document.addEventListener('DOMContentLoaded',function(){
   // Set today min date for booking
   var dateInp=document.getElementById('r-date');
