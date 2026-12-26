@@ -1059,7 +1059,7 @@ body.light nav{--light:#fff;--l3:#d8ccb6;color:#fff}
  .band-l .pricing-grid,.band-l .combos-grid{align-items:flex-start}
  footer,.contact-grid,.ft-top,.ft-bot{max-width:100%}
 }
-@media(min-width:1181px){.hx-sl picture:nth-child(2){left:28%}}
+@media(min-width:1181px){.hx-sl picture.dz,.hx-sl picture.ev{left:28%}}
 @media(min-width:1181px){.hx h1{max-width:5.3em}}
 .nav-logo img,nav.sm .nav-logo img{height:42px;width:auto}.ft-brand img{height:64px!important;width:auto;max-width:none}
 @media(max-width:768px){.nav-logo img,nav.sm .nav-logo img{height:34px}}
@@ -1096,6 +1096,8 @@ body.light nav{--light:#fff;--l3:#d8ccb6;color:#fff}
 @media(max-width:1180px){.cv{grid-template-columns:1fr 1fr}.cv-x{grid-column:1/-1}}
 @media(max-width:768px){.cv{grid-template-columns:1fr}.cv-x ol{grid-template-columns:1fr;gap:0}}
 .cv-g .cv-b2{font-size:34px;line-height:1.05}
+.hx-sl .ev img{object-position:50% 30%}.pick .w img{object-position:50% 30%}
+nav{background:rgba(14,10,5,.74)}nav.sm{background:rgba(14,10,5,.9)}.nav-links>li>a,.nav-links>li>button:not(.nav-book-btn),.nav-lang .lb:not(.on){color:#e9dfcc}
 </style>
 <link rel="preload" as="font" type="font/woff2" href="fonts/bebas-neue.woff2" crossorigin>
 </head>
@@ -1188,7 +1190,7 @@ body.light nav{--light:#fff;--l3:#d8ccb6;color:#fff}
 
 <!-- ═══════ ACCUEIL ═══════ -->
 <section class="hx" id="hero" aria-roledescription="carousel">
-  <div class="hx-sl" id="hxS"><picture class="on"><source media="(max-width:768px)" srcset="images/home/accueil-1-m.webp"><img src="images/home/accueil-1.webp" alt="Mariés photographiés par Rooby Design" fetchpriority="high" width="1400" height="2100"></picture><picture><source media="(max-width:768px)" srcset="images/home/accueil-2-m.webp"><img src="images/home/accueil-2.webp" alt="Danseurs en studio, photo Rooby Design" loading="lazy" width="1400" height="2100"></picture><picture><source media="(max-width:768px)" srcset="images/home/accueil-3-m.webp"><img src="images/home/accueil-3.webp" alt="Portrait en studio, photo Rooby Design" loading="lazy" width="1400" height="2100"></picture></div>
+  <div class="hx-sl" id="hxS"><picture class="on"><source media="(max-width:768px)" srcset="images/home/accueil-1-m.webp"><img src="images/home/accueil-1.webp" alt="Mariés photographiés par Rooby Design" fetchpriority="high" width="1400" height="2100"></picture><picture class="ev"><source media="(max-width:768px)" srcset="images/home/accueil-4-m.webp"><img src="images/home/accueil-4.webp" alt="Diplômés du Canado Technique, photo Rooby Design" loading="lazy" width="1800" height="1200"></picture><picture class="dz"><source media="(max-width:768px)" srcset="images/home/accueil-2-m.webp"><img src="images/home/accueil-2.webp" alt="Danseurs en studio, photo Rooby Design" loading="lazy" width="1400" height="2100"></picture><picture><source media="(max-width:768px)" srcset="images/home/accueil-3-m.webp"><img src="images/home/accueil-3.webp" alt="Portrait en studio, photo Rooby Design" loading="lazy" width="1400" height="2100"></picture></div>
   <div class="hx-in">
     <div class="hx-c">
       <span class="hx-k" data-i="h1s"></span>
@@ -3434,6 +3436,7 @@ var gData={
     {src:'images/images/graphic/VisitCard_(7).jpg',cat:'visitcard',title:'Visit Card 07'}
   ],
   photo:[
+    {src:'images/images/photo/Event_(1).jpg',cat:'event',title:'Graduation Canado Technique'},
     /* ── WEDDING ── */
     {src:'images/images/photo/Wedding_(14).jpg',cat:'wedding',title:'Wedding 14'},
     {src:'images/images/photo/Wedding_(15).jpg',cat:'wedding',title:'Wedding 15'},
@@ -3961,7 +3964,7 @@ function applyTX(l){
   document.querySelectorAll('[placeholder]').forEach(function(e){if(e._p===undefined)e._p=e.placeholder;e.placeholder=tx(e._p,l);});
 }
 var _al=applyLang;applyLang=function(l){_al(l);applyTX(l);document.querySelectorAll('.combo-cta').forEach(function(b){b.textContent=(T[l]||T.en).bookBtn;});};
-var PICK=[['photo/Wedding_(11)','b'],['photo/Studio_(69)','t'],['photo/Couple_(21)','t'],['photo/Portrait_(6)',''],['graphic/Flyer_(27)',''],['photo/Wedding_(17)','t'],['photo/Couple_(36)','w'],['photo/Studio_(51)','t'],['photo/Studio_(6)',''],['graphic/Logo_(27)',''],['photo/Studio_(70)',''],['photo/Wedding_(5)','']];
+var PICK=[['photo/Wedding_(11)','b'],['photo/Studio_(69)','t'],['photo/Couple_(21)','t'],['photo/Portrait_(6)',''],['graphic/Flyer_(27)',''],['photo/Wedding_(17)','t'],['photo/Event_(1)','w'],['photo/Studio_(51)','t'],['photo/Studio_(6)',''],['graphic/Logo_(27)',''],['photo/Studio_(70)',''],['photo/Wedding_(5)','']];
 lbSets.pick=PICK.map(function(p){return {src:'images/images/'+p[0]+'.jpg',title:'Rooby Design'};});
 (function(){var g=document.getElementById('pick');PICK.forEach(function(p,i){var b=document.createElement('button');b.className=p[1];b.setAttribute('aria-label','Photo '+(i+1));b.onclick=function(){openLB(i,'pick');};
   var m=document.createElement('img');m.loading='lazy';m.alt='Rooby Design';m.src=p[1]==='b'?'images/home/galerie-1.webp':'images/th/'+p[0].split('/')[1]+'.webp';b.appendChild(m);g.appendChild(b);});})();
@@ -3984,8 +3987,8 @@ var _rn=resNext;resNext=function(s){_rn(s);if(s===3&&document.getElementById('re
 Object.assign(T.en,{h1s:'Photo, video and design in Pétion-Ville',h1d:'Weddings, portraits, events and the image of your business.',ok1:'Reply within 24 h',ok2:'Portraits in 48 h',ok3:'Anywhere in Haiti',hpT:'Our services',hpB:'Ask on WhatsApp',hp1:'from 60 photos',hp2:'3 to 20 minute film',hp3:'parties, galas, companies',hp4:'solo or family'});
 Object.assign(T.fr,{h1s:'Photo, vidéo et design à Pétion-Ville',h1d:"Mariages, portraits, événements et l'image de votre entreprise.",ok1:'Réponse en 24 h',ok2:'Portraits en 48 h',ok3:'Partout en Haïti',hpT:'Nos services',hpB:'Écrire sur WhatsApp',hp1:'dès 60 photos',hp2:'film de 3 à 20 minutes',hp3:'fêtes, galas, entreprises',hp4:'seul ou en famille'});
 Object.assign(T.ht,{h1s:'Foto, videyo ak design nan Pétion-Ville',h1d:'Maryaj, pòtrè, evènman ak imaj biznis ou.',ok1:'Repons nan 24 è',ok2:'Pòtrè nan 48 è',ok3:'Tout kote ann Ayiti',hpT:'Sèvis nou yo',hpB:'Ekri nou sou WhatsApp',hp1:'apati 60 foto',hp2:'fim 3 a 20 minit',hp3:'fèt, gala, biznis',hp4:'pou kont ou oswa an fanmi'});
-var hxI=0,hxT=null,hxG=['#6b480f','#4a1016','#1c2352'];
-(function(){var d=document.getElementById('hxD');[0,1,2].forEach(function(i){var b=document.createElement('button');b.className='dt'+(i?'':' on');b.setAttribute('aria-label','Photo '+(i+1));b.innerHTML='<i></i>';b.onclick=function(){hxGo(i-hxI);};d.appendChild(b);});
+var hxI=0,hxT=null,hxG=['#6b480f','#6a4a22','#4a1016','#1c2352'];
+(function(){var d=document.getElementById('hxD');[0,1,2,3].forEach(function(i){var b=document.createElement('button');b.className='dt'+(i?'':' on');b.setAttribute('aria-label','Photo '+(i+1));b.innerHTML='<i></i>';b.onclick=function(){hxGo(i-hxI);};d.appendChild(b);});
  var h=document.getElementById('hero'),x=null;h.addEventListener('touchstart',function(e){x=e.touches[0].clientX;},{passive:true});h.addEventListener('touchend',function(e){var v=e.changedTouches[0].clientX-x;if(Math.abs(v)>45)hxGo(v<0?1:-1);},{passive:true});hxGo(0);})();
 function hxGo(n){var p=document.querySelectorAll('#hxS picture'),d=document.querySelectorAll('#hxD .dt');hxI=(hxI+n+p.length)%p.length;
  p.forEach(function(e,i){e.classList.toggle('on',i===hxI);});d.forEach(function(e,i){e.classList.toggle('on',i===hxI);});document.getElementById('hero').style.setProperty('--g1',hxG[hxI]);
