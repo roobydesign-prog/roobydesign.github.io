@@ -3967,13 +3967,7 @@ function closeWaTooltip(){
   var tooltip=document.getElementById('waTooltip');
   if(tooltip){tooltip.classList.remove('show');waTooltipOpen=false;}
 }
-// Auto-show tooltip after 6s if page scrolled 40%
-setTimeout(function(){
-  if(!waTooltipOpen && window.scrollY > document.body.scrollHeight*0.3){
-    var tooltip=document.getElementById('waTooltip');
-    if(tooltip){tooltip.classList.add('show');waTooltipOpen=true;waTooltipTimer=setTimeout(closeWaTooltip,7000);}
-  }
-},6000);
+// La fenêtre s'ouvre seulement au clic du client
 
 // ══════════════════════════════════════════════════════════
 // BADGE : délai de réponse (texte dans le dictionnaire, clé trust24)
