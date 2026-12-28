@@ -85,15 +85,6 @@ button{font-family:'Outfit',sans-serif}
 
 
 /* ═══════════════════════════════════════════
-   CURSOR
-═══════════════════════════════════════════ */
-#cur{position:fixed;width:8px;height:8px;background:var(--gold);border-radius:50%;pointer-events:none;z-index:8999;transform:translate(-50%,-50%);transition:width .15s,height .15s;mix-blend-mode:difference}
-#cur-r{position:fixed;width:32px;height:32px;border:1px solid rgba(201,168,76,.5);border-radius:50%;pointer-events:none;z-index:9998;transform:translate(-50%,-50%);transition:width .2s,height .2s,border-color .2s}
-#cur-r.big{width:52px;height:52px;border-color:var(--gold)}
-@media(hover:hover) and (pointer:fine){body,a,button,label,input,select,textarea,[onclick]{cursor:none}}
-@media(hover:none),(pointer:coarse){#cur,#cur-r{display:none}}
-
-/* ═══════════════════════════════════════════
    PROGRESS
 ═══════════════════════════════════════════ */
 #prog{position:fixed;top:0;left:0;height:2px;background:linear-gradient(90deg,var(--gold),var(--gold-l));z-index:9999;width:0;transition:width .08s}
@@ -1201,13 +1192,103 @@ nav{background:rgba(14,10,5,.74)}nav.sm{background:rgba(14,10,5,.9)}.nav-links>l
 .band-l .price-card,.band-l .combo-card{color:#1a130a}.band-l .price-card.featured{color:#1c1204}
 #pcat-combos::before{background-position:50% 42%}.band-l .combos-grid{margin-top:0;margin-bottom:26px}
 @media(min-width:769px){.cv-x b{font-size:clamp(19px,1.9vw,30px);white-space:nowrap}}
+/* ═══ DÉCEMBRE 2026 : présentation ═══ */
+.me{background:#0d0905;color:#fff;overflow:hidden;position:relative}
+.me::before{content:'';position:absolute;inset:0;background:radial-gradient(46% 720px at 74% 330px,rgba(214,160,58,.34),transparent 72%)}
+.me-t{position:relative;max-width:1480px;margin:0 auto;padding:clamp(56px,6vw,100px) var(--pad) 0;display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(20px,4vw,70px);align-items:center}
+.me h2{font:400 clamp(64px,8.6vw,146px)/.86 'Bebas Neue',sans-serif}
+.me h2 .hw{display:block;font-size:1.22em;line-height:1.02;color:#f0c860;margin:.02em 0 .1em;padding:0;transform-origin:left;width:max-content}
+.me-c p{font-size:clamp(17px,1.35vw,20px);line-height:1.55;max-width:44ch;color:#e4dac7}
+.me-c .me-r{font-size:clamp(20px,1.9vw,28px);line-height:1.25;font-weight:600;color:#fff;margin-bottom:14px;max-width:24em}
+.me-a{display:flex;flex-wrap:wrap;gap:12px;margin:28px 0 8px}
+.me-w{border:1px solid rgba(255,255,255,.4);border-radius:12px;padding:16px 26px;font-size:14px;font-weight:600}.me-w:hover{background:#fff;color:#170f04}
+.me .ab-f{margin:28px 0 0;gap:14px 44px}.me .ab-f b{color:#f0c860}.me .ab-f span{color:#d8ccb6}
+.me-i{position:relative;align-self:end;isolation:isolate;max-width:600px;width:100%;margin:0 auto}
+.me-g{position:absolute;z-index:-1;inset:7% 5% 0;border-radius:300px 300px 0 0;overflow:hidden;background:radial-gradient(90% 62% at 40% 26%,#ffe7a6,#e3b34a 46%,#a26f1a 100%)}
+.me-g::after{content:'';position:absolute;inset:3% -34% 10% -4%;background:url(images/brand/rd-symbole.webp) center/contain no-repeat;opacity:.2}
+.me-i img{display:block;width:100%;height:auto;aspect-ratio:900/1180;object-fit:cover;object-position:50% 0}
+.me-i,.me-g{-webkit-mask-image:linear-gradient(#000 80%,transparent 99%);mask-image:linear-gradient(#000 80%,transparent 99%)}
+.me-g{-webkit-mask-image:none;mask-image:none}
+.me-b{position:relative;max-width:1480px;margin:0 auto;padding:clamp(30px,3.4vw,56px) var(--pad) clamp(56px,6vw,100px)}
+.me-h{font:400 clamp(34px,3.4vw,54px)/1 'Bebas Neue',sans-serif;margin:0 0 24px}
+.me-s{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(20px,3.4vw,56px)}
+.me-s h4{font-size:17px;font-weight:600;color:#f0c860;padding-bottom:12px;border-bottom:2px solid #c9a24a}
+.me-s ul{list-style:none}.me-s li{font-size:clamp(18px,1.5vw,22px);line-height:1.3;padding:13px 0;border-bottom:1px solid rgba(255,255,255,.12)}
+.me-o{margin:24px 0 clamp(46px,5vw,80px);font-size:16px;line-height:1.6;color:#cfc3ae}.me-o b{color:#fff;font-weight:600}
+.me .cv-x ol{margin-bottom:clamp(40px,4.4vw,70px)}
+.me-f{display:grid;grid-template-columns:1fr 1.1fr;gap:clamp(24px,4vw,64px);align-items:center;margin-bottom:34px}
+.me .cv-g{padding:clamp(24px,2.6vw,40px)}.me .cv-g h3{font-size:16px;font-weight:600;margin-bottom:26px}
+.me-d h3{font-size:16px;font-weight:600;color:#f0c860;margin-bottom:8px}.me-d ul{list-style:none}
+.me-d li{display:grid;grid-template-columns:96px 1fr;gap:12px;padding:9px 0;font-size:16px;line-height:1.4;border-bottom:1px solid rgba(255,255,255,.1)}.me-d b{font-weight:600;color:#cfc3ae}
+.me .soc-link{color:#fff;border-color:rgba(255,255,255,.3);font-size:15px;font-weight:600}.me .soc-link:hover{background:#f0c860;color:#170f04}
+@media(max-width:1180px){.me-f{grid-template-columns:1fr}}
+@media(max-width:768px){
+ .me-t{grid-template-columns:1fr;padding-top:52px;gap:0}.me-i{order:-1;max-width:430px}.me-c{margin-top:-58px;position:relative;z-index:2}
+ .me::before{background:radial-gradient(90% 460px at 50% 260px,rgba(214,160,58,.32),transparent 74%)}
+ .me h2{font-size:clamp(62px,19vw,92px)}.me h2 .hw{font-size:1.15em}
+ .me .ab-f{grid-template-columns:.9fr 1.05fr 1.05fr}.me-s{grid-template-columns:1fr;gap:28px}.me .cv-x{grid-column:auto}
+}
+.me-c .me-r{text-wrap:balance}
+@media(min-width:1181px){.me-f{grid-template-columns:1.12fr 1fr}.me .ct{--c:52px;flex-wrap:nowrap;gap:clamp(12px,1.5vw,28px)}.me .cv-g{padding:34px clamp(22px,2vw,36px)}}
+.price-extras-grid{align-items:start}details.price-extras .price-extras-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr))}.res-opt-grid{align-items:start}
+/* autres services */
+.ot{background:#f4ecdc;color:#1a130a;padding-top:0!important}.ot .lede{color:#4f4434}
+.ot-g{display:grid;grid-template-columns:repeat(3,1fr);border-top:2px solid #1a130a}
+.ot article{display:flex;flex-direction:column;align-items:flex-start;padding:28px clamp(18px,2vw,34px) 30px;border-bottom:1px solid rgba(60,40,0,.22);border-left:1px solid rgba(60,40,0,.22)}
+.ot article:nth-child(3n+1){border-left:0;padding-left:0}.ot h3{font:400 clamp(30px,2.5vw,40px)/1 'Bebas Neue',sans-serif;margin-bottom:10px;text-wrap:balance}
+.ot article>p{font-size:17px;line-height:1.5;color:#3f3527;flex:1}.ot-b{font-size:15px;font-weight:600;border-radius:12px;background:#1a130a;color:#ffe2a1;padding:13px 22px}.ot-b:hover{background:#7d5a10;color:#fff}
+@media(max-width:1000px){.ot-g{grid-template-columns:1fr 1fr}.ot article,.ot article:nth-child(3n+1){border-left:0;padding-left:0;padding-right:24px}}
+@media(max-width:640px){.ot-g{grid-template-columns:1fr}.ot article{padding:22px 0!important}}
+/* « + » d'explication */
+.inf{width:100%;margin:4px 0 18px;border-top:1px solid var(--line-2)}
+.inf summary{list-style:none;display:flex;align-items:center;gap:10px;min-height:46px;font-size:15px;font-weight:600;cursor:pointer}
+.inf summary::-webkit-details-marker{display:none}
+.inf summary::before,.qm{content:'+';flex:none;width:24px;height:24px;border-radius:50%;border:1.5px solid currentColor;display:grid;place-items:center;font:600 17px/1 'Outfit',sans-serif}
+.inf[open] summary::before{content:'–'}
+.inf p{font-size:15px;line-height:1.55;padding:2px 0 8px}.ot .inf{margin-top:16px;border-color:rgba(60,40,0,.2)}
+.price-extra-item{flex-wrap:wrap;gap:4px 10px}.price-extra-cost,.res-opt-price{margin-left:auto}
+.qm{background:none;color:var(--gold);padding:0;cursor:pointer;position:relative}.qm::after{content:'';position:absolute;inset:-10px}
+.qp{flex:0 0 100%;font-size:14px;line-height:1.5;color:var(--l3);padding-top:6px;cursor:default}
+.res-opt{flex-wrap:wrap}.res-opt .res-opt-label{flex:0 1 auto}
+/* réservation */
+.res-lab{font-size:15px;font-weight:600;margin:0 0 10px;color:var(--light)}
+.res-step-num{counter-increment:st;font-size:0}.res-step-num::before{content:counter(st);font-size:16px}.res-steps{counter-reset:st}
+.res-modal.pkg #stepNum2,.res-modal.pkg #stepLine2{display:none}
+.res-svc-badge{font-size:16px;font-weight:600}.res-svc-badge:empty{display:none}
+.res-panel-title{font-size:28px;letter-spacing:.02em}
+.cal{background:var(--d3);border-radius:16px;padding:14px;margin-bottom:22px}
+.cal-h{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}.cal-h strong{font-size:17px;font-weight:600}
+.cal-h strong::first-letter{text-transform:uppercase}
+.cal-h button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line-2);background:none;color:var(--light);font-size:18px;cursor:pointer}.cal-h button:disabled{opacity:.25;cursor:default}
+.cal-g{display:grid;grid-template-columns:repeat(7,1fr);gap:4px;text-align:center}.cal-w span{font-size:13px;color:var(--l3);padding:6px 0}
+#calD button{height:44px;border:0;border-radius:12px;background:none;color:var(--light);font:500 16px 'Outfit',sans-serif;cursor:pointer}
+#calD button:disabled{color:var(--l4);opacity:.5;cursor:default}#calD button:not(:disabled):hover{background:rgba(201,168,76,.18)}
+#calD .td{box-shadow:inset 0 0 0 1px var(--gold)}#calD button.on{background:var(--gold);color:#080808;font-weight:700}
+.hrs{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-bottom:12px}
+.hrs button{height:44px;border-radius:10px;border:1px solid var(--line-2);background:var(--d3);color:var(--light);font:500 15px 'Outfit',sans-serif;cursor:pointer}.hrs button.on{background:var(--gold);border-color:var(--gold);color:#080808;font-weight:700}
+.hr-o{display:flex;align-items:center;gap:14px;font-size:15px;color:var(--l3)}.hr-o span{white-space:nowrap}.hr-o input{padding-left:14px!important;max-width:170px;color-scheme:dark}body.light .hr-o input{color-scheme:light}
+.res-note{font-size:14px;line-height:1.5;color:var(--l3);margin-top:14px}
+.res-modal.nodur .res-dur-btns,.res-modal.nodur .res-lab-d{display:none}.res-modal.pkg .res-dur-btns{display:none!important}
+.res-opt,.res-dur-btn,.res-sum-row{font-size:14px}.res-svc-name{font-size:13px;letter-spacing:0;display:block}.res-svc-price,.res-opt-price{font-size:14px}
+@media(max-width:560px){.hrs{grid-template-columns:repeat(4,1fr)}.res-opt-grid{grid-template-columns:1fr}.res-modal{padding:8px}.res-modal-body{padding:20px 16px}.res-modal-hd{padding:14px 16px}}
+/* avis */
+.av-w{max-width:1100px}.av .lede{margin:14px 0 30px}
+.av-f{display:grid;grid-template-columns:1fr 1fr;gap:18px 20px}.av-s,.av-x,.av-o,.av-z{grid-column:1/-1}
+.av-s{border:0}.av-s legend,.av-k span{font-size:15px;font-weight:600;margin-bottom:8px;display:block}
+.av-s div{display:inline-flex;flex-direction:row-reverse}.av-s input{position:absolute;opacity:0;width:1px;height:1px}
+.av-s label{cursor:pointer;width:50px;height:50px;display:grid;place-items:center;border-radius:10px}.av-s label::before{content:'★';font-size:42px;line-height:1;color:var(--line-2);transition:color .15s}
+.av-s input:checked~label::before,.av-s label:hover::before,.av-s label:hover~label::before{color:#e0ae3f}.av-s input:focus-visible+label{outline:2px solid var(--gold)}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.av-k input,.av-k textarea{width:100%;padding:14px 16px;font:400 16px/1.5 'Outfit',sans-serif;color:var(--light);background:var(--d3);border:1px solid var(--line-2);border-radius:12px}.av-k :focus{outline:none;border-color:var(--gold)}
+.av-o{display:flex;gap:12px;align-items:flex-start;font-size:16px;line-height:1.45}.av-o input{width:22px;height:22px;flex:none;accent-color:var(--gold)}
+.av-f .btn-g{justify-self:start;font-size:16px}.av-z{font-size:15px;line-height:1.5;color:var(--l3);max-width:60ch}
+.av-l{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:26px 40px;margin-bottom:44px}.av-l[hidden]{display:none}.av-e{color:#e0ae3f;font-size:22px}.av-l blockquote{font-size:19px;line-height:1.5;margin:8px 0 12px}.av-l figcaption{font-size:15px;color:var(--l3)}
+@media(max-width:640px){.av-f{grid-template-columns:1fr}.av-f .btn-g{justify-self:stretch;justify-content:center}}
 </style>
 <link rel="preload" as="font" type="font/woff2" href="fonts/bebas-neue.woff2" crossorigin>
 </head>
 <body>
 
-<!-- CURSOR -->
-<div id="cur"></div><div id="cur-r"></div>
 <!-- PROGRESS -->
 <div id="prog"></div>
 <!-- TOAST CONTAINER -->
@@ -1273,6 +1354,7 @@ nav{background:rgba(14,10,5,.74)}nav.sm{background:rgba(14,10,5,.9)}.nav-links>l
         <a href="#" onclick="swTab('photo',true);cDD();return false;" class="dd-link"><span data-i="photo">Photography</span></a>
         <a href="#profile" onclick="cDD();" class="dd-link"><span data-i="profileTitle">About Me</span></a>
         <a href="#pricing" onclick="cDD();" class="dd-link"><span data-i="pricingNav">Pricing</span></a>
+        <a href="#lot-sevis" onclick="cDD();" class="dd-link"><span data-i="otN"></span></a>
         <a href="#aprann" onclick="cDD();" class="dd-link"><span data-i="learnT">Apprendre en créole</span></a>
         <a href="#contact" onclick="cDD();" class="dd-link"><span data-i="contact">Contact</span></a>
       </div>
@@ -2378,36 +2460,55 @@ nav{background:rgba(14,10,5,.74)}nav.sm{background:rgba(14,10,5,.9)}.nav-links>l
   </details>
 </section>
 </div>
+<!-- ═══════ AUTRES SERVICES ═══════ -->
+<section class="section ot" id="lot-sevis">
+  <div class="sec-hd"><h2 class="sec-t" data-i="otT"></h2></div>
+  <p class="lede" data-i="otP"></p>
+  <div class="ot-g"><article><h3 data-i="o1t"></h3><p data-i="o1d"></p><details class="inf"><summary data-i="more"></summary><p data-i="o1m"></p></details><a class="ot-b" target="_blank" rel="noopener" data-wa="o1t" href="https://wa.me/50937704274" data-i="quote"></a></article><article><h3 data-i="o2t"></h3><p data-i="o2d"></p><details class="inf"><summary data-i="more"></summary><p data-i="o2m"></p></details><a class="ot-b" target="_blank" rel="noopener" data-wa="o2t" href="https://wa.me/50937704274" data-i="quote"></a></article><article><h3 data-i="o3t"></h3><p data-i="o3d"></p><details class="inf"><summary data-i="more"></summary><p data-i="o3m"></p></details><a class="ot-b" target="_blank" rel="noopener" data-wa="o3t" href="https://wa.me/50937704274" data-i="quote"></a></article><article><h3 data-i="o4t"></h3><p data-i="o4d"></p><details class="inf"><summary data-i="more"></summary><p data-i="o4m"></p></details><a class="ot-b" target="_blank" rel="noopener" data-wa="o4t" href="https://wa.me/50937704274" data-i="quote"></a></article><article><h3 data-i="o5t"></h3><p data-i="o5d"></p><details class="inf"><summary data-i="more"></summary><p data-i="o5m"></p></details><a class="ot-b" target="_blank" rel="noopener" data-wa="o5t" href="https://wa.me/50937704274" data-i="quote"></a></article><article><h3 data-i="o6t"></h3><p data-i="o6d"></p><details class="inf"><summary data-i="more"></summary><p data-i="o6m"></p></details><a class="ot-b" target="_blank" rel="noopener" data-wa="o6t" href="https://wa.me/50937704274" data-i="quote"></a></article></div>
+</section>
 <section class="section" id="process">
   <div class="sec-hd"><h2 class="sec-t" data-i="processTitle">Comment ça marche</h2></div>
   <ol class="steps">
     <li><h3 data-i="s1t">Choisissez</h3><p data-i="s1d"></p></li><li><h3 data-i="s2t"></h3><p data-i="s2d"></p></li><li><h3 data-i="s3t"></h3><p data-i="s3d"></p></li><li><h3 data-i="s4t"></h3><p data-i="s4d"></p></li>
   </ol>
 </section>
-<!-- ═══════ À PROPOS (bande or) ═══════ -->
-<section class="band-g" id="profile"><div class="ab">
-  <div class="ab-c"><h2 data-i="abT">Moi, c'est Rooby.</h2><p data-i="abP"></p>
-    <ul class="ab-f"><li><b>2018</b><span data-i="abF1"></span></li><li><b>48 h</b><span data-i="abF2"></span></li><li><b>3</b><span data-i="abF3"></span></li></ul>
-    <div class="soc-links">
-        <a href="https://instagram.com/rooby.design" target="_blank" rel="noopener" class="soc-link"><svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>Instagram</a>
-        <a href="https://tiktok.com/@roobydesign" target="_blank" rel="noopener" class="soc-link"><svg viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.78 1.52V6.75a4.85 4.85 0 01-1.01-.06z"/></svg>TikTok</a>
-        <a href="https://facebook.com/roobydesign" target="_blank" rel="noopener" class="soc-link"><svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>Facebook</a>
-        <a href="https://youtube.com/@roobydesign" target="_blank" rel="noopener" class="soc-link"><svg viewBox="0 0 24 24"><path d="M23.495 6.205a3.007 3.007 0 00-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 00.527 6.205a31.247 31.247 0 00-.522 5.805 31.247 31.247 0 00.522 5.783 3.007 3.007 0 002.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 002.088-2.088 31.247 31.247 0 00.5-5.783 31.247 31.247 0 00-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/></svg>YouTube</a>
-      </div>
+<!-- ═══════ PRÉSENTATION ═══════ -->
+<section class="me" id="profile">
+ <div class="me-t">
+  <div class="me-c"><h2 data-i="meT"></h2><p class="me-r" data-i="meR"></p><p data-i="meP"></p>
+   <div class="me-a"><button class="btn-g" onclick="openResModal()" data-i="h1c"></button><a class="me-w" target="_blank" rel="noopener" href="https://wa.me/50937704274?text=Bonjou%20Rooby%2C%20m%20ta%20renmen%20pale%20ak%20ou." data-i="meW"></a></div>
+   <ul class="ab-f"><li><b data-i="meN"></b><span data-i="meF1"></span></li><li><b>48 h</b><span data-i="abF2"></span></li><li><b>3</b><span data-i="abF3"></span></li></ul>
   </div>
-  <div class="ab-i"><span class="ab-sym" aria-hidden="true"></span><img src="images/home/rooby.webp" alt="Jean Robenson Raymonvil, fondateur de Rooby Design" loading="lazy" width="900" height="1098"></div>
-</div>
-<div class="cv">
-  <div class="cv-c cv-x"><h3 data-i="expLabel"></h3><ol>
+  <div class="me-i"><span class="me-g" aria-hidden="true"></span><img src="images/home/rooby-2027.webp" alt="Jean Robenson Raymonvil, fondateur de Rooby Design" loading="lazy" width="900" height="1350"></div>
+ </div>
+ <div class="me-b">
+  <h3 class="me-h" data-i="cvS"></h3>
+  <div class="me-s">
+   <div><h4 data-i="g1"></h4><ul><li data-i="k1"></li><li data-i="k2"></li><li data-i="k6"></li><li data-i="k7"></li></ul></div>
+   <div><h4 data-i="g2"></h4><ul><li data-i="k3"></li><li data-i="k8"></li><li data-i="k9"></li><li data-i="k4"></li></ul></div>
+   <div><h4 data-i="g3"></h4><ul><li data-i="k5"></li><li data-i="k10"></li><li data-i="k11"></li><li data-i="k12"></li></ul></div>
+  </div>
+  <p class="me-o"><b data-i="toolT"></b> Adobe Creative Suite, DaVinci Resolve, Microsoft Office, Cisco Packet Tracer, EVE-NG, VMware ESXi, Windows Server</p>
+  <h3 class="me-h" data-i="expLabel"></h3>
+  <div class="cv-x"><ol>
     <li><b data-i="cvY1"></b><strong data-i="cv1"></strong><span>Rooby Design</span></li>
     <li><b data-i="cvY2"></b><strong data-i="professorRole"></strong><span>CETINFO</span></li>
     <li><b>2020–2026</b><strong data-i="mmRole"></strong><span data-i="mmOrg"></span></li>
     <li><b data-i="cvY3"></b><strong data-i="professorRole"></strong><span>CFPH – Canado Technique</span></li>
     <li><b>2023–2025</b><strong data-i="cv5"></strong><span>WELJ Express Services</span></li>
     <li><b data-i="cvY4"></b><strong data-i="cv4"></strong><span>CCMD, Centre Communautaire des Métiers Digitaux</span></li></ol></div>
-  <div class="cv-c"><h3 data-i="cvS"></h3><ul class="cv-t"><li data-i="k1"></li><li data-i="k2"></li><li data-i="k3"></li><li data-i="k4"></li><li data-i="k5"></li><li>Adobe Creative Suite</li></ul></div>
-  <div class="cv-c cv-g"><h3 data-i="certLabel"></h3><div class="ct"><p class="ct-a">CCNA</p><p class="ct-b"><b>CCNP ENCOR</b><span data-i="cc1"></span></p><p class="ct-c"><span>Cisco Academy</span><span>Adobe Certified</span></p><img class="ct-i" src="images/brand/cisco-netacad-ccnp-core.webp" alt="Badge Cisco Networking Academy, CCNP Enterprise: Core Networking" loading="lazy" width="300" height="300"></div></div>
-</div></section>
+  <div class="me-f">
+   <div class="cv-c cv-g"><h3 data-i="certLabel"></h3><div class="ct"><p class="ct-a">CCNA</p><p class="ct-b"><b>CCNP ENCOR</b><span data-i="cc1"></span></p><p class="ct-c"><span>Cisco Academy</span><span>Adobe Certified</span></p><img class="ct-i" src="images/brand/cisco-netacad-ccnp-core.webp" alt="Badge Cisco Networking Academy, CCNP Enterprise: Core Networking" loading="lazy" width="300" height="300"></div></div>
+   <div class="me-d"><h3 data-i="eduT"></h3><ul><li><b>2025</b><span data-i="e1"></span></li><li><b>2025</b><span data-i="e2"></span></li><li><b>2021</b><span data-i="e3"></span></li><li><b>2019</b><span data-i="e4"></span></li><li><b>2017–2019</b><span data-i="e5"></span></li><li><b>2018</b><span data-i="e6"></span></li></ul></div>
+  </div>
+  <div class="soc-links">
+        <a href="https://instagram.com/rooby.design" target="_blank" rel="noopener" class="soc-link"><svg viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>Instagram</a>
+        <a href="https://tiktok.com/@roobydesign" target="_blank" rel="noopener" class="soc-link"><svg viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 01-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 01-2.88 2.5 2.89 2.89 0 01-2.89-2.89 2.89 2.89 0 012.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 00-.79-.05 6.34 6.34 0 00-6.34 6.34 6.34 6.34 0 006.34 6.34 6.34 6.34 0 006.33-6.34V8.69a8.18 8.18 0 004.78 1.52V6.75a4.85 4.85 0 01-1.01-.06z"/></svg>TikTok</a>
+        <a href="https://facebook.com/roobydesign" target="_blank" rel="noopener" class="soc-link"><svg viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>Facebook</a>
+        <a href="https://youtube.com/@roobydesign" target="_blank" rel="noopener" class="soc-link"><svg viewBox="0 0 24 24"><path d="M23.495 6.205a3.007 3.007 0 00-2.088-2.088c-1.87-.501-9.396-.501-9.396-.501s-7.507-.01-9.396.501A3.007 3.007 0 00.527 6.205a31.247 31.247 0 00-.522 5.805 31.247 31.247 0 00.522 5.783 3.007 3.007 0 002.088 2.088c1.868.502 9.396.502 9.396.502s7.506 0 9.396-.502a3.007 3.007 0 002.088-2.088 31.247 31.247 0 00.5-5.783 31.247 31.247 0 00-.5-5.805zM9.609 15.601V8.408l6.264 3.602z"/></svg>YouTube</a>
+      </div>
+ </div>
+</section>
 <section class="section" id="aprann">
   <div class="sec-hd reveal"><span class="sec-n">▶</span><h2 class="sec-t" data-i="learnT">Apprendre en créole</h2><div class="sec-l"></div></div>
   <p class="learn-d reveal" data-i="learnD">Des leçons vidéo gratuites : photo, montage et métier créatif. De nouvelles vidéos chaque semaine.</p>
@@ -2417,6 +2518,21 @@ nav{background:rgba(14,10,5,.74)}nav.sm{background:rgba(14,10,5,.9)}.nav-links>l
     <a class="learn-card reveal" href="https://www.youtube.com/watch?v=hTfgmQqvk8w" target="_blank" rel="noopener"><span class="learn-img"><img src="https://i.ytimg.com/vi/hTfgmQqvk8w/hqdefault.jpg" alt="" loading="lazy" width="480" height="270"><span class="learn-play" aria-hidden="true">▶</span></span><span class="learn-t">Kijan pou fè fon flou nan foto ?</span></a>
   </div>
   <a class="btn-g" href="https://www.youtube.com/@roobydesign?sub_confirmation=1" target="_blank" rel="noopener" data-i="learnB">S'abonner sur YouTube</a>
+</section>
+<!-- ═══════ AVIS DES CLIENTS ═══════
+     Avis publiés : ajouter une ligne dans AVIS (script), seulement de vrais avis, avec l'accord du client. -->
+<section class="section av" id="avis"><div class="av-w">
+  <div><h2 class="sec-t" data-i="avT"></h2><p class="lede" data-i="avP"></p></div>
+  <div class="av-l" id="avL" hidden></div>
+  <form class="av-f" id="avF" onsubmit="return avSend(event)">
+    <fieldset class="av-s"><legend data-i="avS"></legend><div><input type="radio" name="avn" id="avn5" value="5"><label for="avn5"><span class="vh">5/5</span></label><input type="radio" name="avn" id="avn4" value="4"><label for="avn4"><span class="vh">4/5</span></label><input type="radio" name="avn" id="avn3" value="3"><label for="avn3"><span class="vh">3/5</span></label><input type="radio" name="avn" id="avn2" value="2"><label for="avn2"><span class="vh">2/5</span></label><input type="radio" name="avn" id="avn1" value="1"><label for="avn1"><span class="vh">1/5</span></label></div></fieldset>
+    <label class="av-k"><span data-i="avN"></span><input id="avN" maxlength="60" autocomplete="name"></label>
+    <label class="av-k"><span data-i="avQ"></span><input id="avQ" maxlength="60"></label>
+    <label class="av-k av-x"><span data-i="avC"></span><textarea id="avC" rows="4" maxlength="600"></textarea></label>
+    <label class="av-o"><input type="checkbox" id="avO"><span data-i="avO"></span></label>
+    <button class="btn-g" type="submit" data-i="avB"></button>
+    <p class="av-z" data-i="avZ"></p>
+  </form></div>
 </section>
 <section class="faq-section" id="faq">
   <div class="sec-hd reveal"><span class="sec-n">09</span><h2 class="sec-t" data-i="faqTitle">FAQ</h2><div class="sec-l"></div></div>
@@ -2488,7 +2604,11 @@ nav{background:rgba(14,10,5,.74)}nav.sm{background:rgba(14,10,5,.9)}.nav-links>l
             <option>Drone</option>
             <option>Printing Services</option>
             <option>Packaging Design</option>
-            <option>IT &amp; Network Services</option>
+            <option data-i="o1t"></option>
+            <option data-i="o3t"></option>
+            <option data-i="o4t"></option>
+            <option data-i="o5t"></option>
+            <option data-i="o6t"></option>
             <option data-i="other">Other</option>
           </select>
         </div>
@@ -2557,6 +2677,7 @@ nav{background:rgba(14,10,5,.74)}nav.sm{background:rgba(14,10,5,.9)}.nav-links>l
         <li><a href="#" onclick="swTab('photo',true);return false;" data-i="photo">Photography</a></li>
         <li><a href="#pricing" data-i="pricingNav">Pricing</a></li>
         <li><a href="#process" data-i="processNav">How It Works</a></li>
+        <li><a href="#avis" data-i="avT"></a></li>
         <li><a href="#contact" data-i="contact">Contact</a></li>
       </ul>
     </div>
@@ -2568,6 +2689,7 @@ nav{background:rgba(14,10,5,.74)}nav.sm{background:rgba(14,10,5,.9)}.nav-links>l
         <li><a href="#pricing" data-i="ptBranding">Branding &amp; Logo</a></li>
         <li><a href="#pricing" data-i="ptGraphic">Graphic Design</a></li>
         <li><a href="#pricing" data-i="ptDrone">Drone Coverage</a></li>
+        <li><a href="#lot-sevis" data-i="o1t"></a></li>
       </ul>
     </div>
     <div>
@@ -2603,6 +2725,7 @@ nav{background:rgba(14,10,5,.74)}nav.sm{background:rgba(14,10,5,.9)}.nav-links>l
       <button class="res-close" onclick="closeResModal()" aria-label="Close">&#10005;</button>
     </div>
     <div class="res-modal-body">
+      <div class="res-svc-badge" id="resSvcTitle"></div>
       <div class="res-steps">
         <div class="res-step-num active" id="stepNum1">1</div>
         <div class="res-step-line" id="stepLine1"></div>
@@ -2613,10 +2736,21 @@ nav{background:rgba(14,10,5,.74)}nav.sm{background:rgba(14,10,5,.9)}.nav-links>l
         <div class="res-step-num" id="stepNum4">4</div>
       </div>
 
-      <!-- Step 1: Service -->
+      <!-- Étape 1 : date et heure -->
       <div class="res-panel active" id="resStep1">
+        <div class="res-panel-title" data-i="whenT"></div>
+        <div class="cal"><div class="cal-h"><button type="button" onclick="calGo(-1)" id="calP" aria-label="Mois précédent">&#8592;</button><strong id="calM" aria-live="polite"></strong><button type="button" onclick="calGo(1)" aria-label="Mois suivant">&#8594;</button></div><div class="cal-g cal-w" id="calW"></div><div class="cal-g" id="calD"></div></div>
+        <input type="hidden" id="r-date">
+        <div class="res-lab" data-i="hourT"></div>
+        <div class="hrs" id="hrs"></div>
+        <label class="hr-o"><span data-i="hourO"></span><input type="time" class="f-in" id="r-time" oninput="hrSync()"></label>
+        <p class="res-note" data-i="whenN"></p>
+        <div class="res-nav"><button class="res-nav-btn res-nav-next" onclick="resNext(document.getElementById('resModal').classList.contains('pkg')?3:2)" data-i="next">Next →</button></div>
+      </div>
+
+      <!-- Étape 2 : service -->
+      <div class="res-panel" id="resStep2">
         <div class="res-panel-title" data-i="chooseService">Choose a Service</div>
-        <div class="res-svc-badge" id="resSvcTitle"></div>
         <div class="res-svc-grid">
           <button class="res-svc-btn" onclick="selectResSvc(this,'Wedding',250)"><span class="res-svc-ico">💒</span><span class="res-svc-name">Wedding</span><span class="res-svc-price">$250</span></button>
           <button class="res-svc-btn" onclick="selectResSvc(this,'Engagement',110)"><span class="res-svc-ico">💍</span><span class="res-svc-name">Engagement</span><span class="res-svc-price">$110</span></button>
@@ -2630,15 +2764,15 @@ nav{background:rgba(14,10,5,.74)}nav.sm{background:rgba(14,10,5,.9)}.nav-links>l
           <button class="res-svc-btn" onclick="selectResSvc(this,'Printing',20)"><span class="res-svc-ico">🖨️</span><span class="res-svc-name">Print</span><span class="res-svc-price">$20</span></button>
         </div>
         <div class="res-nav">
-          <div style="flex:1"></div>
-          <button class="res-nav-btn res-nav-next" onclick="resNext(2)" data-i="next">Next →</button>
+          <button class="res-nav-btn res-nav-prev" onclick="resGo(1)" data-i="back">← Back</button>
+          <button class="res-nav-btn res-nav-next" onclick="resNext(3)" data-i="next">Next →</button>
         </div>
       </div>
 
       <!-- Step 2: Details -->
-      <div class="res-panel" id="resStep2">
-        <div class="res-panel-title" data-i="yourDetails">Your Details</div>
-        <p id="pkgInfo" data-i="pkgInfo"></p>
+      <div class="res-panel" id="resStep3">
+        <div class="res-panel-title" data-i="optT"></div>
+        <div class="res-lab res-lab-d" data-i="duration"></div><p id="pkgInfo" data-i="pkgInfo"></p>
         <div class="res-dur-btns">
           <button class="res-dur-btn on" onclick="selectDur(this,2,0)">2h</button>
           <button class="res-dur-btn" onclick="selectDur(this,3,40)">3h (+$40)</button>
@@ -2646,6 +2780,7 @@ nav{background:rgba(14,10,5,.74)}nav.sm{background:rgba(14,10,5,.9)}.nav-links>l
           <button class="res-dur-btn" onclick="selectDur(this,5,120)">5h (+$120)</button>
           <button class="res-dur-btn" onclick="selectDur(this,8,200)">Full Day (+$200)</button>
         </div>
+        <div class="res-lab" data-i="extrasTitle"></div>
         <div class="res-opt-grid">
           <label class="res-opt" onclick="toggleOpt(this,100)"><input type="checkbox" class="res-opt-cb"> <span class="res-opt-label" data-i="extraDrone">Drone</span><span class="res-opt-price">+$100</span></label>
           <label class="res-opt" onclick="toggleOpt(this,100)"><input type="checkbox" class="res-opt-cb"> <span class="res-opt-label" data-i="extraVideo">Video Edit</span><span class="res-opt-price">+$100</span></label>
@@ -2654,34 +2789,31 @@ nav{background:rgba(14,10,5,.74)}nav.sm{background:rgba(14,10,5,.9)}.nav-links>l
           <label class="res-opt" onclick="toggleOpt(this,40)"><input type="checkbox" class="res-opt-cb"> <span class="res-opt-label" data-i="extraExpress">Express Delivery</span><span class="res-opt-price">+$40</span></label>
           <label class="res-opt" onclick="toggleOpt(this,60)"><input type="checkbox" class="res-opt-cb"> <span class="res-opt-label" data-i="extraGuestbook">Guestbook</span><span class="res-opt-price">+$60</span></label>
         </div>
+        <div class="res-panel-title" data-i="whoT"></div>
         <div class="book-row">
           <div class="f-grp"><label class="f-label" for="r-name" data-i="fullName">Full Name *</label><div class="f-wrap"><span class="f-ico">👤</span><input type="text" class="f-in" id="r-name" autocomplete="name" placeholder="First and Last Name"></div></div>
           <div class="f-grp"><label class="f-label" for="r-phone">WhatsApp *</label><div class="f-wrap"><span class="f-ico">📱</span><input type="tel" class="f-in" id="r-phone" autocomplete="tel" placeholder="+509 ..."></div></div>
         </div>
         <div class="f-grp"><label class="f-label" for="r-email">Email</label><div class="f-wrap"><span class="f-ico">✉️</span><input type="email" class="f-in" id="r-email" placeholder="your@email.com"></div></div>
-        <div class="book-row">
-          <div class="f-grp"><label class="f-label" for="r-date" data-i="weddingDate">Event Date *</label><div class="f-wrap"><span class="f-ico">📅</span><input type="date" class="f-in" id="r-date" min=""></div></div>
-          <div class="f-grp"><label class="f-label" for="r-time">Time</label><div class="f-wrap"><span class="f-ico">⏰</span><input type="time" class="f-in" id="r-time"></div></div>
-        </div>
         <div class="f-grp"><label class="f-label" for="r-venue" data-i="weddingVenue">Venue</label><div class="f-wrap"><span class="f-ico">📍</span><input type="text" class="f-in" id="r-venue" placeholder="Event address"></div></div>
         <div class="book-row">
           <div class="f-grp"><label class="f-label" for="r-guests">Guests</label><div class="f-wrap"><span class="f-ico">👥</span><input type="number" class="f-in" id="r-guests" placeholder="Approx. 150" min="1"></div></div>
           <div class="f-grp"><label class="f-label" for="r-budget">Budget</label><div class="f-wrap"><span class="f-ico">💰</span><input type="text" class="f-in" id="r-budget" placeholder="e.g. $300–$500"></div></div>
         </div>
         <div class="res-nav">
-          <button class="res-nav-btn res-nav-prev" onclick="resGo(1)" data-i="back">← Back</button>
-          <button class="res-nav-btn res-nav-next" onclick="resNext(3)" data-i="next">Next →</button>
+          <button class="res-nav-btn res-nav-prev" onclick="resGo(document.getElementById('resModal').classList.contains('pkg')?1:2)" data-i="back">← Back</button>
+          <button class="res-nav-btn res-nav-next" onclick="resNext(4)" data-i="next">Next →</button>
         </div>
       </div>
 
       <!-- Step 3: Summary -->
-      <div class="res-panel" id="resStep3">
+      <div class="res-panel" id="resStep4">
         <div class="res-panel-title" data-i="bookingSummary">Booking Summary</div>
         <div class="res-summary" id="resSummaryBox">
-          <div class="res-sum-row"><span data-i="services">Service</span><strong id="sumSvc">—</strong></div>
+          <div class="res-sum-row"><span data-i="svcL">Service</span><strong id="sumSvc">—</strong></div>
           <div class="res-sum-row"><span data-i="duration">Duration</span><strong id="sumDur">2h</strong></div>
           <div class="res-sum-row"><span data-i="options">Options</span><strong id="sumOpts">None</strong></div>
-          <div class="res-sum-row"><span>Date</span><strong id="sumDate">—</strong></div>
+          <div class="res-sum-row"><span data-i="whenS">Date</span><strong id="sumDate">—</strong></div>
           <div class="res-sum-row"><span data-i="weddingVenue">Venue</span><strong id="sumVenue">—</strong></div>
           <div class="res-sum-row"><span data-i="client">Client</span><strong id="sumName">—</strong></div>
           <div class="res-sum-row res-sum-total"><span data-i="estimatedTotal">ESTIMATED TOTAL</span><strong id="sumTotal" class="gold-txt">—</strong></div>
@@ -2692,13 +2824,13 @@ nav{background:rgba(14,10,5,.74)}nav.sm{background:rgba(14,10,5,.9)}.nav-links>l
           ✦ WhatsApp confirmation within 24h after submission
         </div>
         <div class="res-nav">
-          <button class="res-nav-btn res-nav-prev" onclick="resGo(2)" data-i="back">← Back</button>
-          <button class="res-nav-btn res-nav-next" onclick="resNext(4)" data-i="confirmBook">Confirm →</button>
+          <button class="res-nav-btn res-nav-prev" onclick="resGo(3)" data-i="back">← Back</button>
+          <button class="res-nav-btn res-nav-next" onclick="resNext(5)" data-i="confirmBook">Confirm →</button>
         </div>
       </div>
 
       <!-- Step 4: Done -->
-      <div class="res-panel" id="resStep4">
+      <div class="res-panel" id="resStep5">
         <div class="res-panel-title" style="text-align:center">✦ <span data-i="bookingSent">Booking Sent!</span></div>
         <div style="text-align:center;padding:20px 0">
           <div style="font-size:48px;margin-bottom:16px">🎉</div>
@@ -2835,7 +2967,7 @@ en:{
   save:'Save',
   essential:'Essential',prestige:'Prestige',luxe:'Luxe Intégral',
   duration:'Duration',delivery:'Delivery',
-  faqTitle:'Frequently Asked Questions',
+  faqTitle:'Frequently Asked Questions (FAQ)',
   faq1q:'How do I book a service?',
   faq1a:'Click the "Book Now" button at the top of the page or on any service. Fill in the reservation form with your information. You will receive a confirmation via WhatsApp within 24 hours.',
   faq2q:'How long to receive my photos?',
@@ -2997,7 +3129,7 @@ fr:{
   save:'Économisez',
   essential:'Essentiel',prestige:'Prestige',luxe:'Luxe Intégral',
   duration:'Durée',delivery:'Livraison',
-  faqTitle:'Questions Fréquentes',
+  faqTitle:'Questions fréquentes (FAQ)',
   faq1q:'Comment réserver un service ?',
   faq1a:'Cliquez sur le bouton "Réserver" en haut de la page ou sur n\'importe quel service. Remplissez le formulaire de réservation. Vous recevrez une confirmation WhatsApp dans les 24 heures.',
   faq2q:'Combien de temps pour recevoir mes photos ?',
@@ -3159,7 +3291,7 @@ ht:{
   save:'Ekonomize',
   essential:'Esansyèl',prestige:'Prestige',luxe:'Liks Entegral',
   duration:'Dire',delivery:'Livrezon',
-  faqTitle:'Kesyon Yo Poze Souvan',
+  faqTitle:'Kesyon yo poze souvan (FAQ)',
   faq1q:'Kijan pou rezève yon sèvis ?',
   faq1a:'Klike sou bouton "Rezève" anwo paj la oswa sou nenpòt sèvis. Ranpli fòmilè rezèvasyon an. Ou pral resevwa yon konfirmasyon WhatsApp nan 24 èdtan.',
   faq2q:'Konbyen tan pou resevwa foto mwen yo ?',
@@ -3334,22 +3466,6 @@ function startSlider(){
     if(e.key==='ArrowRight') hNav(1); else if(e.key==='ArrowLeft') hNav(-1);
   });
 })();
-
-// ══════════════════════════════════════════════════════════
-// CURSOR
-// ══════════════════════════════════════════════════════════
-var cur=document.getElementById('cur'),curR=document.getElementById('cur-r');
-var mx=0,my=0,rx=0,ry=0;
-document.addEventListener('mousemove',function(e){mx=e.clientX;my=e.clientY;if(cur){cur.style.left=mx+'px';cur.style.top=my+'px';}});
-(function animCur(){
-  rx+=(mx-rx)*0.12; ry+=(my-ry)*0.12;
-  if(curR){curR.style.left=rx+'px';curR.style.top=ry+'px';}
-  requestAnimationFrame(animCur);
-})();
-document.querySelectorAll('a,button,[class*="card"],[class*="item"]').forEach(function(el){
-  el.addEventListener('mouseenter',function(){if(curR)curR.classList.add('big');});
-  el.addEventListener('mouseleave',function(){if(curR)curR.classList.remove('big');});
-});
 
 // ══════════════════════════════════════════════════════════
 // SCROLL PROGRESS + NAV SHRINK + BTT
@@ -3822,39 +3938,47 @@ function toggleOpt(){
   });
 }
 function resNext(step){
-  var d=T[currentLang]||T['en'];
-  if(step===2&&!resState.svc){showToast(d.errSvc||'Please choose a service','error');return;}
-  if(step===3){
-    var vn0=document.getElementById('r-name').value.trim(),vp0=document.getElementById('r-phone').value.trim(),vd0=document.getElementById('r-date').value;
-    if(!vn0){showToast(d.errName,'error');return;}
-    if(!vp0){showToast(d.errPhone||'Please enter your WhatsApp number','error');return;}
-    if(!vd0){showToast(d.errDate||'Please choose a date','error');return;}
-    // Populate summary
-    document.getElementById('sumSvc').textContent=resState.svc||'—';
-    document.getElementById('sumDur').textContent=resState.dur+'h';
-    document.getElementById('sumOpts').textContent=resState.opts.length?resState.opts.join(', '):'None';
-    document.getElementById('sumDate').textContent=document.getElementById('r-date').value||'—';
-    document.getElementById('sumVenue').textContent=document.getElementById('r-venue').value||'—';
-    document.getElementById('sumName').textContent=document.getElementById('r-name').value||'—';
-    var total=resState.svcPrice+resState.durExtra+resState.optsTotal;
-    document.getElementById('sumTotal').textContent='$'+total+' USD';
-    document.getElementById('sumDeposit').textContent='$'+Math.round(total*0.7)+' USD';
-  }
+  var d=T[currentLang]||T['en'],g=function(i){return document.getElementById(i).value.trim();},pk=document.getElementById('resModal').classList.contains('pkg');
+  if((step===2||step===3)&&!g('r-date')){showToast(d.errDate||'Please choose a date','error');return;}
+  if(step===3&&!resState.svc){showToast(d.errSvc||'Please choose a service','error');return;}
+  var total=resState.svcPrice+resState.durExtra+resState.optsTotal,when=calTxt()+(g('r-time')?', '+g('r-time'):''),dur=resState.dur?resState.dur+' h':d.pkgD;
   if(step===4){
-    // Build WhatsApp message
-    var nm=document.getElementById('r-name').value;
-    var ph=document.getElementById('r-phone').value;
-    var dt=document.getElementById('r-date').value;
-    var vn=document.getElementById('r-venue').value;
-    var total2=resState.svcPrice+resState.durExtra+resState.optsTotal;
-    var waUrl='https://wa.me/50937704274?text='+encodeURIComponent('✦ ROOBY DESIGN — Nouvelle Réservation\n\nNom: '+nm+'\nTél: '+ph+'\nService: '+resState.svc+'\nDurée: '+(resState.dur?resState.dur+'h':'Selon le forfait')+'\nDate: '+dt+'\nLieu: '+vn+'\nExtras: '+(resState.opts.join(', ')||'Aucun')+'\nTOTAL: $'+total2+' USD\nAcompte (70%): $'+Math.round(total2*0.7)+' USD');
-    document.getElementById('resWaBtn').href=waUrl;
-    window.open(waUrl,'_blank');
+    if(!g('r-name')){showToast(d.errName,'error');return;}
+    if(!g('r-phone')){showToast(d.errPhone||'Please enter your WhatsApp number','error');return;}
+    var set=function(i,v){document.getElementById(i).textContent=v||'—';};
+    set('sumSvc',resState.svc);set('sumDur',dur);set('sumOpts',resState.opts.join(', '));set('sumDate',when);set('sumVenue',g('r-venue'));set('sumName',g('r-name'));
+    set('sumTotal','$'+total+' USD');set('sumDeposit','$'+Math.round(total*0.7)+' USD');
+  }
+  if(step===5){
+    var L=['✦ ROOBY DESIGN — Nouvelle réservation','','Date : '+when,'Service : '+resState.svc,'Durée : '+(resState.dur?resState.dur+' h':'selon le forfait'),'Suppléments : '+(resState.opts.join(', ')||'aucun'),'Lieu : '+(g('r-venue')||'—'),'','Nom : '+g('r-name'),'WhatsApp : '+g('r-phone')];
+    if(g('r-email'))L.push('Email : '+g('r-email'));if(g('r-guests'))L.push('Invités : '+g('r-guests'));if(g('r-budget'))L.push('Budget : '+g('r-budget'));
+    L.push('','TOTAL : $'+total+' USD','Acompte (70 %) : $'+Math.round(total*0.7)+' USD');
+    var waUrl='https://wa.me/50937704274?text='+encodeURIComponent(L.join('\n'));
+    document.getElementById('resWaBtn').href=waUrl;window.open(waUrl,'_blank');
   }
   resGo(step);
 }
+// calendrier de la réservation
+var calY,calMo;
+function pad2(n){return (n<10?'0':'')+n;}
+function calTxt(){var v=document.getElementById('r-date').value;if(!v)return '';var p=v.split('-');return (+p[2])+' '+(T[currentLang]||T.en).months[p[1]-1]+' '+p[0];}
+function calGo(n){calMo+=n;if(calMo<0){calMo=11;calY--;}if(calMo>11){calMo=0;calY++;}calDraw();}
+function calDraw(){
+  var d=T[currentLang]||T.en,n=new Date(),v=document.getElementById('r-date').value,t0=n.getFullYear()+'-'+pad2(n.getMonth()+1)+'-'+pad2(n.getDate());
+  if(calY===undefined){calY=n.getFullYear();calMo=n.getMonth();}
+  document.getElementById('calM').textContent=d.months[calMo]+' '+calY;
+  document.getElementById('calP').disabled=calY===n.getFullYear()&&calMo===n.getMonth();
+  document.getElementById('calW').innerHTML=d.days.map(function(x){return '<span>'+x+'</span>';}).join('');
+  var g=document.getElementById('calD'),f=(new Date(calY,calMo,1).getDay()+6)%7,nb=new Date(calY,calMo+1,0).getDate();g.innerHTML='';
+  for(var i=0;i<f;i++)g.appendChild(document.createElement('span'));
+  for(i=1;i<=nb;i++)(function(i){var k=calY+'-'+pad2(calMo+1)+'-'+pad2(i),b=document.createElement('button');b.type='button';b.textContent=i;b.setAttribute('aria-label',i+' '+d.months[calMo]+' '+calY);b.disabled=k<t0;
+    if(k===v){b.className='on';b.setAttribute('aria-pressed','true');}else if(k===t0)b.className='td';
+    b.onclick=function(){document.getElementById('r-date').value=k;calDraw();};g.appendChild(b);})(i);
+}
+function hrSync(){var v=document.getElementById('r-time').value;document.querySelectorAll('#hrs button').forEach(function(b){b.classList.toggle('on',b.value===v);});}
+(function(){var g=document.getElementById('hrs');for(var i=8;i<=18;i++){var b=document.createElement('button');b.type='button';b.value=pad2(i)+':00';b.textContent=i+' h';b.onclick=function(){var t=document.getElementById('r-time');t.value=t.value===this.value?'':this.value;hrSync();};g.appendChild(b);}})();
 function resGo(step){
-  for(var i=1;i<=4;i++){
+  for(var i=1;i<=5;i++){
     var p=document.getElementById('resStep'+i);
     var n=document.getElementById('stepNum'+i);
     if(p) p.classList.toggle('active',i===step);
@@ -3868,6 +3992,8 @@ function resGo(step){
     }
   }
   resState.step=step;
+  if(step===1)calDraw();
+  document.querySelector('.res-modal-box').scrollTop=0;
 }
 
 // ══════════════════════════════════════════════════════════
@@ -4096,13 +4222,12 @@ document.querySelectorAll('.price-cat').forEach(function(c){
 });
 // un forfait choisi garde son nom et son prix dans la réservation
 function openPkg(n,p){openResModal();document.getElementById('resModal').classList.add('pkg');document.querySelectorAll('.res-svc-btn').forEach(function(b){b.classList.remove('on','active','sel');});
-  resState.svc=n;resState.svcPrice=p;resState.durExtra=0;resState.dur=0;document.getElementById('resSvcTitle').textContent=n;resGo(2);}
-var _srs=selectResSvc;selectResSvc=function(b,s,p){document.getElementById('resModal').classList.remove('pkg');if(!resState.dur)resState.dur=2;_srs(b,s,p);};
-var _rn=resNext;resNext=function(s){_rn(s);if(s===3&&document.getElementById('resModal').classList.contains('pkg'))document.getElementById('sumDur').textContent=(T[currentLang]||T.en).pkgD;};
+  resState.svc=n;resState.svcPrice=p;resState.durExtra=0;resState.dur=0;document.getElementById('resSvcTitle').textContent=n+(/\$/.test(n)?'':' – $'+p);resGo(1);}
+var _srs=selectResSvc;selectResSvc=function(b,s,p){document.getElementById('resModal').classList.remove('pkg');if(!resState.dur)resState.dur=2;_srs(b,s,p);resState.svc=b.querySelector('.res-svc-name').textContent;var nd=/^(Branding|Flyer|Printing)$/.test(s);document.getElementById('resModal').classList.toggle('nodur',nd);if(nd){resState.dur=0;resState.durExtra=0;}else if(!resState.dur)resState.dur=2;};
 
-Object.assign(T.en,{h1s:'Photo, video and design in Pétion-Ville',h1d:'Weddings, portraits, events and the image of your business.',ok1:'Reply within 24 h',ok2:'Portraits in 48 h',ok3:'Anywhere in Haiti',hpT:'Our services',hpB:'Ask on WhatsApp',hp1:'from 60 photos',hp2:'3 to 20 minute film',hp3:'parties, galas, companies',hp4:'solo or family'});
-Object.assign(T.fr,{h1s:'Photo, vidéo et design à Pétion-Ville',h1d:"Mariages, portraits, événements et l'image de votre entreprise.",ok1:'Réponse en 24 h',ok2:'Portraits en 48 h',ok3:'Partout en Haïti',hpT:'Nos services',hpB:'Écrire sur WhatsApp',hp1:'dès 60 photos',hp2:'film de 3 à 20 minutes',hp3:'fêtes, galas, entreprises',hp4:'seul ou en famille'});
-Object.assign(T.ht,{h1s:'Foto, videyo ak design nan Pétion-Ville',h1d:'Maryaj, pòtrè, evènman ak imaj biznis ou.',ok1:'Repons nan 24 è',ok2:'Pòtrè nan 48 è',ok3:'Tout kote ann Ayiti',hpT:'Sèvis nou yo',hpB:'Ekri nou sou WhatsApp',hp1:'apati 60 foto',hp2:'fim 3 a 20 minit',hp3:'fèt, gala, biznis',hp4:'pou kont ou oswa an fanmi'});
+Object.assign(T.en,{h1s:'Photo, video, design and web',h1d:'Weddings, portraits, events and the image of your business.',ok1:'Reply within 24 h',ok2:'Portraits in 48 h',ok3:'Anywhere in Haiti',hpT:'Our services',hpB:'Ask on WhatsApp',hp1:'from 60 photos',hp2:'3 to 20 minute film',hp3:'parties, galas, companies',hp4:'solo or family'});
+Object.assign(T.fr,{h1s:'Photo, vidéo, design et web',h1d:"Mariages, portraits, événements et l'image de votre entreprise.",ok1:'Réponse en 24 h',ok2:'Portraits en 48 h',ok3:'Partout en Haïti',hpT:'Nos services',hpB:'Écrire sur WhatsApp',hp1:'dès 60 photos',hp2:'film de 3 à 20 minutes',hp3:'fêtes, galas, entreprises',hp4:'seul ou en famille'});
+Object.assign(T.ht,{h1s:'Foto, videyo, design ak sitwèb',h1d:'Maryaj, pòtrè, evènman ak imaj biznis ou.',ok1:'Repons nan 24 è',ok2:'Pòtrè nan 48 è',ok3:'Tout kote ann Ayiti',hpT:'Sèvis nou yo',hpB:'Ekri nou sou WhatsApp',hp1:'apati 60 foto',hp2:'fim 3 a 20 minit',hp3:'fèt, gala, biznis',hp4:'pou kont ou oswa an fanmi'});
 var hxI=0,hxT=null,hxG=['#6b480f','#6a4a22','#4a1016','#1c2352'];
 (function(){var d=document.getElementById('hxD');[0,1,2,3].forEach(function(i){var b=document.createElement('button');b.className='dt'+(i?'':' on');b.setAttribute('aria-label','Photo '+(i+1));b.innerHTML='<i></i>';b.onclick=function(){hxGo(i-hxI);};d.appendChild(b);});
  var h=document.getElementById('hero'),x=null;h.addEventListener('touchstart',function(e){x=e.touches[0].clientX;},{passive:true});h.addEventListener('touchend',function(e){var v=e.changedTouches[0].clientX-x;if(Math.abs(v)>45)hxGo(v<0?1:-1);},{passive:true});hxGo(0);})();
@@ -4110,7 +4235,7 @@ function hxGo(n){var p=document.querySelectorAll('#hxS picture'),d=document.quer
  p.forEach(function(e,i){e.classList.toggle('on',i===hxI);});d.forEach(function(e,i){e.classList.toggle('on',i===hxI);});document.getElementById('hero').style.setProperty('--g1',hxG[hxI]);
  clearTimeout(hxT);if(!matchMedia('(prefers-reduced-motion: reduce)').matches)hxT=setTimeout(function(){hxGo(1);},6500);}
 TX.en={'Logo · Palette de couleurs · Typographie · Brand Guidelines':'Logo, colors, typography, brand guide','Color grading · Retouche skin · Correction lumière · Export premium':'Color, skin and light retouching'};
-var _orm=openResModal;openResModal=function(){document.getElementById('resModal').classList.remove('pkg');if(!resState.dur){resState.dur=2;resState.svc='';resState.svcPrice=0;}document.getElementById('resSvcTitle').textContent='';if(resState.step>1)resGo(1);_orm();};
+var _orm=openResModal;openResModal=function(){document.getElementById('resModal').classList.remove('pkg');if(!resState.dur){resState.dur=2;resState.svc='';resState.svcPrice=0;}document.getElementById('resSvcTitle').textContent='';resGo(1);_orm();};
 
 Object.assign(T.en,{expLabel:'My path',certLabel:'Certifications',cvS:'What I do',cvY1:'Since 2018',cvY2:'Since 2019',cv1:'Founder and creative director',professorRole:'Teacher, graphic design and networks',professorOrg:'Technical institute',mmRole:'Multimedia manager',mmOrg:'Media organization',k1:'Photography',k2:'Video and editing',k3:'Graphic design',k4:'Social media',k5:'Cisco networks'});
 Object.assign(T.fr,{expLabel:'Mon parcours',certLabel:'Certifications',cvS:'Ce que je fais',cvY1:'Depuis 2018',cvY2:'Depuis 2019',cv1:'Fondateur et directeur créatif',professorRole:'Professeur, design graphique et réseaux',professorOrg:'Institut technique',mmRole:'Gestionnaire multimédia',mmOrg:'Organisation média',k1:'Photographie',k2:'Vidéo et montage',k3:'Design graphique',k4:'Réseaux sociaux',k5:'Réseaux Cisco'});
@@ -4124,10 +4249,36 @@ Object.assign(T.ht,{cvY2:'Depi 2020',cvY3:'Depi 2023'});
 Object.assign(T.en,{cv5:'Multimedia director',mmRole:'Multimedia and technical director',mmOrg:'Agape Church'});
 Object.assign(T.fr,{cv5:'Directeur multimédia',mmRole:'Directeur multimédia et technique',mmOrg:'Église Agape'});
 Object.assign(T.ht,{cv5:'Direktè miltimedya',mmRole:'Direktè miltimedya ak teknik',mmOrg:'Legliz Agape'});
+// ══════════════════ DÉCEMBRE 2026 : explications, présentation, autres services ══════════════════
+Object.assign(T.en,{"i_wedding_photo_0": "For a small wedding or a civil ceremony. We photograph the ceremony, retouch the photos and send you a private link to download them.", "i_wedding_photo_1": "We start at the makeup and stay through the ceremony. You also get printed photos to keep or give to family.", "i_wedding_photo_2": "A couple session before the wedding, then the makeup, the ceremony and the reception. The most complete choice without an album.", "i_wedding_photo_3": "We follow you all day, from getting ready to the party. The drone takes photos from the sky, and everything ends in a printed album and a short video.", "i_wedding_photo_4": "Two days, two photographers, a film, the drone and a photo booth, a corner where your guests take their own souvenir photos.", "i_wedding_video_0": "A short film with the best moments of the day, set to music and easy to share on WhatsApp or Instagram.", "i_wedding_video_1": "A film that tells your day like a story, plus a short version for social media. 4K means a very sharp image, even on a large TV.", "i_wedding_video_2": "Two cameras so no moment is missed, views from the sky with the drone, and all the original footage given to you.", "i_engagement_0": "One hour outdoors, in one place you like, to announce your engagement or decorate your invitations.", "i_engagement_1": "Two places and time to change clothes, so the photos do not all look alike.", "i_engagement_2": "Photos and a two-minute film of your story, with drone views and a framed photo to hang.", "i_portrait_0": "A quick session for a profile photo, a CV or a birthday. We help you pose.", "i_portrait_1": "Two outfits and a careful retouch of skin and light that keeps you natural.", "i_portrait_2": "For artists, professionals and special occasions: three outfits, several backgrounds and two printed photos.", "i_portrait_3": "The whole family, up to 10 people, in several places, with a printed album.", "i_studio_0": "Thirty minutes in the studio, one background colour. Good for a simple, clean profile photo.", "i_studio_1": "One hour, two backgrounds and two outfits. Files are ready for the web and for printing.", "i_studio_2": "Magazine-style photos: worked lighting, several sets and three outfits.", "i_studio_3": "The studio for more than three hours, alone or with a group of up to five people.", "i_event_0": "Two hours of photos for a birthday, a baptism or a small party.", "i_event_1": "For a conference, a graduation or a company event. You receive a few photos the same day to publish right away.", "i_event_2": "A team of three, a full film and the drone. Livestream, meaning a live broadcast on the internet, is available as an option.", "i_branding_0": "The design of your logo. We propose three ideas, you choose one, and we adjust it with you.", "i_branding_1": "Logo, colours, fonts and business card, with a guide that explains how to use them so your business always looks the same.", "i_branding_2": "Everything a business shows its customers: logo, posts for social media, letterhead, flyer, poster and roll-up banner.", "i_branding_3": "The full image of a company, on paper and online, with one person who follows your project from start to finish.", "i_graphic_0": "The design of a flyer or a poster for your event, promotion or business. You send the text and photos, we do the layout.", "i_graphic_1": "Five designs in the same style, for a campaign or a series of events, with versions for social media.", "i_graphic_2": "The design of your business card, front and back. Two proposals. Printing is ordered separately.", "i_graphic_3": "A sheet folded in three to present your business, school or church. We help you place the text.", "i_printing_0": "We print your cards from your file. No design yet? We can create it for $25 more.", "i_printing_1": "100 flyers, in colour on both sides. The price per flyer goes down for larger quantities.", "i_printing_2": "A roll-up is a tall banner that unrolls on its own stand. Practical for a booth, a church or an entrance.", "i_printing_3": "A real hardcover book with your photos, 30 × 30 cm, with a cover made for you.", "i_drone_0": "A drone is a small flying camera. We fly it for 20 minutes to photograph a house, a piece of land or a place from the sky.", "i_drone_1": "The flying camera films your event from above: the crowd, the venue, the arrival. You get a finished 3-minute video.", "i_drone_2": "Half a day of flights for a large event, a hotel or a building site, with a full film and timelapse, long scenes played fast.", "i_social_0": "Every month we create 8 images with their text, ready for you to publish.", "i_social_1": "16 images, 4 short videos and a photo session every month, so your page always has something new.", "i_social_2": "We run the page for you: we create, publish, answer comments and send you the results.", "i_combos_0": "The engagement session and the wedding, photos and video, with the same team from start to finish.", "i_combos_1": "For a business starting out or changing its image: logo, card, flyer, banner and posts for social media.", "i_combos_2": "Photos, film and drone, the flying camera that shows your event from the sky, in one single order.", "i_combos_3": "A monthly plan: one photo session, 4 videos and 12 posts, with the text and the hashtags.", "i_combos_4": "The Gold photo package, a long film and the drone together, with an album and faster delivery.", "i_combos_5": "What you need to open a business: logo, printed cards, flyers, roll-up banner and a month of posts.", "i_x_Invite": "The design of the invitation, ready to print or to send on WhatsApp.", "i_x_Video": "We cut your images and turn them into a finished video with music and titles.", "i_x_Drone": "A small flying camera that takes photos and videos of your event from the sky.", "i_x_Guestbook": "A beautiful book where your guests write you a message.", "i_x_Express": "Your order goes first and you receive it sooner than the usual time.", "i_x_Travel": "Transport of the team and equipment. The price depends on the distance.", "i_x_Album": "A printed book with your best photos.", "i_x_Overtime": "If the event runs late, we stay longer.", "i_x_Livestream": "We broadcast your event live on the internet, so family far away can watch.", "i_x_USB": "Your photos and videos on a USB key, handed to you in person."});
+Object.assign(T.fr,{"i_wedding_photo_0": "Pour un petit mariage ou un mariage civil. Nous photographions la cérémonie, retouchons les photos et vous envoyons un lien privé pour les télécharger.", "i_wedding_photo_1": "Nous commençons au maquillage et restons jusqu'à la fin de la cérémonie. Vous recevez aussi des photos imprimées, à garder ou à offrir.", "i_wedding_photo_2": "Une séance de couple avant le mariage, puis le maquillage, la cérémonie et la réception. Le choix le plus complet sans album.", "i_wedding_photo_3": "Nous vous suivons toute la journée, des préparatifs à la fête. Le drone prend des photos depuis le ciel, et le tout finit dans un album imprimé et une courte vidéo.", "i_wedding_photo_4": "Deux jours, deux photographes, un film, le drone et un photobooth : un coin où vos invités font leurs photos souvenirs.", "i_wedding_video_0": "Un film court avec les meilleurs moments de la journée, en musique, facile à partager sur WhatsApp ou Instagram.", "i_wedding_video_1": "Un film qui raconte votre journée comme une histoire, avec une version courte pour les réseaux. La 4K donne une image très nette, même sur une grande télé.", "i_wedding_video_2": "Deux caméras pour ne rien manquer, des vues du ciel avec le drone, et toutes les images d'origine remises à vous.", "i_engagement_0": "Une heure en extérieur, dans un lieu que vous aimez, pour annoncer vos fiançailles ou illustrer vos invitations.", "i_engagement_1": "Deux lieux et le temps de changer de tenue, pour des photos variées.", "i_engagement_2": "Des photos et un film de deux minutes sur votre histoire, avec des vues du drone et une photo encadrée à accrocher.", "i_portrait_0": "Une séance rapide pour une photo de profil, un CV ou un anniversaire. On vous aide à poser.", "i_portrait_1": "Deux tenues et une retouche soignée de la peau et de la lumière, en restant naturel.", "i_portrait_2": "Pour artistes, professionnels et grandes occasions : trois tenues, plusieurs fonds et deux photos imprimées.", "i_portrait_3": "Toute la famille, jusqu'à 10 personnes, dans plusieurs lieux, avec un album imprimé.", "i_studio_0": "Trente minutes en studio, une couleur de fond. Idéal pour une photo de profil simple et nette.", "i_studio_1": "Une heure, deux fonds et deux tenues. Les fichiers sont prêts pour le web et l'impression.", "i_studio_2": "Des photos façon magazine : lumière travaillée, plusieurs décors et trois tenues.", "i_studio_3": "Le studio pendant plus de trois heures, seul ou en groupe de cinq personnes au plus.", "i_event_0": "Deux heures de photos pour un anniversaire, un baptême ou une petite fête.", "i_event_1": "Pour une conférence, une graduation ou un événement d'entreprise. Vous recevez quelques photos le jour même pour publier tout de suite.", "i_event_2": "Une équipe de trois, un film complet et le drone. Le livestream, la diffusion en direct sur internet, est disponible en option.", "i_branding_0": "La conception de votre logo. Nous proposons trois idées, vous en choisissez une, et nous l'ajustons avec vous.", "i_branding_1": "Logo, couleurs, polices et carte de visite, avec un guide pour les utiliser. Votre entreprise garde la même image partout.", "i_branding_2": "Tout ce qu'une entreprise montre à ses clients : logo, publications pour les réseaux, papier à en-tête, flyer, affiche et roll-up.", "i_branding_3": "L'image complète d'une société, sur papier et en ligne, avec une personne qui suit votre projet du début à la fin.", "i_graphic_0": "Conception d'un flyer ou d'une affiche pour votre événement, promotion ou commerce. Vous envoyez le texte et les photos, nous faisons la mise en page.", "i_graphic_1": "Cinq créations dans le même style, pour une campagne ou une série d'événements, avec des versions pour les réseaux.", "i_graphic_2": "Conception de votre carte de visite, recto et verso. Deux propositions. L'impression se commande à part.", "i_graphic_3": "Une feuille pliée en trois pour présenter votre entreprise, école ou église. Nous vous aidons à placer les textes.", "i_printing_0": "Nous imprimons vos cartes à partir de votre fichier. Pas encore de design ? Nous le créons pour 25 $ de plus.", "i_printing_1": "100 flyers en couleur, recto verso. Le prix par flyer baisse pour les grandes quantités.", "i_printing_2": "Un roll-up est une bannière haute qui se déroule sur son pied. Pratique pour un stand, une église ou une entrée.", "i_printing_3": "Un vrai livre à couverture rigide avec vos photos, 30 × 30 cm, et une couverture créée pour vous.", "i_drone_0": "Un drone est une petite caméra volante. Nous le faisons voler 20 minutes pour photographier une maison, un terrain ou un lieu vu du ciel.", "i_drone_1": "La caméra volante filme votre événement d'en haut : la foule, le lieu, l'arrivée. Vous recevez une vidéo montée de 3 minutes.", "i_drone_2": "Une demi-journée de vols pour un grand événement, un hôtel ou un chantier, avec un film complet et du timelapse, de longues scènes en accéléré.", "i_social_0": "Chaque mois, nous créons 8 visuels avec leur texte, prêts à publier.", "i_social_1": "16 visuels, 4 vidéos courtes et une séance photo chaque mois, pour une page toujours active.", "i_social_2": "Nous gérons la page pour vous : création, publication, réponses aux commentaires et résultats envoyés.", "i_combos_0": "La séance de fiançailles et le mariage, photos et vidéo, avec la même équipe du début à la fin.", "i_combos_1": "Pour une entreprise qui démarre ou change d'image : logo, carte, flyer, bannière et publications pour les réseaux.", "i_combos_2": "Photos, film et drone, la caméra volante qui montre votre événement vu du ciel, en une seule commande.", "i_combos_3": "Une formule par mois : une séance photo, 4 vidéos et 12 publications, avec les textes et les hashtags.", "i_combos_4": "Le forfait photo Gold, un long film et le drone réunis, avec un album et une livraison plus rapide.", "i_combos_5": "De quoi ouvrir une entreprise : logo, cartes imprimées, flyers, roll-up et un mois de publications.", "i_x_Invite": "Conception de l'invitation, prête à imprimer ou à envoyer sur WhatsApp.", "i_x_Video": "Nous assemblons vos images en une vidéo finie, avec musique et titres.", "i_x_Drone": "Une petite caméra volante qui prend des photos et des vidéos de votre événement vu du ciel.", "i_x_Guestbook": "Un beau livre où vos invités vous écrivent un message.", "i_x_Express": "Votre commande passe en premier et vous la recevez avant le délai habituel.", "i_x_Travel": "Transport de l'équipe et du matériel. Le prix dépend de la distance.", "i_x_Album": "Un livre imprimé avec vos plus belles photos.", "i_x_Overtime": "Si l'événement se prolonge, nous restons plus longtemps.", "i_x_Livestream": "Votre événement est diffusé en direct sur internet, pour la famille qui est loin.", "i_x_USB": "Vos photos et vidéos sur une clé USB, remise en main propre."});
+Object.assign(T.ht,{"i_wedding_photo_0": "Pou yon ti maryaj oswa yon maryaj sivil. Nou fè foto seremoni an, nou retouche yo epi nou voye yon lyen prive pou w telechaje yo.", "i_wedding_photo_1": "Nou kòmanse nan makiyaj la epi nou rete jiska fen seremoni an. Ou jwenn foto enprime tou, pou w kenbe oswa bay fanmi w.", "i_wedding_photo_2": "Yon seyans koup anvan maryaj la, apre sa makiyaj, seremoni ak resepsyon. Se chwa ki pi konplè san albòm.", "i_wedding_photo_3": "Nou swiv ou tout jounen an, depi preparasyon rive nan fèt la. Drone nan fè foto depi nan syèl la, epi ou jwenn yon albòm enprime ak yon ti videyo.", "i_wedding_photo_4": "De jou, de fotograf, yon fim, drone ak yon photobooth : yon kwen kote envite w yo fè pwòp foto souvni pa yo.", "i_wedding_video_0": "Yon ti fim ak pi bèl moman jou a, ak mizik, fasil pou pataje sou WhatsApp oswa Instagram.", "i_wedding_video_1": "Yon fim ki rakonte jounen w tankou yon istwa, ak yon vèsyon kout pou rezo yo. 4K vle di imaj la byen klè, menm sou yon gwo televizyon.", "i_wedding_video_2": "De kamera pou nou pa rate anyen, imaj depi nan syèl la ak drone, epi nou remèt ou tout videyo orijinal yo.", "i_engagement_0": "Inè deyò, yon kote ou renmen, pou anonse fyansay ou oswa mete sou envitasyon yo.", "i_engagement_1": "De kote ak tan pou chanje rad, pou foto yo pa sanble youn ak lòt.", "i_engagement_2": "Foto ak yon fim de minit sou istwa nou, ak imaj drone epi yon foto nan kad pou kwoke.", "i_portrait_0": "Yon ti seyans rapid pou foto pwofil, CV oswa anivèsè. Nou ede w poze.", "i_portrait_1": "De rad ak yon bon retouch sou po ak limyè, men ou rete natirèl.", "i_portrait_2": "Pou atis, pwofesyonèl ak gwo okazyon : twa rad, plizyè fon ak de foto enprime.", "i_portrait_3": "Tout fanmi an, jiska 10 moun, plizyè kote, ak yon albòm enprime.", "i_studio_0": "Trant minit nan estidyo a, yon sèl koulè fon. Bon pou yon foto pwofil senp ak pwòp.", "i_studio_1": "Inè, de fon ak de rad. Fichye yo pare pou entènèt ak pou enprime.", "i_studio_2": "Foto tankou nan magazin : limyè byen travay, plizyè dekò ak twa rad.", "i_studio_3": "Estidyo a pou plis pase twa è, pou kont ou oswa ak yon gwoup jiska senk moun.", "i_event_0": "De zè foto pou yon anivèsè, yon batèm oswa yon ti fèt.", "i_event_1": "Pou yon konferans, yon gradyasyon oswa yon evènman biznis. Ou resevwa kèk foto menm jou a pou w pibliye touswit.", "i_event_2": "Yon ekip twa moun, yon fim konplè ak drone. Livestream, ki vle di pase evènman an dirèk sou entènèt, disponib kòm opsyon.", "i_branding_0": "Nou kreye logo w. Nou pwopoze twa lide, ou chwazi youn, epi nou ajiste l avè w.", "i_branding_1": "Logo, koulè, lèt ak kat vizit, ak yon gid ki montre kijan pou sèvi avè yo. Biznis ou gen menm imaj toupatou.", "i_branding_2": "Tout sa yon biznis montre kliyan l : logo, pòs pou rezo yo, papye antèt, flyer, afich ak roll-up.", "i_branding_3": "Tout imaj yon konpayi, sou papye ak sou entènèt, ak yon moun ki swiv pwojè w depi nan kòmansman rive nan fen.", "i_graphic_0": "Nou kreye yon flyer oswa yon afich pou evènman w, pwomosyon w oswa biznis ou. Ou voye tèks ak foto yo, nou fè desen an.", "i_graphic_1": "Senk kreyasyon nan menm estil, pou yon kanpay oswa yon seri evènman, ak vèsyon pou rezo yo.", "i_graphic_2": "Nou kreye kat vizit ou, devan dèyè. De pwopozisyon. Enpresyon an se yon lòt kòmand.", "i_graphic_3": "Yon fèy ki pliye an twa pou prezante biznis ou, lekòl ou oswa legliz ou. Nou ede w plase tèks yo.", "i_printing_0": "Nou enprime kat ou yo ak fichye w la. Ou poko gen desen an ? Nou fè l pou $25 anplis.", "i_printing_1": "100 flyer an koulè, devan dèyè. Plis ou pran, plis pri a desann.", "i_printing_2": "Yon roll-up se yon bànyè wo ki kanpe sou pye pa l. Li pratik pou yon estann, yon legliz oswa yon antre.", "i_printing_3": "Yon vrè liv ak kouvèti di pou foto w yo, 30 × 30 cm, ak yon kouvèti nou fè pou ou.", "i_drone_0": "Yon drone se yon ti kamera ki vole. Nou fè l vole 20 minit pou pran foto yon kay, yon tè oswa yon kote, vi depi anlè.", "i_drone_1": "Kamera ki vole a filme evènman w depi anlè : foul la, kote a, lè moun yo ap rive. Ou resevwa yon videyo 3 minit tou pare.", "i_drone_2": "Yon demi jounen vòl pou yon gwo evènman, yon otèl oswa yon chantye, ak yon fim konplè ak timelapse, gwo sèn ki pase vit.", "i_social_0": "Chak mwa nou kreye 8 imaj ak tèks yo, pare pou w pibliye.", "i_social_1": "16 imaj, 4 ti videyo ak yon seyans foto chak mwa, pou paj ou toujou gen nouvo bagay.", "i_social_2": "Nou jere paj la pou ou : nou kreye, nou pibliye, nou reponn kòmantè epi nou voye rezilta yo ba ou.", "i_combos_0": "Seyans fyansay la ak maryaj la, foto ak videyo, ak menm ekip la depi nan kòmansman rive nan fen.", "i_combos_1": "Pou yon biznis k ap kòmanse oswa k ap chanje imaj : logo, kat, flyer, bànyè ak pòs pou rezo yo.", "i_combos_2": "Foto, fim ak drone, kamera ki vole ki montre evènman w depi nan syèl la, nan yon sèl kòmand.", "i_combos_3": "Yon plan pa mwa : yon seyans foto, 4 videyo ak 12 pòs, ak tèks ak hashtag yo.", "i_combos_4": "Pake foto Gold la, yon fim long ak drone ansanm, ak yon albòm epi yon livrezon pi rapid.", "i_combos_5": "Sa w bezwen pou louvri yon biznis : logo, kat enprime, flyer, roll-up ak yon mwa pòs.", "i_x_Invite": "Nou kreye envitasyon an, pare pou enprime oswa voye sou WhatsApp.", "i_x_Video": "Nou monte imaj yo pou fè yon videyo tou pare, ak mizik ak tit.", "i_x_Drone": "Yon ti kamera ki vole. Li pran foto ak videyo evènman w depi anlè.", "i_x_Guestbook": "Yon bèl liv kote envite w yo ekri yon mesaj pou ou.", "i_x_Express": "Kòmand ou pase an premye epi ou resevwa l anvan dele nòmal la.", "i_x_Travel": "Transpò ekip la ak materyèl yo. Pri a depann de distans lan.", "i_x_Album": "Yon liv enprime ak pi bèl foto ou yo.", "i_x_Overtime": "Si evènman an dire plis tan, nou rete pi lontan.", "i_x_Livestream": "Nou pase evènman w an dirèk sou entènèt, pou fanmi ki lwen ka gade.", "i_x_USB": "Foto ak videyo ou yo sou yon kle USB, nou remèt ou l nan men."});
+Object.assign(T.en,{"svcL":"Service","more": "More info", "optT": "Make your choices", "whoT": "Who should we contact?", "whenT": "Which day and what time?", "whenS": "Date and time", "hourT": "Time", "hourO": "Another time", "whenN": "We confirm that the date is free on WhatsApp within 24 hours.", "months": ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"], "days": ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"], "extraDrone": "Drone photos and video", "weddingDate": "Date *", "meT": "I am <i class=\"hw\">Rooby</i>", "meR": "Photographer, videographer, graphic and web designer", "meP": "Jean Robenson Raymonvil. For 8 years I have helped couples, families and businesses show their best side. The same person listens to you, creates and delivers.", "meW": "Talk to Rooby", "meN": "8 years", "meF1": "of experience", "cvS": "What I can do for you", "g1": "Image", "g2": "Design and web", "g3": "Technical", "k1": "Photography", "k2": "Video and editing", "k6": "Drone", "k7": "Content creation", "k3": "Graphic design", "k8": "Logos and branding", "k9": "Website development", "k4": "Social media", "k5": "Computer networks (Cisco)", "k10": "Servers and virtualization", "k11": "Sound engineering", "k12": "Project and event coordination", "toolT": "Tools:", "cc1": "Cisco Certified Specialist, 2026", "eduT": "Training", "e1": "AI Solutions on Cisco Infrastructure", "e2": "Project management, Udemy", "e3": "Cybersecurity Essentials and Entrepreneurship, Cisco Networking Academy", "e4": "2D and 3D, FOCADES, Belgium", "e5": "Computer networks, CFPH – Canado Technique", "e6": "Photography, Fotomatik Haïti", "otT": "We can also do this", "otN": "Other services", "otP": "Each project is different, so the price is by quote. Tell us what you need and we answer on WhatsApp.", "quote": "Ask for a quote", "waq": "Hello Rooby Design, I would like a quote:", "o1t": "Website", "o1d": "A site for your business, school, church or event, easy to read on a phone.", "o1m": "We design the pages, write the texts with you, add your photos and put the site online. You can get a one-page site, a full site or an update of your current one.", "o2t": "App and screen design", "o2d": "Screens, menus and presentations with a clean look.", "o2m": "We draw what people will see and touch, before a developer builds it. Also for digital menus, screens and slide presentations.", "o3t": "Networks and IT", "o3d": "Wi-Fi, cabling, routers and servers for an office or a school.", "o3m": "Rooby is a Cisco certified network professional (CCNA). We plan the network, install and configure the equipment, and explain how to use it.", "o4t": "Sound", "o4d": "Sound for a ceremony, a conference or a church.", "o4m": "We set up and adjust microphones, mixer and speakers so everyone hears well, during the event and in the video.", "o5t": "Event coordination", "o5d": "One person who follows the schedule and the teams on the day.", "o5m": "We prepare the programme with you, contact the teams and watch the timing, so you can enjoy your event.", "o6t": "Training", "o6d": "Learn photo, video, graphic design or Cisco networks.", "o6m": "Courses in Creole or French, alone, in a group or for your team. Rooby has taught since 2020."});
+Object.assign(T.fr,{"svcL":"Service","more": "Plus d'infos", "optT": "Faites vos choix", "whoT": "Qui devons-nous contacter ?", "whenT": "Quel jour et à quelle heure ?", "whenS": "Date et heure", "hourT": "Heure", "hourO": "Autre heure", "whenN": "Nous confirmons sur WhatsApp en 24 heures que la date est libre.", "months": ["janvier", "février", "mars", "avril", "mai", "juin", "juillet", "août", "septembre", "octobre", "novembre", "décembre"], "days": ["lun", "mar", "mer", "jeu", "ven", "sam", "dim"], "extraDrone": "Photos et vidéo au drone", "weddingDate": "Date *", "meT": "Moi, c'est <i class=\"hw\">Rooby</i>", "meR": "Photographe, vidéaste, graphiste et développeur web", "meP": "Jean Robenson Raymonvil. Depuis 8 ans, j'aide des couples, des familles et des entreprises à montrer leur meilleur visage. La même personne vous écoute, crée et livre.", "meW": "Parler à Rooby", "meN": "8 ans", "meF1": "d'expérience", "cvS": "Ce que je peux faire pour vous", "g1": "Image", "g2": "Design et web", "g3": "Technique", "k1": "Photographie", "k2": "Vidéo et montage", "k6": "Drone", "k7": "Création de contenu", "k3": "Design graphique", "k8": "Logos et image de marque", "k9": "Développement de sites web", "k4": "Réseaux sociaux", "k5": "Réseaux informatiques (Cisco)", "k10": "Serveurs et virtualisation", "k11": "Sonorisation", "k12": "Coordination de projets et d'événements", "toolT": "Outils :", "cc1": "Cisco Certified Specialist, 2026", "eduT": "Formation", "e1": "AI Solutions on Cisco Infrastructure", "e2": "Gestion de projet, Udemy", "e3": "Cybersecurity Essentials et Entrepreneurship, Cisco Networking Academy", "e4": "2D et 3D, FOCADES, Belgique", "e5": "Réseaux informatiques, CFPH – Canado Technique", "e6": "Photographie, Fotomatik Haïti", "otT": "Nous faisons aussi", "otN": "Autres services", "otP": "Chaque projet est différent, le prix se fait sur devis. Dites-nous ce qu'il vous faut, nous répondons sur WhatsApp.", "quote": "Demander un devis", "waq": "Bonjour Rooby Design, je voudrais un devis :", "o1t": "Site web", "o1d": "Un site pour votre entreprise, école, église ou événement, facile à lire sur téléphone.", "o1m": "Nous dessinons les pages, préparons les textes avec vous, ajoutons vos photos et mettons le site en ligne. Site d'une page, site complet ou mise à jour de votre site actuel.", "o2t": "Design d'applications et d'écrans", "o2d": "Écrans, menus et présentations au style net.", "o2m": "Nous dessinons ce que les gens vont voir et toucher, avant qu'un développeur le construise. Aussi pour les menus numériques, les écrans et les présentations.", "o3t": "Réseaux et informatique", "o3d": "Wi-Fi, câblage, routeurs et serveurs pour un bureau ou une école.", "o3m": "Rooby est un professionnel des réseaux certifié Cisco (CCNA). Nous préparons le plan du réseau, installons et configurons le matériel, puis expliquons comment l'utiliser.", "o4t": "Sonorisation", "o4d": "Le son d'une cérémonie, d'une conférence ou d'une église.", "o4m": "Nous installons et réglons micros, console et haut-parleurs pour que tout le monde entende bien, sur place et dans la vidéo.", "o5t": "Coordination d'événements", "o5d": "Une personne qui suit le programme et les équipes le jour J.", "o5m": "Nous préparons le programme avec vous, contactons les équipes et surveillons l'horaire, pour que vous profitiez de votre événement.", "o6t": "Formation", "o6d": "Apprenez la photo, la vidéo, le design graphique ou les réseaux Cisco.", "o6m": "Cours en créole ou en français, seul, en groupe ou pour votre équipe. Rooby enseigne depuis 2020."});
+Object.assign(T.ht,{"svcL":"Sèvis","more": "Plis enfòmasyon", "optT": "Fè chwa ou", "whoT": "Ki moun pou nou kontakte ?", "whenT": "Ki jou ak ki lè ?", "whenS": "Dat ak lè", "hourT": "Lè", "hourO": "Yon lòt lè", "whenN": "Nou konfime sou WhatsApp nan 24 è si dat la lib.", "months": ["janvye", "fevriye", "mas", "avril", "me", "jen", "jiyè", "out", "septanm", "oktòb", "novanm", "desanm"], "days": ["len", "mad", "mèk", "jed", "van", "sam", "dim"], "extraDrone": "Foto ak videyo ak drone", "extraVideo": "Montaj videyo", "weddingDate": "Dat *", "meT": "Mwen se <i class=\"hw\">Rooby</i>", "meR": "Fotograf, videyograf, grafis ak devlopè sitwèb", "meP": "Jean Robenson Raymonvil. Depi 8 an m ap ede koup, fanmi ak biznis montre pi bèl imaj yo. Se menm moun nan ki koute w, ki kreye epi ki livre.", "meW": "Pale ak Rooby", "meN": "8 an", "meF1": "eksperyans", "cvS": "Sa m ka fè pou ou", "g1": "Imaj", "g2": "Design ak sitwèb", "g3": "Teknik", "k1": "Fotografi", "k2": "Videyo ak montaj", "k6": "Drone", "k7": "Kreyasyon kontni", "k3": "Desen grafik", "k8": "Logo ak imaj mak", "k9": "Devlopman sitwèb", "k4": "Rezo sosyal", "k5": "Rezo enfòmatik (Cisco)", "k10": "Sèvè ak vityalizasyon", "k11": "Sonorizasyon", "k12": "Kowòdinasyon pwojè ak evènman", "toolT": "Zouti :", "cc1": "Cisco Certified Specialist, 2026", "eduT": "Fòmasyon", "e1": "AI Solutions on Cisco Infrastructure", "e2": "Jesyon pwojè, Udemy", "e3": "Cybersecurity Essentials ak Entrepreneurship, Cisco Networking Academy", "e4": "2D ak 3D, FOCADES, Bèljik", "e5": "Rezo enfòmatik, CFPH – Canado Technique", "e6": "Fotografi, Fotomatik Haïti", "otT": "Nou fè sa yo tou", "otN": "Lòt sèvis", "otP": "Chak pwojè diferan, kidonk nou fè pri a selon sa w bezwen. Ekri nou, n ap reponn ou sou WhatsApp.", "quote": "Mande yon pri", "waq": "Bonjou Rooby Design, m ta renmen yon pri pou sèvis sa a :", "o1t": "Sitwèb", "o1d": "Yon sit pou biznis ou, lekòl ou, legliz ou oswa evènman w, fasil pou li sou telefòn.", "o1m": "Nou desine paj yo, nou prepare tèks yo avè w, nou mete foto ou yo epi nou mete sit la sou entènèt. Sit yon sèl paj, sit konplè oswa mizajou sit ou genyen deja.", "o2t": "Design aplikasyon ak ekran", "o2d": "Ekran, meni ak prezantasyon ki pwòp epi ki klè.", "o2m": "Nou desine sa moun yo pral wè ak touche, anvan yon devlopè konstwi l. Nou fè meni dijital, ekran ak prezantasyon tou.", "o3t": "Rezo ak enfòmatik", "o3d": "Wi-Fi, kab, routè ak sèvè pou yon biwo oswa yon lekòl.", "o3m": "Rooby se yon pwofesyonèl rezo ki sètifye Cisco (CCNA). Nou fè plan rezo a, nou enstale epi konfigire materyèl yo, epi nou montre w kijan pou sèvi avè yo.", "o4t": "Sonorizasyon", "o4d": "Son pou yon seremoni, yon konferans oswa yon legliz.", "o4m": "Nou enstale epi regle mikwo, miksè ak bafle pou tout moun tande byen, sou plas ak nan videyo a.", "o5t": "Kowòdinasyon evènman", "o5d": "Yon moun ki swiv pwogram nan ak ekip yo jou evènman an.", "o5m": "Nou prepare pwogram nan avè w, nou kontakte ekip yo epi nou veye lè a, pou ou menm ou pwofite evènman w.", "o6t": "Fòmasyon", "o6d": "Aprann foto, videyo, desen grafik oswa rezo Cisco.", "o6m": "Kou an kreyòl oswa an franse, pou kont ou, an gwoup oswa pou ekip ou. Rooby ap anseye depi 2020."});
+document.querySelectorAll('.price-cat').forEach(function(c){c.querySelectorAll('.price-card,.combo-card').forEach(function(card,i){
+  var k='i_'+c.id.slice(5).replace(/-/g,'_')+'_'+i,at=card.querySelector('.price-btn,.combo-pricing');if(!T.en[k])return;
+  var e=document.createElement('details');e.className='inf';e.innerHTML='<summary data-i="more"></summary><p data-i="'+k+'"></p>';at.parentNode.insertBefore(e,at);});});
+// suppléments : un « + » qui explique chaque mot
+document.querySelectorAll('.price-extra-item,.res-opt').forEach(function(o){
+  var s=o.querySelector('[data-i^="extra"]'),k='i_x_'+s.getAttribute('data-i').slice(5);if(!T.en[k])return;
+  var b=document.createElement('button');b.type='button';b.className='qm';b.textContent='+';b.setAttribute('aria-expanded','false');b.setAttribute('aria-label','Info');
+  var p=document.createElement('p');p.className='qp';p.hidden=true;p.setAttribute('data-i',k);
+  b.onclick=function(e){e.preventDefault();e.stopPropagation();p.hidden=!p.hidden;b.textContent=p.hidden?'+':'–';b.setAttribute('aria-expanded',!p.hidden);};
+  s.after(b);o.appendChild(p);p.onclick=function(e){e.preventDefault();e.stopPropagation();};});
+Object.assign(T.en,{"avT": "Leave a review", "avP": "Have you worked with Rooby Design? Tell others how it went.", "avS": "Your rating", "avN": "Your name", "avQ": "Service received (wedding, flyer, portrait...)", "avC": "Your comment", "avO": "I agree that my name and comment are published on this site.", "avB": "Send my review", "avZ": "Your review opens in WhatsApp, ready to send. We publish it after checking that it comes from a real client.", "avE1": "Please choose a number of stars", "avE2": "Please write your name and your comment", "avE3": "Please tick the box so we can publish your review"});
+Object.assign(T.fr,{"avT": "Laissez votre avis", "avP": "Vous avez travaillé avec Rooby Design ? Racontez aux autres comment ça s'est passé.", "avS": "Votre note", "avN": "Votre nom", "avQ": "Service reçu (mariage, flyer, portrait...)", "avC": "Votre commentaire", "avO": "J'accepte que mon nom et mon commentaire soient publiés sur ce site.", "avB": "Envoyer mon avis", "avZ": "Votre avis s'ouvre dans WhatsApp, prêt à envoyer. Nous le publions après avoir vérifié qu'il vient d'un vrai client.", "avE1": "Choisissez un nombre d'étoiles", "avE2": "Écrivez votre nom et votre commentaire", "avE3": "Cochez la case pour que nous puissions publier votre avis"});
+Object.assign(T.ht,{"avT": "Kite kòmantè w", "avP": "Ou te travay ak Rooby Design ? Di lòt moun kijan sa te pase.", "avS": "Nòt ou", "avN": "Non w", "avQ": "Sèvis ou te pran (maryaj, flyer, pòtrè...)", "avC": "Kòmantè w", "avO": "Mwen dakò pou non m ak kòmantè m parèt sou sit sa a.", "avB": "Voye kòmantè m", "avZ": "Kòmantè w ap louvri nan WhatsApp, pare pou voye. Nou pibliye l apre nou verifye se yon vrè kliyan ki ekri l.", "avE1": "Chwazi konbyen zetwal", "avE2": "Ekri non w ak kòmantè w", "avE3": "Make kare a pou nou ka pibliye kòmantè w"});
+// avis publiés, exemple de ligne : {n:'Prénom N.',s:5,q:'Mariage',t:'Texte du client'}
+var AVIS=[];
+(function(){var l=document.getElementById('avL');if(!AVIS.length)return;l.hidden=false;AVIS.forEach(function(a){var f=document.createElement('figure'),e=function(t,c,x){var n=document.createElement(t);n.className=c;n.textContent=x;f.appendChild(n);return n;};
+  e('div','av-e','★★★★★'.slice(0,a.s)).setAttribute('aria-label',a.s+'/5');e('blockquote','',a.t);e('figcaption','',a.n+(a.q?', '+a.q:''));l.appendChild(f);});})();
+function avSend(ev){ev.preventDefault();var d=T[currentLang]||T.en,g=function(i){return document.getElementById(i).value.trim();},n=document.querySelector('#avF input[name=avn]:checked');
+  if(!n){showToast(d.avE1,'error');return false;}if(!g('avN')||!g('avC')){showToast(d.avE2,'error');return false;}if(!document.getElementById('avO').checked){showToast(d.avE3,'error');return false;}
+  window.open('https://wa.me/50937704274?text='+encodeURIComponent('✦ ROOBY DESIGN — Avis client\n\nNote : '+n.value+'/5\nNom : '+g('avN')+'\nService : '+(g('avQ')||'—')+'\nCommentaire : '+g('avC')+'\n\nAccord pour publier sur le site : oui'),'_blank');return false;}
+var _al2=applyLang;applyLang=function(l){_al2(l);calDraw();
+  document.querySelectorAll('[data-wa]').forEach(function(a){a.href='https://wa.me/50937704274?text='+encodeURIComponent((T[l]||T.en).waq+' '+(T[l]||T.en)[a.getAttribute('data-wa')]+'.');});};
 document.addEventListener('DOMContentLoaded',function(){
-  // Set today min date for booking
-  var dateInp=document.getElementById('r-date');
-  if(dateInp) dateInp.min=new Date().toISOString().split('T')[0];
 
   // Initialize gallery grids
 
